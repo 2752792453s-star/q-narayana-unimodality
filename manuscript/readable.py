@@ -17,6 +17,11 @@ def fenced(path,lang):
 
 def github_math(text):
     """Protect TeX from Markdown parsing in the review copy, before appending source code."""
+    # The GitHub renderer filters \operatorname and can read i<N as markup.
+    text = re.sub(r"\\operatorname\{(Re|Im|sinc)\}",
+                  r"\\mathop{\\mathrm{\1}}\\nolimits ", text)
+    text = text.replace("i<N", "i < N")
+
     def equation(match):
         display, inline = match.groups()
         if display is not None:

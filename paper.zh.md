@@ -273,7 +273,7 @@ A_*H\equiv C_*^2,\qquad A_*=\prod_{j=2}^{108}d_j,\qquad C_*=\prod_{j=110}^{1764}
 ```math
 \begin{aligned}
 (h_0,\ldots,h_{11})&=(1,0,1,1,2,2,4,4,7,8,12,14),\\
-h_1&=0,\qquad h_i>0\quad(0\le i<N,\ i\ne1).
+h_1&=0,\qquad h_i>0\quad(0\le i < N,\ i\ne1).
 \end{aligned}
 ```
 
@@ -293,7 +293,7 @@ F_m P=T(m+a,m+a+b)\,T(m+b,2m)\,G_{a,b}.
 A_*Z=T(109,\Lambda)^2G_{a,b}\equiv C_*^2G_{a,b}\equiv A_*H G_{a,b}.
 ```
 
-$`A_*`$ 常数项为 1，可消去。 $`G_{a,b}`$ 非负且常数项为 1，故除 $`i=1`$ 外， $`[q^i]Z\ge h_i>0`$ 对 $`i<N`$ 成立。恰在 $`i=1`$，因为 $`a,b>0`$， $`G_{a,b}`$ 的一次项为 1，乘 $`h_0`$ 补出了所需的正项。
+$`A_*`$ 常数项为 1，可消去。 $`G_{a,b}`$ 非负且常数项为 1，故除 $`i=1`$ 外， $`[q^i]Z\ge h_i>0`$ 对 $`i < N`$ 成立。恰在 $`i=1`$，因为 $`a,b>0`$， $`G_{a,b}`$ 的一次项为 1，乘 $`h_0`$ 补出了所需的正项。
 
 最后逐一撤去补乘的 $`d_j`$。若 $`V=d_jU`$，则 $`[q^i]U=[q^i]V+[q^{i-j}]U`$，按 $`i`$ 递增即保留前 $`N`$ 项的严格正性。故 $`0\le k\le1764`$ 时 $`\Delta_k>0`$。
 
@@ -323,15 +323,15 @@ K_{N,s}(w)=\frac{N e^{d_N^*s}}{H_N(s)}\,e^{kw/N}(1-q)P(q).
 **引理 2。** 对任何实数 $`s'`$ 和连接两个端点的分段光滑路径，有
 
 ```math
-\operatorname{Im}\int_s^{s'+\mathrm i\pi N}K_{N,s}(w)\,dw
+\mathop{\mathrm{Im}}\nolimits \int_s^{s'+\mathrm i\pi N}K_{N,s}(w)\,dw
 =\frac{\pi N^2e^{d_N^*s}}{H_N(s)}\Delta_k . \tag{9}
 ```
 
-展开最右侧多项式。次数 $`j\ne k`$ 的项只需积分 $`e^{(k-j)w/N}`$，其原函数 $`Ne^{(k-j)w/N}/(k-j)`$ 在两端都是实数。次数 $`k`$ 的常数项正好给出 (9)。向上走时取 $`\operatorname{Re}K\,dt`$，向右走时取 $`+\operatorname{Im}K\,ds'`$。这是换路径仍能取出同一系数的理由。
+展开最右侧多项式。次数 $`j\ne k`$ 的项只需积分 $`e^{(k-j)w/N}`$，其原函数 $`Ne^{(k-j)w/N}/(k-j)`$ 在两端都是实数。次数 $`k`$ 的常数项正好给出 (9)。向上走时取 $`\mathop{\mathrm{Re}}\nolimits K\,dt`$，向右走时取 $`+\mathop{\mathrm{Im}}\nolimits K\,ds'`$。这是换路径仍能取出同一系数的理由。
 
 ### 把阶乘配成两组
 
-记 $`A=a/m`$、 $`B=b/m`$， $`d=d_m^*>0`$， $`H=H_m`$。由第 8 页的因子分解， $`\operatorname{Re}w>0`$ 时
+记 $`A=a/m`$、 $`B=b/m`$， $`d=d_m^*>0`$， $`H=H_m`$。由第 8 页的因子分解， $`\mathop{\mathrm{Re}}\nolimits w>0`$ 时
 
 ```math
 H(w)=\prod_{(x,y)}\frac{\sinh(yw/2)}{\sinh(xw/2)},\quad
@@ -358,7 +358,7 @@ x=j/m,\ y=A+x,&1\le j\le b.
 \int_{(x/(2\pi h))^2}^{(y/(2\pi h))^2} f(z)\,dz .
 ```
 
-积分区间都在 $`[0,0.23]`$ 内。由 $`\sinh \xi/\xi=\prod_{h\ge1}(1+\xi^2/(\pi h)^2)`$ 逐项取对数，利用 $`\partial_z\log(1+zw^2)=\psi_w(z)`$，得 $`H(w)/H(s)=\exp\mathcal L(\psi_w-\psi_s)`$。这里 $`s>0`$， $`\operatorname{Re}w>0`$，且对每个 $`z\in[0,0.23]`$ 均有 $`\operatorname{Re}(1+zw^2)>0`$，尤其可用在 $`|\operatorname{Im}w|\le1.6`$。区间总长度有限，连续被积函数有界，故可绝对求和。
+积分区间都在 $`[0,0.23]`$ 内。由 $`\sinh \xi/\xi=\prod_{h\ge1}(1+\xi^2/(\pi h)^2)`$ 逐项取对数，利用 $`\partial_z\log(1+zw^2)=\psi_w(z)`$，得 $`H(w)/H(s)=\exp\mathcal L(\psi_w-\psi_s)`$。这里 $`s>0`$， $`\mathop{\mathrm{Re}}\nolimits w>0`$，且对每个 $`z\in[0,0.23]`$ 均有 $`\mathop{\mathrm{Re}}\nolimits (1+zw^2)>0`$，尤其可用在 $`|\mathop{\mathrm{Im}}\nolimits w|\le1.6`$。区间总长度有限，连续被积函数有界，故可绝对求和。
 
 用 $`\sum h^{-2}=\pi^2/6`$、 $`\sum h^{-4}=\pi^4/90`$ 可得每对对 $`\mathcal L(1),\mathcal L(z)`$ 的贡献分别为 $`(y^2-x^2)/24`$ 和 $`(y^4-x^4)/2880`$。因 $`x^2+y^2\le10`$，
 
@@ -438,10 +438,10 @@ Y&=2ut^3\mathcal L(z\,l),& l&=\frac{2-2p-h}{J(1+p)^2}.
 
 主段下界为 $`0.18`$。相位误差要保留一个 $`u`$，才能一直算到峰顶
 
-**第一段， $`0\le t\le1.3`$。** 展开双曲正弦，利用 $`m\ge108`$，在 $`t\le1.6`$ 有 $`0.99u\le\operatorname{Re}B_m\le1.01u`$， $`|\operatorname{Im}B_m|\le1.01t`$。在 $`t\le1`$，由 (12) 得 $`Y\le0.29uvt^3\le0.25vt^3`$。对 $`\cos Y`$ 用 $`1-Y^2/2`$，对 $`|\sin Y|`$ 用 $`Y`$，线性误差保留带 $`u`$ 的界，得到
+**第一段， $`0\le t\le1.3`$。** 展开双曲正弦，利用 $`m\ge108`$，在 $`t\le1.6`$ 有 $`0.99u\le\mathop{\mathrm{Re}}\nolimits B_m\le1.01u`$， $`|\mathop{\mathrm{Im}}\nolimits B_m|\le1.01t`$。在 $`t\le1`$，由 (12) 得 $`Y\le0.29uvt^3\le0.25vt^3`$。对 $`\cos Y`$ 用 $`1-Y^2/2`$，对 $`|\sin Y|`$ 用 $`Y`$，线性误差保留带 $`u`$ 的界，得到
 
 ```math
-\frac{\operatorname{Re}K}u\ge0.99e^X-e^{-0.315vt^2}
+\frac{\mathop{\mathrm{Re}}\nolimits K}u\ge0.99e^X-e^{-0.315vt^2}
 \left(0.51\cdot0.25^2v^2t^6+0.30vt^4\right).
 ```
 
@@ -452,7 +452,7 @@ Y&=2ut^3\mathcal L(z\,l),& l&=\frac{2-2p-h}{J(1+p)^2}.
 +\frac{0.30\cdot3}{0.63^2}\right)\le\frac{6.61}v.
 ```
 
-故 $`[0,1]`$ 至少贡献 $`0.59-6.61/18\ge0.22`$。在 $`[1,1.3]`$，由 $`Y\le0.45uvt^3`$ 得 $`|\operatorname{Re}K|/u\le(1.01+1.31v)e^{-0.315vt^2}`$。右边乘 $`t\ge1`$ 后积分，利用 $`\sqrt v e^{-0.315v}\le4.25\cdot0.00345`$，损失至多 $`0.034`$，故第一段贡献至少为 $`0.18`$。
+故 $`[0,1]`$ 至少贡献 $`0.59-6.61/18\ge0.22`$。在 $`[1,1.3]`$，由 $`Y\le0.45uvt^3`$ 得 $`|\mathop{\mathrm{Re}}\nolimits K|/u\le(1.01+1.31v)e^{-0.315vt^2}`$。右边乘 $`t\ge1`$ 后积分，利用 $`\sqrt v e^{-0.315v}\le4.25\cdot0.00345`$，损失至多 $`0.034`$，故第一段贡献至少为 $`0.18`$。
 
 ### 把余下三段归结为同一个求和
 
@@ -501,10 +501,10 @@ e^{2g(x)}+q_0^2 e^{2g(x)-\lambda(1+2x)/12}\le1+q_0^2 .
 左边凸，验 $`x=0,1`$ 即可。对 $`x=j/m`$ 求和得末列。 $`u\ge0.2`$ 时用第一行， $`u\le0.2`$ 且 $`t\ge1.6`$ 时用第二行。余下 $`u\le0.2,\ t\le1.6`$ 用 (12)，此时 $`X\le-0.49vt^2\le-0.82v`$， $`Y\le uvt^3`$，故
 
 ```math
-|\operatorname{Re}K|\le u(1.01+6.7v)e^{-0.82v}.
+|\mathop{\mathrm{Re}}\nolimits K|\le u(1.01+6.7v)e^{-0.82v}.
 ```
 
-三种情形分别用 $`1/u\le5`$、 $`1/u\le1.34m^2`$ 和 $`\sqrt v\le0.24v`$。第三种先用 $`1.01+6.7v\le7v`$。三路界分别含 $`me^{-0.083m}`$、 $`m^3e^{-0.2m}`$、 $`v^2e^{-0.82v}`$，均递减。代 $`m=108`$、 $`v=18`$ 得 $`(\sqrt v/u)|\operatorname{Re}K|\le0.025`$。长度小于 2，损失至多 $`0.05`$。
+三种情形分别用 $`1/u\le5`$、 $`1/u\le1.34m^2`$ 和 $`\sqrt v\le0.24v`$。第三种先用 $`1.01+6.7v\le7v`$。三路界分别含 $`me^{-0.083m}`$、 $`m^3e^{-0.2m}`$、 $`v^2e^{-0.82v}`$，均递减。代 $`m=108`$、 $`v=18`$ 得 $`(\sqrt v/u)|\mathop{\mathrm{Re}}\nolimits K|\le0.025`$。长度小于 2，损失至多 $`0.05`$。
 
 **第三段， $`t=\pi`$， $`u\le s\le1`$。** 若 $`y\le2`$，由 $`y\ge1+x`$、 $`z\cos z\le\sin z`$ 得 $`Q(y)/Q(x)\le2/(\pi y)`$。若 $`y\ge2`$，比值至多 $`1/2`$。按 $`j\le\lfloor m/3\rfloor`$ 分开，前段 $`Q(x)\ge2.9`$、比值至多 $`2/\pi`$，后段 $`Q(x)\ge1.9`$、比值至多 $`1/2`$。单对差至少为 $`0.379`$ 和 $`0.442`$，故 $`L_{s,\pi}\ge0.421m`$。
 
@@ -600,7 +600,7 @@ w(y)-\ell_{1,t}(y)=-\tfrac12\log(1-h)\ge\frac{1+\cos(ty)}{4\cosh^2(y/2)}
 各项都在 $`m\ge108`$ 上递减。代入 108，向上取界也小于 $`0.036673`$。由 (9)，归一化因子为正，故
 
 ```math
-\frac{\sqrt v}u\operatorname{Im}\int K(w)\,dw>0.18-0.05-0.05=0.08>0
+\frac{\sqrt v}u\mathop{\mathrm{Im}}\nolimits \int K(w)\,dw>0.18-0.05-0.05=0.08>0
 \quad\Longrightarrow\quad\Delta_k>0 .
 ```
 
@@ -620,7 +620,7 @@ G(t)=\frac{K_{M,1}(1+\mathrm it)}{B_M(1)}
 =\mathcal A(t)e^{-L(t)+\mathrm i\Phi(t)} .\tag{15}
 ```
 
-定义 $`\ell_t(x)=\ell_{1,t}(x)`$， $`\alpha_t(x)=\operatorname{Im}\big(x(1+\mathrm it)/2+\log(1-e^{-x(1+\mathrm it)})\big)`$。对数的自变量实部为正，故 $`\alpha_t`$ 是从 0 出发的连续辐角。于是
+定义 $`\ell_t(x)=\ell_{1,t}(x)`$， $`\alpha_t(x)=\mathop{\mathrm{Im}}\nolimits \big(x(1+\mathrm it)/2+\log(1-e^{-x(1+\mathrm it)})\big)`$。对数的自变量实部为正，故 $`\alpha_t`$ 是从 0 出发的连续辐角。于是
 
 ```math
 L(t)=[\ell_t],\qquad\Phi(t)=-[\alpha_t]-udt,\qquad
@@ -631,12 +631,12 @@ L(t)=[\ell_t],\qquad\Phi(t)=-[\alpha_t]-udt,\qquad
 
 ### 相位里的一阶项恰好消失
 
-记 $`\operatorname{sinc}z=\sin(z)/z`$，在 0 处取 1。令
+记 $`\mathop{\mathrm{sinc}}\nolimits z=\sin(z)/z`$，在 0 处取 1。令
 
 ```math
 \begin{aligned}
 f_2(x)&=\left(\frac{x/2}{\sinh(x/2)}\right)^2,&f_3(x)&=\kappa(x)f_2(x),&E(x)&=1-f_2(x),\\
-C_t(x)&=t^2\operatorname{sinc}^2(xt/2),&h_x&=f_2(x)C_t(x),&b_x&=\frac{f_3(x)C_t(x)}{1+h_x}.
+C_t(x)&=t^2\mathop{\mathrm{sinc}}\nolimits ^2(xt/2),&h_x&=f_2(x)C_t(x),&b_x&=\frac{f_3(x)C_t(x)}{1+h_x}.
 \end{aligned}
 ```
 
@@ -656,17 +656,17 @@ C_t(x)&=t^2\operatorname{sinc}^2(xt/2),&h_x&=f_2(x)C_t(x),&b_x&=\frac{f_3(x)C_t(
 
 按鞍点参数 $`u`$ 分为近翼、中翼、深翼。区间端点允许重合
 
-给定正数 $`W`$，把积分记作 $`J_W(l,r)=\sqrt W\int_l^r\operatorname{Re}G(t)\,dt`$。各情形将分别证明
+给定正数 $`W`$，把积分记作 $`J_W(l,r)=\sqrt W\int_l^r\mathop{\mathrm{Re}}\nolimits G(t)\,dt`$。各情形将分别证明
 
 ```math
 |\Phi(t)|\le Wt^3/3\quad(t\ge0),\qquad
 2L(t)\le Wt^2/(1-t^2)\quad(0\le t<1). \tag{17}
 ```
 
-**主段。** 当 $`0\le t\le1`$，由 $`M\ge21`$ 得 $`0.999\le\operatorname{Re}\mathcal A\le1`$， $`|\operatorname{Im}\mathcal A|\le1.01t`$。令 $`x=t\sqrt W`$， $`0<w\le W`$，用正弦和余弦的初等界得
+**主段。** 当 $`0\le t\le1`$，由 $`M\ge21`$ 得 $`0.999\le\mathop{\mathrm{Re}}\nolimits \mathcal A\le1`$， $`|\mathop{\mathrm{Im}}\nolimits \mathcal A|\le1.01t`$。令 $`x=t\sqrt W`$， $`0<w\le W`$，用正弦和余弦的初等界得
 
 ```math
-\operatorname{Re}G(t)\ge e^{-L(t)}B_w(x),\qquad
+\mathop{\mathrm{Re}}\nolimits G(t)\ge e^{-L(t)}B_w(x),\qquad
 B_w(x)=0.999-\frac{x^6/18+1.01x^4/3}{w} .
 ```
 
@@ -724,11 +724,11 @@ t^2-(1+t^2)t^2E(x)\le h_x\le t^2,\qquad
 0\le\frac{t^2}{1+t^2}-b_x\le t^2E(x).
 ```
 
-后一式右界用 $`b_x\ge h_x/(1+t^2)`$。左界用 $`f_3\le1`$、 $`f_2\ge1-x^2/12`$ 和 $`\operatorname{sinc}^2 z\,(1+z^2/3)\le1`$。最后一式在 $`z\ge\pi/2`$ 时直接成立，较小时令 $`g=z^2-(1+z^2/3)\sin^2z`$，有 $`\tfrac32g''=(\sin z-z\cos z)(5\sin z+z\cos z)+z^2\sin^2z\ge0`$。
+后一式右界用 $`b_x\ge h_x/(1+t^2)`$。左界用 $`f_3\le1`$、 $`f_2\ge1-x^2/12`$ 和 $`\mathop{\mathrm{sinc}}\nolimits ^2 z\,(1+z^2/3)\le1`$。最后一式在 $`z\ge\pi/2`$ 时直接成立，较小时令 $`g=z^2-(1+z^2/3)\sin^2z`$，有 $`\tfrac32g''=(\sin z-z\cos z)(5\sin z+z\cos z)+z^2\sin^2z\ge0`$。
 
 同一对的两个偏差都在 $`[0,t^2E(Y)]`$ 内。相减、求和后从 0 积分即得相位界。又由 $`\log v\le v-1`$，当 $`t<1`$ 有 $`0\le\log(1+t^2)-2\ell_t(x)\le t^2E(x)/(1-t^2)`$，逐对相减即得 (17)。
 
-**验证 (18) 的前提。** 若 $`0<X\le Y`$、 $`0\le Xt\le\pi`$，则 $`C_t(Y)\le C_t(X)`$。在 $`Yt/2\le\pi`$ 用正弦商递减，越过 $`\pi`$ 后用 $`1/\pi\le\operatorname{sinc}(Xt/2)/2`$。由对数差的下界得
+**验证 (18) 的前提。** 若 $`0<X\le Y`$、 $`0\le Xt\le\pi`$，则 $`C_t(Y)\le C_t(X)`$。在 $`Yt/2\le\pi`$ 用正弦商递减，越过 $`\pi`$ 后用 $`1/\pi\le\mathop{\mathrm{sinc}}\nolimits (Xt/2)/2`$。由对数差的下界得
 
 ```math
 2(\ell_t(X)-\ell_t(Y))\ge (f_2(X)-f_2(Y))\frac{C_t(X)}{1+C_t(X)}. \tag{20}
@@ -751,7 +751,7 @@ Z&=p^2(1-c_1^2p^2/24)^2,& H_0&=Z/(1+Z).
 \end{aligned}
 ```
 
-各行都满足 $`1-c_1^2p^2/24\ge0`$、 $`l^2p^2\le36`$。因为 $`Xt\le\pi`$， $`C_t(X)\ge C_p(X)`$，用 $`\operatorname{sinc}z\ge1-z^2/6`$ 就有 $`C_t(X)/(1+C_t(X))\ge H_0`$。
+各行都满足 $`1-c_1^2p^2/24\ge0`$、 $`l^2p^2\le36`$。因为 $`Xt\le\pi`$， $`C_t(X)\ge C_p(X)`$，用 $`\mathop{\mathrm{sinc}}\nolimits z\ge1-z^2/6`$ 就有 $`C_t(X)/(1+C_t(X))\ge H_0`$。
 
 对第一组还有 $`Y\ge l+X`$。若 $`Yt/2\le\pi`$，用第 13 页的正弦商估计，
 
@@ -1006,7 +1006,7 @@ $`\pi\le t\le\pi M`$。一次余弦项已经足够
 令 $`\rho=e^{-1/M}`$、 $`\zeta=\rho e^{\mathrm it/M}`$，记
 
 ```math
-S_j=\frac{\rho^{j+1}}{1-\rho}-\operatorname{Re}\frac{\zeta^{j+1}}{1-\zeta}.
+S_j=\frac{\rho^{j+1}}{1-\rho}-\mathop{\mathrm{Re}}\nolimits \frac{\zeta^{j+1}}{1-\zeta}.
 ```
 
 因 $`S_{j-1}-S_j=\rho^j(1-\cos(jt/M))`$，第一组分母项之和至少为 $`S_0-S_m`$。由 $`\rho^m=e^{-u}`$、 $`|1-\zeta|\ge1-\rho`$、 $`\rho/(1-\rho)\le M`$ 得 $`S_m\le2e^{-u}M`$。另一方面，令 $`s=\sin(t/(2M))`$，通分得
