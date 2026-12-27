@@ -1,0 +1,16 @@
+.lake/
+.verify/
+*.olean
+*.ilean
+__pycache__/
+*.py[cod]
+node_modules/
+manuscript/qa/
+manuscript/layout.json
+manuscript/screen-*.png
+manuscript/paper.html
+manuscript/paper.pdf
+manuscript/paper.md
+manuscript/review-copy.md
+.DS_Store
+Thumbs.db

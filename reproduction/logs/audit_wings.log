@@ -1,0 +1,6 @@
+Near    2 gains, 6+4 bands (0.3882, 0.3429), 9 windows, 2 outer cases
+Middle  8 x 12 cells, 192 one-sided exp bounds, 16 endpoints, 6 bands (0.2459)
+Deep    4 rectangles, 2 exponential envelopes, 3 bands (0.144)
+Shared  11 bridge bands (0.1366), 4 alternative remote cases (each <= 0.035)
+Scope   Exact scalar bounds and interval coverage, conditional on analytic lemmas
+WINGS_OK  near >= 0.03, middle >= 0.055, deep >= 0.195

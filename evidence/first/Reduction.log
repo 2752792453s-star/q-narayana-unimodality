@@ -1,0 +1,26 @@
+def Narayana.Original : ℕ → ℕ → ℕ → Poly → Prop :=
+fun n m k p => p * G m (n - m) = G m m * G k (n - k) * G (k + m) (n - (k + m))
+def Narayana.Row : ℕ → ℕ → ℕ → Prop :=
+fun n m k =>
+  ∃ p,
+    Original n m k p ∧
+      (∀ (q : Poly), Original n m k q → q = p) ∧
+        (∀ (i : ℕ), 0 ≤ Polynomial.coeff p i) ∧
+          MonotoneOn (fun i => Polynomial.coeff p i) (Set.Iic (Polynomial.natDegree p / 2)) ∧
+            AntitoneOn (fun i => Polynomial.coeff p i) (Set.Ici (Polynomial.natDegree p / 2))
+Narayana.four_sevens :
+  Original 5 3 1 (P 3 1 1) ∧
+    List.map (fun i => Polynomial.coeff (P 3 1 1) i) (List.range 12) = [1, 2, 3, 5, 7, 7, 7, 7, 5, 3, 2, 1]
+Narayana.large_row {n m k : ℕ} (hm : m ≤ n) (hk : k ≤ n - m) (ht : 108 ≤ m) : Row n m k
+Narayana.large_strict {m : ℕ} (hm : 108 ≤ m) : StrictAt m
+Narayana.complete_reduction (hc : Word.series 1 107 = true) : Conjecture1 ∧ StrictStatement
+Narayana.from_checked_and_Qin (hc : Check.batch 1 239 = true) (hq : QinRange 240) : Conjecture1
+Narayana.strict_from_checked_and_Qin (hc : Check.batch 1 239 = true) (hq : QinRange 240) (m : ℕ) : 1 ≤ m → StrictAt m
+'Narayana.four_sevens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.G_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.middle240' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.large_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.large_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.complete_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.from_checked_and_Qin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.strict_from_checked_and_Qin' depends on axioms: [propext, Classical.choice, Quot.sound]

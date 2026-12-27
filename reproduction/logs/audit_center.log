@@ -1,0 +1,6 @@
+PASS center: m >= 108, v >= 18. Displayed upper bounds round upward.
+  Leg 1: moment constant <= 6.60394846, edge <= 0.03188512
+  Leg 2: pointwise caps (wide, thin, narrow) <= 0.02184192, 0.00022404, 0.00021229
+  Leg 3: decay >= 0.17. Leg 4: denominator/m >= 0.78, wall/m <= 0.47799134
+  Legs 3+4: normalized loss <= 0.03667283 < 0.05
+  Normalized contour > 0.18 - 0.05 - 0.05 = 0.08

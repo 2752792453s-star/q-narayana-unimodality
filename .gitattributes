@@ -1,0 +1,10 @@
+# Preserve the exact historical input and audit bytes on every platform.
+* -text
+*.pdf binary
+*.png binary
+/docs/*.html linguist-generated=true
+/notes/*.md linguist-documentation=true
+/manuscript/** linguist-documentation=true
+/evidence/** linguist-generated=true
+/reproduction/logs/** linguist-generated=true
+*.lean linguist-language=Lean

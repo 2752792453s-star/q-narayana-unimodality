@@ -1,0 +1,94 @@
+def Narayana.Conjecture1 : Prop :=
+∀ (n m k : ℕ), m ≤ n → k ≤ n - m → Narayana.Row n m k
+def Narayana.Row : ℕ → ℕ → ℕ → Prop :=
+fun n m k =>
+  ∃ p,
+    Narayana.Original n m k p ∧
+      (∀ (q : Narayana.Poly), Narayana.Original n m k q → q = p) ∧
+        (∀ (i : ℕ), 0 ≤ Polynomial.coeff p i) ∧
+          MonotoneOn (fun i => Polynomial.coeff p i) (Set.Iic (Polynomial.natDegree p / 2)) ∧
+            AntitoneOn (fun i => Polynomial.coeff p i) (Set.Ici (Polynomial.natDegree p / 2))
+def Narayana.Original : ℕ → ℕ → ℕ → Narayana.Poly → Prop :=
+fun n m k p => p * Narayana.G m (n - m) = Narayana.G m m * Narayana.G k (n - k) * Narayana.G (k + m) (n - (k + m))
+def Narayana.FactorialStatement : Prop :=
+∀ (m a b : ℕ),
+  ∃ p,
+    p * (Narayana.qFact m * Narayana.qFact a * Narayana.qFact b * Narayana.qFact (m + a) * Narayana.qFact (m + b)) =
+        Narayana.qFact (2 * m) * Narayana.qFact (a + b) * Narayana.qFact (m + a + b) ∧
+      (∀ (q : Polynomial ℤ), Narayana.Equation m a b q → q = p) ∧
+        p.natDegree = m * m + 2 * a * b ∧
+          (∀ (i j : ℕ), i + j = p.natDegree → p.coeff i = p.coeff j) ∧
+            (∀ i ≤ p.natDegree, 0 < p.coeff i) ∧
+              (∀ (i j : ℕ), i ≤ j → 2 * j ≤ p.natDegree → p.coeff i ≤ p.coeff j) ∧
+                ∀ (i j : ℕ), i ≤ j → p.natDegree ≤ 2 * i → p.coeff j ≤ p.coeff i
+def Narayana.StrictStatement : Prop :=
+∀ (n m k : ℕ) (p : Narayana.Poly),
+  m ≤ n →
+    k < n - m →
+      0 < m →
+        0 < k →
+          Narayana.Original n m k p →
+            ∀ (j : ℕ),
+              j + 1 ≤ Polynomial.natDegree p / 2 →
+                if n = 5 ∧ m = 3 ∧ k = 1 ∧ j = 4 then Polynomial.coeff p j = Polynomial.coeff p (j + 1)
+                else Polynomial.coeff p j < Polynomial.coeff p (j + 1)
+def Narayana.PeakStatement : Prop :=
+∀ (n m k : ℕ) (p : Narayana.Poly),
+  m ≤ n →
+    k < n - m →
+      0 < m →
+        0 < k →
+          Narayana.Original n m k p →
+            ∀ (i : ℕ),
+              (∀ (j : ℕ), Polynomial.coeff p j ≤ Polynomial.coeff p i) ↔
+                if n = 5 ∧ m = 3 ∧ k = 1 then 4 ≤ i ∧ i ≤ 7
+                else i = Polynomial.natDegree p / 2 ∨ i = (Polynomial.natDegree p + 1) / 2
+Narayana.conjecture1 : Narayana.Conjecture1
+Narayana.strict_all (m : ℕ) : 1 ≤ m → Narayana.StrictAt m
+Narayana.strict_original : Narayana.StrictStatement
+Narayana.degree_and_mirror {n m k : ℕ} {p : Narayana.Poly} (hm : m ≤ n) (hk : k ≤ n - m)
+  (h : Narayana.Original n m k p) :
+  Polynomial.natDegree p = m * m + 2 * k * (n - m - k) ∧
+    ∀ (i j : ℕ), i + j = Polynomial.natDegree p → Polynomial.coeff p i = Polynomial.coeff p j
+Narayana.odd_peak {n m k : ℕ} {p : Narayana.Poly} (hm : m ≤ n) (hk : k ≤ n - m) (h : Narayana.Original n m k p)
+  (ho : Polynomial.natDegree p % 2 = 1) :
+  Polynomial.coeff p (Polynomial.natDegree p / 2) = Polynomial.coeff p (Polynomial.natDegree p / 2 + 1)
+Narayana.four_sevens :
+  Narayana.Original 5 3 1 (Narayana.P 3 1 1) ∧
+    List.map (fun i => Polynomial.coeff (Narayana.P 3 1 1) i) (List.range 12) = [1, 2, 3, 5, 7, 7, 7, 7, 5, 3, 2, 1]
+Narayana.complete_reduction (hc : Narayana.Word.series 1 107 = true) : Narayana.Conjecture1 ∧ Narayana.StrictStatement
+Narayana.peak_positions : Narayana.PeakStatement
+Narayana.in_full (n m k : ℕ) (hm : m ≤ n) (hk : k ≤ n - m) :
+  have F := fun s => ∏ r ∈ Finset.range s, ∑ j ∈ Finset.range (r + 1), Polynomial.X ^ j;
+  have b := n - m - k;
+  have d := m * m + 2 * k * b;
+  have den := F m * F k * F b * F (m + k) * F (m + b);
+  have num := F (2 * m) * F (k + b) * F n;
+  den ≠ 0 ∧
+    ∃ p,
+      (∀ (q : Polynomial ℤ), q * den = num ↔ q = p) ∧
+        p.natDegree = d ∧
+          (∀ i ≤ d, 0 < p.coeff i ∧ p.coeff i = p.coeff (d - i)) ∧
+            (∀ (i j : ℕ), i ≤ j → j ≤ d / 2 → p.coeff i ≤ p.coeff j) ∧
+              (∀ (i j : ℕ), d / 2 ≤ i → i ≤ j → p.coeff j ≤ p.coeff i) ∧
+                (0 < m →
+                  0 < k →
+                    0 < b →
+                      (∀ (i : ℕ), i + 1 ≤ d / 2 → (p.coeff i = p.coeff (i + 1) ↔ n = 5 ∧ m = 3 ∧ k = 1 ∧ i = 4)) ∧
+                        ∀ (i : ℕ),
+                          (∀ (j : ℕ), p.coeff j ≤ p.coeff i) ↔
+                            if n = 5 ∧ m = 3 ∧ k = 1 then 4 ≤ i ∧ i ≤ 7 else i = d / 2 ∨ i = (d + 1) / 2)
+'Narayana.four_sevens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.middle108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.positive_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.Start.small_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.large_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.Word.checked' depends on axioms: [propext]
+'Narayana.complete_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.conjecture1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.factorial_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.strict_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.strict_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.peak_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.earlier_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.in_full' depends on axioms: [propext, Classical.choice, Quot.sound]

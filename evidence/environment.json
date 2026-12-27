@@ -1,0 +1,30 @@
+{
+  "dependency_revisions": {
+    "Cli": "91c18fa62838ad0ab7384c03c9684d99d306e1da",
+    "LeanSearchClient": "99657ad92e23804e279f77ea6dbdeebaa1317b98",
+    "Qq": "dea6a3361fa36d5a13f87333dc506ada582e025c",
+    "aesop": "725ac8cd67acd70a7beaf47c3725e23484c1ef50",
+    "batteries": "8da40b72fece29b7d3fe3d768bac4c8910ce9bee",
+    "importGraph": "d768126816be17600904726ca7976b185786e6b9",
+    "plausible": "dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805",
+    "proofwidgets": "556caed0eadb7901e068131d1be208dd907d07a2"
+  },
+  "lean": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "lean_exe_sha256": "20bc808248e38cf072f84f4eb389f8f98e5925d703bcbfa400d9dd44f310c4db",
+  "local_archive_sha256": {
+    "Cli-91c18fa62838ad0ab7384c03c9684d99d306e1da.zip": "e813953864346a56a9cec69b7470c8665973ea7553886c22cf69c9f5c6293ed2",
+    "LeanSearchClient-99657ad92e23804e279f77ea6dbdeebaa1317b98.zip": "9806312fafb0aa5410df6f15a2aa3aa1b88591fa83a315e4585a82d6706ee675",
+    "Qq-dea6a3361fa36d5a13f87333dc506ada582e025c.zip": "035464751717e90497329f6157499852ef33123c91bd44646c7c3790c27acc62",
+    "aesop-725ac8cd67acd70a7beaf47c3725e23484c1ef50.zip": "e4e0c63517134b22df14bb686782b2d5a956135eab956d6903f1ecf4136bac9a",
+    "batteries-8da40b72fece29b7d3fe3d768bac4c8910ce9bee.zip": "ba02c37a8fdbd25f03c4abc2ee706ddbc85b604fbe2be40193f430232a8d18a8",
+    "importGraph-d768126816be17600904726ca7976b185786e6b9.zip": "7015cf7bdf8971c1c8067ca1ab4ee1392a5a8a7bf73cc04dae3853372eebe77c",
+    "lean-4.24.0-windows.tar.zst": "79538bdf102cb03d64b1930a96bfb5b3f52f01b21d8bac8b5d693d2e06a2d5a7",
+    "mathlib-v4.24.0.zip": "315d5ff65019fe69200d6d895d8e90337450cdbf3d86a600b587ffafca23f0a2",
+    "plausible-dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805.zip": "b920ca35f1c61334cbdc40d4d7de7a0924622335fd91921789932349e76686bc",
+    "proofwidgets-556caed0eadb7901e068131d1be208dd907d07a2.zip": "fe46426514c971d09fe788e768bd2a87c8727f92202b41f25961a52aa3193604"
+  },
+  "mathlib": "v4.24.0",
+  "mathlib_manifest_sha256": "d1208145605d20579ecc91977126e7647e0216a3f7b7d2b9a55d33d040bcd0b8",
+  "python": "3.12.10",
+  "scope": "Local archive and tool identity only. The project reuses external prebuilt Mathlib dependencies and does not reverify their entire source tree."
+}

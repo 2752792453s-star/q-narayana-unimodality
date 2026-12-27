@@ -1,0 +1,57 @@
+def Narayana.Conjecture1 : Prop :=
+∀ (n m k : ℕ), m ≤ n → k ≤ n - m → Narayana.Row n m k
+def Narayana.Row : ℕ → ℕ → ℕ → Prop :=
+fun n m k =>
+  ∃ p,
+    Narayana.Original n m k p ∧
+      (∀ (q : Narayana.Poly), Narayana.Original n m k q → q = p) ∧
+        (∀ (i : ℕ), 0 ≤ Polynomial.coeff p i) ∧
+          MonotoneOn (fun i => Polynomial.coeff p i) (Set.Iic (Polynomial.natDegree p / 2)) ∧
+            AntitoneOn (fun i => Polynomial.coeff p i) (Set.Ici (Polynomial.natDegree p / 2))
+def Narayana.Original : ℕ → ℕ → ℕ → Narayana.Poly → Prop :=
+fun n m k p => p * Narayana.G m (n - m) = Narayana.G m m * Narayana.G k (n - k) * Narayana.G (k + m) (n - (k + m))
+def Narayana.StrictStatement : Prop :=
+∀ (n m k : ℕ) (p : Narayana.Poly),
+  m ≤ n →
+    k < n - m →
+      0 < m →
+        0 < k →
+          Narayana.Original n m k p →
+            ∀ (j : ℕ),
+              j + 1 ≤ Polynomial.natDegree p / 2 →
+                if n = 5 ∧ m = 3 ∧ k = 1 ∧ j = 4 then Polynomial.coeff p j = Polynomial.coeff p (j + 1)
+                else Polynomial.coeff p j < Polynomial.coeff p (j + 1)
+Narayana.conjecture1 : Narayana.Conjecture1
+Narayana.strict_all (m : ℕ) : 1 ≤ m → Narayana.StrictAt m
+Narayana.strict_original : Narayana.StrictStatement
+Narayana.degree_and_mirror {n m k : ℕ} {p : Narayana.Poly} (hm : m ≤ n) (hk : k ≤ n - m)
+  (h : Narayana.Original n m k p) :
+  Polynomial.natDegree p = m * m + 2 * k * (n - m - k) ∧
+    ∀ (i j : ℕ), i + j = Polynomial.natDegree p → Polynomial.coeff p i = Polynomial.coeff p j
+Narayana.odd_peak {n m k : ℕ} {p : Narayana.Poly} (hm : m ≤ n) (hk : k ≤ n - m) (h : Narayana.Original n m k p)
+  (ho : Polynomial.natDegree p % 2 = 1) :
+  Polynomial.coeff p (Polynomial.natDegree p / 2) = Polynomial.coeff p (Polynomial.natDegree p / 2 + 1)
+Narayana.four_sevens :
+  Narayana.Original 5 3 1 (Narayana.P 3 1 1) ∧
+    List.map (fun i => Polynomial.coeff (Narayana.P 3 1 1) i) (List.range 12) = [1, 2, 3, 5, 7, 7, 7, 7, 5, 3, 2, 1]
+Narayana.complete_reduction (hc : Narayana.Check.batch 1 239 = true) (hv : Narayana.Start.test 3845 = true) :
+  Narayana.Conjecture1 ∧ Narayana.StrictStatement
+Narayana.large_row {n m k : ℕ} (hm : m ≤ n) (hk : k ≤ n - m) (ht : 240 ≤ m) : Narayana.Row n m k
+Narayana.large_strict {m : ℕ} (hm : 240 ≤ m) : Narayana.StrictAt m
+Narayana.one_check (hc : Narayana.Check.batch 1 239 = true) : Narayana.Conjecture1 ∧ Narayana.StrictStatement
+'Narayana.four_sevens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.middle240' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.positive_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.complete_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.Start.test_passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.large_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.large_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.one_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.Check.checked' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Narayana.conjecture1' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Narayana.strict_all' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Narayana.strict_original' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]

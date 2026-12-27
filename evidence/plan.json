@@ -1,0 +1,1220 @@
+{
+  "entry_closure": [
+    "Narayana.lean",
+    "Narayana/Amplitude.lean",
+    "Narayana/AngleBands.lean",
+    "Narayana/ArcIncrement.lean",
+    "Narayana/ArrayProof.lean",
+    "Narayana/Attenuation.lean",
+    "Narayana/Bands.lean",
+    "Narayana/Barrier.lean",
+    "Narayana/Basic.lean",
+    "Narayana/Batch.lean",
+    "Narayana/Checking.lean",
+    "Narayana/CloseCase.lean",
+    "Narayana/CloseLast.lean",
+    "Narayana/Compute.lean",
+    "Narayana/Contour.lean",
+    "Narayana/CoreArea.lean",
+    "Narayana/Corners.lean",
+    "Narayana/DeepCircle.lean",
+    "Narayana/Denominator.lean",
+    "Narayana/Derivations.lean",
+    "Narayana/Diagonal.lean",
+    "Narayana/Digits.lean",
+    "Narayana/Direct.lean",
+    "Narayana/Edge.lean",
+    "Narayana/EulerLimit.lean",
+    "Narayana/Existence.lean",
+    "Narayana/Exponential.lean",
+    "Narayana/Extraction.lean",
+    "Narayana/FirstBlock.lean",
+    "Narayana/FourLegs.lean",
+    "Narayana/Gaussian.lean",
+    "Narayana/GeometricArc.lean",
+    "Narayana/Grades.lean",
+    "Narayana/GridHead.lean",
+    "Narayana/Harmonic.lean",
+    "Narayana/Head.lean",
+    "Narayana/HeadFunction.lean",
+    "Narayana/Height.lean",
+    "Narayana/HighWall.lean",
+    "Narayana/Hyperbolic.lean",
+    "Narayana/Join.lean",
+    "Narayana/JoinConstants.lean",
+    "Narayana/KernelCases.lean",
+    "Narayana/LatticeRect.lean",
+    "Narayana/LiftAngle.lean",
+    "Narayana/LocalBounds.lean",
+    "Narayana/LogComponents.lean",
+    "Narayana/LogKernel.lean",
+    "Narayana/LowProof.lean",
+    "Narayana/MainArc.lean",
+    "Narayana/MediumCells.lean",
+    "Narayana/MediumGrid.lean",
+    "Narayana/MiddleCircle.lean",
+    "Narayana/MiddleProof.lean",
+    "Narayana/Mixture.lean",
+    "Narayana/Moments.lean",
+    "Narayana/Monomials.lean",
+    "Narayana/Normalize.lean",
+    "Narayana/Numerator.lean",
+    "Narayana/Operators.lean",
+    "Narayana/OscSum.lean",
+    "Narayana/Oscillation.lean",
+    "Narayana/OuterRadius.lean",
+    "Narayana/PadLow.lean",
+    "Narayana/Padding.lean",
+    "Narayana/Pairing.lean",
+    "Narayana/PakPanova.lean",
+    "Narayana/PartitionDigits.lean",
+    "Narayana/Partitions.lean",
+    "Narayana/Peak.lean",
+    "Narayana/Pfaff.lean",
+    "Narayana/Phase.lean",
+    "Narayana/Plateau.lean",
+    "Narayana/Pointwise.lean",
+    "Narayana/Product.lean",
+    "Narayana/Radial.lean",
+    "Narayana/Ratio.lean",
+    "Narayana/RationalPart.lean",
+    "Narayana/Reduction.lean",
+    "Narayana/Reflect.lean",
+    "Narayana/Remote.lean",
+    "Narayana/Result.lean",
+    "Narayana/SatCircle.lean",
+    "Narayana/ScaleIntegral.lean",
+    "Narayana/Second.lean",
+    "Narayana/Semigroup.lean",
+    "Narayana/Shape.lean",
+    "Narayana/ShapeFactors.lean",
+    "Narayana/Shift.lean",
+    "Narayana/Shoulder.lean",
+    "Narayana/Shrink.lean",
+    "Narayana/SincSquare.lean",
+    "Narayana/SineScale.lean",
+    "Narayana/Slices.lean",
+    "Narayana/SmallArguments.lean",
+    "Narayana/SmallBands.lean",
+    "Narayana/SmallBounds.lean",
+    "Narayana/SmallBoxes.lean",
+    "Narayana/SmallCheck.lean",
+    "Narayana/SmallEnd.lean",
+    "Narayana/SmallLoss.lean",
+    "Narayana/SmallProduct.lean",
+    "Narayana/SmallSums.lean",
+    "Narayana/Splitting.lean",
+    "Narayana/Statement.lean",
+    "Narayana/Steps.lean",
+    "Narayana/Strict.lean",
+    "Narayana/StrictTerms.lean",
+    "Narayana/Symmetry.lean",
+    "Narayana/TailBudget.lean",
+    "Narayana/Tails.lean",
+    "Narayana/Third.lean",
+    "Narayana/Tilt.lean",
+    "Narayana/Transfer.lean",
+    "Narayana/Vandermonde.lean",
+    "Narayana/Variance.lean",
+    "Narayana/WallUpper.lean",
+    "Narayana/Weights.lean",
+    "Narayana/WeightsArc.lean",
+    "Narayana/WideControl.lean",
+    "Narayana/Word.lean",
+    "Narayana/WordBound.lean",
+    "Narayana/WordChecks.lean",
+    "Narayana/WordChunks.lean",
+    "Narayana/WordMask.lean",
+    "Narayana/WordProof.lean",
+    "Narayana/WordReduction.lean",
+    "Narayana/Words/R001.lean",
+    "Narayana/Words/R002.lean",
+    "Narayana/Words/R003.lean",
+    "Narayana/Words/R004.lean",
+    "Narayana/Words/R005.lean",
+    "Narayana/Words/R006.lean",
+    "Narayana/Words/R007.lean",
+    "Narayana/Words/R008.lean",
+    "Narayana/Words/R009.lean",
+    "Narayana/Words/R010.lean",
+    "Narayana/Words/R011.lean",
+    "Narayana/Words/R012.lean",
+    "Narayana/Words/R013.lean",
+    "Narayana/Words/R014.lean",
+    "Narayana/Words/R015.lean",
+    "Narayana/Words/R016.lean",
+    "Narayana/Words/R017.lean",
+    "Narayana/Words/R018.lean",
+    "Narayana/Words/R019.lean",
+    "Narayana/Words/R020.lean",
+    "Narayana/Words/R021.lean",
+    "Narayana/Words/R022.lean",
+    "Narayana/Words/R023.lean",
+    "Narayana/Words/R024.lean",
+    "Narayana/Words/R025.lean",
+    "Narayana/Words/R026.lean",
+    "Narayana/Words/R027.lean",
+    "Narayana/Words/R028.lean",
+    "Narayana/Words/R029.lean",
+    "Narayana/Words/R030.lean",
+    "Narayana/Words/R031.lean",
+    "Narayana/Words/R032.lean",
+    "Narayana/Words/R033.lean",
+    "Narayana/Words/R034.lean",
+    "Narayana/Words/R035.lean",
+    "Narayana/Words/R036.lean",
+    "Narayana/Words/R037.lean",
+    "Narayana/Words/R038.lean",
+    "Narayana/Words/R039.lean",
+    "Narayana/Words/R040.lean",
+    "Narayana/Words/R041.lean",
+    "Narayana/Words/R042.lean",
+    "Narayana/Words/R043.lean",
+    "Narayana/Words/R044.lean",
+    "Narayana/Words/R045.lean",
+    "Narayana/Words/R046.lean",
+    "Narayana/Words/R047.lean",
+    "Narayana/Words/R048.lean",
+    "Narayana/Words/R049.lean",
+    "Narayana/Words/R050.lean",
+    "Narayana/Words/R051.lean",
+    "Narayana/Words/R052.lean",
+    "Narayana/Words/R053.lean",
+    "Narayana/Words/R054.lean",
+    "Narayana/Words/R055.lean",
+    "Narayana/Words/R056.lean",
+    "Narayana/Words/R057.lean",
+    "Narayana/Words/R058.lean",
+    "Narayana/Words/R059.lean",
+    "Narayana/Words/R060.lean",
+    "Narayana/Words/R061.lean",
+    "Narayana/Words/R062.lean",
+    "Narayana/Words/R063.lean",
+    "Narayana/Words/R064.lean",
+    "Narayana/Words/R065.lean",
+    "Narayana/Words/R066.lean",
+    "Narayana/Words/R067.lean",
+    "Narayana/Words/R068.lean",
+    "Narayana/Words/R069.lean",
+    "Narayana/Words/R070.lean",
+    "Narayana/Words/R071.lean",
+    "Narayana/Words/R072.lean",
+    "Narayana/Words/R073.lean",
+    "Narayana/Words/R074.lean",
+    "Narayana/Words/R075.lean",
+    "Narayana/Words/R076.lean",
+    "Narayana/Words/R077.lean",
+    "Narayana/Words/R078.lean",
+    "Narayana/Words/R079.lean",
+    "Narayana/Words/R080.lean",
+    "Narayana/Words/R081.lean",
+    "Narayana/Words/R082.lean",
+    "Narayana/Words/R083.lean",
+    "Narayana/Words/R084.lean",
+    "Narayana/Words/R085.lean",
+    "Narayana/Words/R086.lean",
+    "Narayana/Words/R087.lean",
+    "Narayana/Words/R088.lean",
+    "Narayana/Words/R089.lean",
+    "Narayana/Words/R090.lean",
+    "Narayana/Words/R091.lean",
+    "Narayana/Words/R092.lean",
+    "Narayana/Words/R093.lean",
+    "Narayana/Words/R094.lean",
+    "Narayana/Words/R095.lean",
+    "Narayana/Words/R096.lean",
+    "Narayana/Words/R097.lean",
+    "Narayana/Words/R098.lean",
+    "Narayana/Words/R099.lean",
+    "Narayana/Words/R100.lean",
+    "Narayana/Words/R101.lean",
+    "Narayana/Words/R102.lean",
+    "Narayana/Words/R103.lean",
+    "Narayana/Words/R104.lean",
+    "Narayana/Words/R105.lean",
+    "Narayana/Words/R106.lean",
+    "Narayana/Words/R107.lean"
+  ],
+  "imports": {
+    "Narayana.lean": [
+      "Narayana/Plateau.lean",
+      "Narayana/Reflect.lean",
+      "Narayana/Statement.lean",
+      "Narayana/WordChecks.lean"
+    ],
+    "Narayana/Amplitude.lean": [
+      "Narayana/Phase.lean"
+    ],
+    "Narayana/AngleBands.lean": [
+      "Narayana/GridHead.lean"
+    ],
+    "Narayana/ArcIncrement.lean": [
+      "Narayana/SmallLoss.lean"
+    ],
+    "Narayana/ArrayProof.lean": [
+      "Narayana/Compute.lean"
+    ],
+    "Narayana/Attenuation.lean": [
+      "Narayana/Height.lean"
+    ],
+    "Narayana/Bands.lean": [
+      "Narayana/Shoulder.lean",
+      "Narayana/TailBudget.lean"
+    ],
+    "Narayana/Barrier.lean": [
+      "Narayana/Ratio.lean"
+    ],
+    "Narayana/Basic.lean": [],
+    "Narayana/Batch.lean": [
+      "Narayana/Compute.lean"
+    ],
+    "Narayana/Checking.lean": [
+      "Narayana/Batch.lean",
+      "Narayana/Reduction.lean",
+      "Narayana/Steps.lean"
+    ],
+    "Narayana/CloseCase.lean": [
+      "Narayana/CloseLast.lean",
+      "Narayana/SmallBands.lean"
+    ],
+    "Narayana/CloseLast.lean": [
+      "Narayana/SmallEnd.lean"
+    ],
+    "Narayana/Compute.lean": [],
+    "Narayana/Contour.lean": [
+      "Narayana/Shape.lean"
+    ],
+    "Narayana/CoreArea.lean": [
+      "Narayana/Peak.lean"
+    ],
+    "Narayana/Corners.lean": [
+      "Narayana/PakPanova.lean",
+      "Narayana/Reduction.lean"
+    ],
+    "Narayana/DeepCircle.lean": [
+      "Narayana/LatticeRect.lean",
+      "Narayana/WideControl.lean"
+    ],
+    "Narayana/Denominator.lean": [
+      "Narayana/Barrier.lean",
+      "Narayana/WeightsArc.lean"
+    ],
+    "Narayana/Derivations.lean": [
+      "Narayana/Monomials.lean"
+    ],
+    "Narayana/Diagonal.lean": [
+      "Narayana/Basic.lean"
+    ],
+    "Narayana/Digits.lean": [
+      "Narayana/Diagonal.lean",
+      "Narayana/Gaussian.lean"
+    ],
+    "Narayana/Direct.lean": [
+      "Narayana/CloseCase.lean",
+      "Narayana/DeepCircle.lean",
+      "Narayana/Join.lean",
+      "Narayana/MediumGrid.lean",
+      "Narayana/MiddleCircle.lean",
+      "Narayana/WordReduction.lean"
+    ],
+    "Narayana/Edge.lean": [
+      "Narayana/Exponential.lean",
+      "Narayana/Pointwise.lean"
+    ],
+    "Narayana/EulerLimit.lean": [
+      "Narayana/Mixture.lean"
+    ],
+    "Narayana/Existence.lean": [
+      "Narayana/Splitting.lean"
+    ],
+    "Narayana/Exponential.lean": [
+      "Narayana/Contour.lean"
+    ],
+    "Narayana/Extraction.lean": [
+      "Narayana/Contour.lean"
+    ],
+    "Narayana/FirstBlock.lean": [
+      "Narayana/Phase.lean"
+    ],
+    "Narayana/FourLegs.lean": [
+      "Narayana/MainArc.lean",
+      "Narayana/TailBudget.lean"
+    ],
+    "Narayana/Gaussian.lean": [
+      "Narayana/Weights.lean"
+    ],
+    "Narayana/GeometricArc.lean": [
+      "Narayana/Bands.lean",
+      "Narayana/Harmonic.lean"
+    ],
+    "Narayana/Grades.lean": [
+      "Narayana/Symmetry.lean"
+    ],
+    "Narayana/GridHead.lean": [
+      "Narayana/Ratio.lean",
+      "Narayana/Remote.lean"
+    ],
+    "Narayana/Harmonic.lean": [
+      "Narayana/Denominator.lean",
+      "Narayana/HighWall.lean"
+    ],
+    "Narayana/Head.lean": [
+      "Narayana/HeadFunction.lean"
+    ],
+    "Narayana/HeadFunction.lean": [
+      "Narayana/JoinConstants.lean"
+    ],
+    "Narayana/Height.lean": [
+      "Narayana/SincSquare.lean"
+    ],
+    "Narayana/HighWall.lean": [
+      "Narayana/FirstBlock.lean",
+      "Narayana/WallUpper.lean"
+    ],
+    "Narayana/Hyperbolic.lean": [
+      "Narayana/Normalize.lean"
+    ],
+    "Narayana/Join.lean": [
+      "Narayana/MiddleProof.lean",
+      "Narayana/OuterRadius.lean",
+      "Narayana/PadLow.lean",
+      "Narayana/SmallProduct.lean"
+    ],
+    "Narayana/JoinConstants.lean": [
+      "Narayana/Ratio.lean"
+    ],
+    "Narayana/KernelCases.lean": [
+      "Narayana/Checking.lean"
+    ],
+    "Narayana/LatticeRect.lean": [
+      "Narayana/AngleBands.lean",
+      "Narayana/Attenuation.lean"
+    ],
+    "Narayana/LiftAngle.lean": [
+      "Narayana/Height.lean"
+    ],
+    "Narayana/LocalBounds.lean": [
+      "Narayana/LogComponents.lean"
+    ],
+    "Narayana/LogComponents.lean": [
+      "Narayana/RationalPart.lean"
+    ],
+    "Narayana/LogKernel.lean": [
+      "Narayana/EulerLimit.lean"
+    ],
+    "Narayana/LowProof.lean": [
+      "Narayana/Partitions.lean"
+    ],
+    "Narayana/MainArc.lean": [
+      "Narayana/Edge.lean",
+      "Narayana/Moments.lean"
+    ],
+    "Narayana/MediumCells.lean": [
+      "Narayana/Attenuation.lean",
+      "Narayana/Exponential.lean",
+      "Narayana/FirstBlock.lean"
+    ],
+    "Narayana/MediumGrid.lean": [
+      "Narayana/MediumCells.lean"
+    ],
+    "Narayana/MiddleCircle.lean": [
+      "Narayana/AngleBands.lean"
+    ],
+    "Narayana/MiddleProof.lean": [
+      "Narayana/Strict.lean",
+      "Narayana/Tails.lean"
+    ],
+    "Narayana/Mixture.lean": [
+      "Narayana/Slices.lean"
+    ],
+    "Narayana/Moments.lean": [
+      "Narayana/Pointwise.lean"
+    ],
+    "Narayana/Monomials.lean": [
+      "Narayana/Gaussian.lean"
+    ],
+    "Narayana/Normalize.lean": [
+      "Narayana/Extraction.lean"
+    ],
+    "Narayana/Numerator.lean": [
+      "Narayana/OscSum.lean",
+      "Narayana/Second.lean",
+      "Narayana/WallUpper.lean"
+    ],
+    "Narayana/Operators.lean": [
+      "Narayana/Grades.lean"
+    ],
+    "Narayana/OscSum.lean": [
+      "Narayana/Head.lean"
+    ],
+    "Narayana/Oscillation.lean": [
+      "Narayana/Pairing.lean"
+    ],
+    "Narayana/OuterRadius.lean": [
+      "Narayana/Radial.lean"
+    ],
+    "Narayana/PadLow.lean": [
+      "Narayana/Padding.lean"
+    ],
+    "Narayana/Padding.lean": [
+      "Narayana/LowProof.lean"
+    ],
+    "Narayana/Pairing.lean": [
+      "Narayana/Existence.lean",
+      "Narayana/Hyperbolic.lean"
+    ],
+    "Narayana/PakPanova.lean": [
+      "Narayana/Semigroup.lean",
+      "Narayana/SmallBoxes.lean"
+    ],
+    "Narayana/PartitionDigits.lean": [
+      "Narayana/Digits.lean",
+      "Narayana/Partitions.lean"
+    ],
+    "Narayana/Partitions.lean": [
+      "Narayana/Steps.lean"
+    ],
+    "Narayana/Peak.lean": [
+      "Narayana/ScaleIntegral.lean"
+    ],
+    "Narayana/Pfaff.lean": [
+      "Narayana/Diagonal.lean"
+    ],
+    "Narayana/Phase.lean": [
+      "Narayana/SatCircle.lean"
+    ],
+    "Narayana/Plateau.lean": [
+      "Narayana/Result.lean"
+    ],
+    "Narayana/Pointwise.lean": [
+      "Narayana/LocalBounds.lean",
+      "Narayana/SmallArguments.lean"
+    ],
+    "Narayana/Product.lean": [
+      "Narayana/Shape.lean"
+    ],
+    "Narayana/Radial.lean": [
+      "Narayana/Oscillation.lean",
+      "Narayana/Shift.lean"
+    ],
+    "Narayana/Ratio.lean": [
+      "Narayana/Exponential.lean",
+      "Narayana/Oscillation.lean",
+      "Narayana/SineScale.lean"
+    ],
+    "Narayana/RationalPart.lean": [
+      "Narayana/Shift.lean"
+    ],
+    "Narayana/Reduction.lean": [
+      "Narayana/Existence.lean",
+      "Narayana/Gaussian.lean",
+      "Narayana/Product.lean"
+    ],
+    "Narayana/Reflect.lean": [
+      "Narayana/Strict.lean"
+    ],
+    "Narayana/Remote.lean": [
+      "Narayana/GeometricArc.lean"
+    ],
+    "Narayana/Result.lean": [
+      "Narayana/Direct.lean",
+      "Narayana/KernelCases.lean"
+    ],
+    "Narayana/SatCircle.lean": [
+      "Narayana/LiftAngle.lean",
+      "Narayana/OuterRadius.lean"
+    ],
+    "Narayana/ScaleIntegral.lean": [
+      "Narayana/Amplitude.lean",
+      "Narayana/Exponential.lean"
+    ],
+    "Narayana/Second.lean": [
+      "Narayana/JoinConstants.lean"
+    ],
+    "Narayana/Semigroup.lean": [
+      "Narayana/Derivations.lean"
+    ],
+    "Narayana/Shape.lean": [
+      "Narayana/Basic.lean"
+    ],
+    "Narayana/ShapeFactors.lean": [
+      "Narayana/Radial.lean",
+      "Narayana/SineScale.lean"
+    ],
+    "Narayana/Shift.lean": [
+      "Narayana/Tilt.lean"
+    ],
+    "Narayana/Shoulder.lean": [
+      "Narayana/CoreArea.lean"
+    ],
+    "Narayana/Shrink.lean": [
+      "Narayana/Denominator.lean",
+      "Narayana/SmallLoss.lean"
+    ],
+    "Narayana/SincSquare.lean": [
+      "Narayana/ShapeFactors.lean"
+    ],
+    "Narayana/SineScale.lean": [
+      "Narayana/SmallArguments.lean"
+    ],
+    "Narayana/Slices.lean": [
+      "Narayana/Variance.lean"
+    ],
+    "Narayana/SmallArguments.lean": [
+      "Narayana/Hyperbolic.lean"
+    ],
+    "Narayana/SmallBands.lean": [
+      "Narayana/ArcIncrement.lean"
+    ],
+    "Narayana/SmallBounds.lean": [
+      "Narayana/Partitions.lean"
+    ],
+    "Narayana/SmallBoxes.lean": [
+      "Narayana/ArrayProof.lean",
+      "Narayana/Digits.lean",
+      "Narayana/Product.lean"
+    ],
+    "Narayana/SmallCheck.lean": [
+      "Narayana/SmallBounds.lean"
+    ],
+    "Narayana/SmallEnd.lean": [
+      "Narayana/Transfer.lean"
+    ],
+    "Narayana/SmallLoss.lean": [
+      "Narayana/Attenuation.lean",
+      "Narayana/Bands.lean",
+      "Narayana/SmallSums.lean"
+    ],
+    "Narayana/SmallProduct.lean": [
+      "Narayana/SmallCheck.lean"
+    ],
+    "Narayana/SmallSums.lean": [
+      "Narayana/FirstBlock.lean",
+      "Narayana/Second.lean"
+    ],
+    "Narayana/Splitting.lean": [
+      "Narayana/Symmetry.lean",
+      "Narayana/Vandermonde.lean"
+    ],
+    "Narayana/Statement.lean": [
+      "Narayana/Result.lean"
+    ],
+    "Narayana/Steps.lean": [
+      "Narayana/ArrayProof.lean",
+      "Narayana/Existence.lean"
+    ],
+    "Narayana/Strict.lean": [
+      "Narayana/StrictTerms.lean"
+    ],
+    "Narayana/StrictTerms.lean": [
+      "Narayana/Checking.lean",
+      "Narayana/Corners.lean"
+    ],
+    "Narayana/Symmetry.lean": [
+      "Narayana/Shape.lean"
+    ],
+    "Narayana/TailBudget.lean": [
+      "Narayana/Exponential.lean",
+      "Narayana/Pointwise.lean"
+    ],
+    "Narayana/Tails.lean": [
+      "Narayana/Denominator.lean",
+      "Narayana/FourLegs.lean",
+      "Narayana/Numerator.lean",
+      "Narayana/Third.lean"
+    ],
+    "Narayana/Third.lean": [
+      "Narayana/JoinConstants.lean"
+    ],
+    "Narayana/Tilt.lean": [
+      "Narayana/LogKernel.lean"
+    ],
+    "Narayana/Transfer.lean": [
+      "Narayana/HighWall.lean",
+      "Narayana/Shrink.lean"
+    ],
+    "Narayana/Vandermonde.lean": [
+      "Narayana/Pfaff.lean"
+    ],
+    "Narayana/Variance.lean": [
+      "Narayana/Pairing.lean"
+    ],
+    "Narayana/WallUpper.lean": [
+      "Narayana/Barrier.lean"
+    ],
+    "Narayana/Weights.lean": [
+      "Narayana/Operators.lean"
+    ],
+    "Narayana/WeightsArc.lean": [
+      "Narayana/OscSum.lean"
+    ],
+    "Narayana/WideControl.lean": [
+      "Narayana/Exponential.lean",
+      "Narayana/FirstBlock.lean",
+      "Narayana/OuterRadius.lean"
+    ],
+    "Narayana/Word.lean": [],
+    "Narayana/WordBound.lean": [
+      "Narayana/Existence.lean",
+      "Narayana/Word.lean"
+    ],
+    "Narayana/WordChecks.lean": [
+      "Narayana/Words/R001.lean",
+      "Narayana/Words/R002.lean",
+      "Narayana/Words/R003.lean",
+      "Narayana/Words/R004.lean",
+      "Narayana/Words/R005.lean",
+      "Narayana/Words/R006.lean",
+      "Narayana/Words/R007.lean",
+      "Narayana/Words/R008.lean",
+      "Narayana/Words/R009.lean",
+      "Narayana/Words/R010.lean",
+      "Narayana/Words/R011.lean",
+      "Narayana/Words/R012.lean",
+      "Narayana/Words/R013.lean",
+      "Narayana/Words/R014.lean",
+      "Narayana/Words/R015.lean",
+      "Narayana/Words/R016.lean",
+      "Narayana/Words/R017.lean",
+      "Narayana/Words/R018.lean",
+      "Narayana/Words/R019.lean",
+      "Narayana/Words/R020.lean",
+      "Narayana/Words/R021.lean",
+      "Narayana/Words/R022.lean",
+      "Narayana/Words/R023.lean",
+      "Narayana/Words/R024.lean",
+      "Narayana/Words/R025.lean",
+      "Narayana/Words/R026.lean",
+      "Narayana/Words/R027.lean",
+      "Narayana/Words/R028.lean",
+      "Narayana/Words/R029.lean",
+      "Narayana/Words/R030.lean",
+      "Narayana/Words/R031.lean",
+      "Narayana/Words/R032.lean",
+      "Narayana/Words/R033.lean",
+      "Narayana/Words/R034.lean",
+      "Narayana/Words/R035.lean",
+      "Narayana/Words/R036.lean",
+      "Narayana/Words/R037.lean",
+      "Narayana/Words/R038.lean",
+      "Narayana/Words/R039.lean",
+      "Narayana/Words/R040.lean",
+      "Narayana/Words/R041.lean",
+      "Narayana/Words/R042.lean",
+      "Narayana/Words/R043.lean",
+      "Narayana/Words/R044.lean",
+      "Narayana/Words/R045.lean",
+      "Narayana/Words/R046.lean",
+      "Narayana/Words/R047.lean",
+      "Narayana/Words/R048.lean",
+      "Narayana/Words/R049.lean",
+      "Narayana/Words/R050.lean",
+      "Narayana/Words/R051.lean",
+      "Narayana/Words/R052.lean",
+      "Narayana/Words/R053.lean",
+      "Narayana/Words/R054.lean",
+      "Narayana/Words/R055.lean",
+      "Narayana/Words/R056.lean",
+      "Narayana/Words/R057.lean",
+      "Narayana/Words/R058.lean",
+      "Narayana/Words/R059.lean",
+      "Narayana/Words/R060.lean",
+      "Narayana/Words/R061.lean",
+      "Narayana/Words/R062.lean",
+      "Narayana/Words/R063.lean",
+      "Narayana/Words/R064.lean",
+      "Narayana/Words/R065.lean",
+      "Narayana/Words/R066.lean",
+      "Narayana/Words/R067.lean",
+      "Narayana/Words/R068.lean",
+      "Narayana/Words/R069.lean",
+      "Narayana/Words/R070.lean",
+      "Narayana/Words/R071.lean",
+      "Narayana/Words/R072.lean",
+      "Narayana/Words/R073.lean",
+      "Narayana/Words/R074.lean",
+      "Narayana/Words/R075.lean",
+      "Narayana/Words/R076.lean",
+      "Narayana/Words/R077.lean",
+      "Narayana/Words/R078.lean",
+      "Narayana/Words/R079.lean",
+      "Narayana/Words/R080.lean",
+      "Narayana/Words/R081.lean",
+      "Narayana/Words/R082.lean",
+      "Narayana/Words/R083.lean",
+      "Narayana/Words/R084.lean",
+      "Narayana/Words/R085.lean",
+      "Narayana/Words/R086.lean",
+      "Narayana/Words/R087.lean",
+      "Narayana/Words/R088.lean",
+      "Narayana/Words/R089.lean",
+      "Narayana/Words/R090.lean",
+      "Narayana/Words/R091.lean",
+      "Narayana/Words/R092.lean",
+      "Narayana/Words/R093.lean",
+      "Narayana/Words/R094.lean",
+      "Narayana/Words/R095.lean",
+      "Narayana/Words/R096.lean",
+      "Narayana/Words/R097.lean",
+      "Narayana/Words/R098.lean",
+      "Narayana/Words/R099.lean",
+      "Narayana/Words/R100.lean",
+      "Narayana/Words/R101.lean",
+      "Narayana/Words/R102.lean",
+      "Narayana/Words/R103.lean",
+      "Narayana/Words/R104.lean",
+      "Narayana/Words/R105.lean",
+      "Narayana/Words/R106.lean",
+      "Narayana/Words/R107.lean"
+    ],
+    "Narayana/WordChunks.lean": [
+      "Narayana/Word.lean"
+    ],
+    "Narayana/WordMask.lean": [
+      "Narayana/PartitionDigits.lean",
+      "Narayana/Word.lean"
+    ],
+    "Narayana/WordProof.lean": [
+      "Narayana/Checking.lean",
+      "Narayana/WordBound.lean",
+      "Narayana/WordMask.lean"
+    ],
+    "Narayana/WordReduction.lean": [
+      "Narayana/KernelCases.lean",
+      "Narayana/Strict.lean",
+      "Narayana/WordChunks.lean",
+      "Narayana/WordProof.lean"
+    ],
+    "Narayana/Words/R001.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R002.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R003.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R004.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R005.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R006.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R007.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R008.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R009.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R010.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R011.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R012.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R013.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R014.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R015.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R016.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R017.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R018.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R019.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R020.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R021.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R022.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R023.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R024.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R025.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R026.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R027.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R028.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R029.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R030.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R031.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R032.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R033.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R034.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R035.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R036.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R037.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R038.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R039.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R040.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R041.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R042.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R043.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R044.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R045.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R046.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R047.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R048.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R049.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R050.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R051.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R052.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R053.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R054.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R055.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R056.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R057.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R058.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R059.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R060.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R061.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R062.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R063.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R064.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R065.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R066.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R067.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R068.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R069.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R070.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R071.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R072.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R073.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R074.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R075.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R076.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R077.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R078.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R079.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R080.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R081.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R082.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R083.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R084.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R085.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R086.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R087.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R088.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R089.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R090.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R091.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R092.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R093.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R094.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R095.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R096.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R097.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R098.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R099.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R100.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R101.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R102.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R103.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R104.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R105.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R106.lean": [
+      "Narayana/WordChunks.lean"
+    ],
+    "Narayana/Words/R107.lean": [
+      "Narayana/WordChunks.lean"
+    ]
+  },
+  "lean": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "rows": [
+    "Narayana/Words/R001.lean",
+    "Narayana/Words/R002.lean",
+    "Narayana/Words/R003.lean",
+    "Narayana/Words/R004.lean",
+    "Narayana/Words/R005.lean",
+    "Narayana/Words/R006.lean",
+    "Narayana/Words/R007.lean",
+    "Narayana/Words/R008.lean",
+    "Narayana/Words/R009.lean",
+    "Narayana/Words/R010.lean",
+    "Narayana/Words/R011.lean",
+    "Narayana/Words/R012.lean",
+    "Narayana/Words/R013.lean",
+    "Narayana/Words/R014.lean",
+    "Narayana/Words/R015.lean",
+    "Narayana/Words/R016.lean",
+    "Narayana/Words/R017.lean",
+    "Narayana/Words/R018.lean",
+    "Narayana/Words/R019.lean",
+    "Narayana/Words/R020.lean",
+    "Narayana/Words/R021.lean",
+    "Narayana/Words/R022.lean",
+    "Narayana/Words/R023.lean",
+    "Narayana/Words/R024.lean",
+    "Narayana/Words/R025.lean",
+    "Narayana/Words/R026.lean",
+    "Narayana/Words/R027.lean",
+    "Narayana/Words/R028.lean",
+    "Narayana/Words/R029.lean",
+    "Narayana/Words/R030.lean",
+    "Narayana/Words/R031.lean",
+    "Narayana/Words/R032.lean",
+    "Narayana/Words/R033.lean",
+    "Narayana/Words/R034.lean",
+    "Narayana/Words/R035.lean",
+    "Narayana/Words/R036.lean",
+    "Narayana/Words/R037.lean",
+    "Narayana/Words/R038.lean",
+    "Narayana/Words/R039.lean",
+    "Narayana/Words/R040.lean",
+    "Narayana/Words/R041.lean",
+    "Narayana/Words/R042.lean",
+    "Narayana/Words/R043.lean",
+    "Narayana/Words/R044.lean",
+    "Narayana/Words/R045.lean",
+    "Narayana/Words/R046.lean",
+    "Narayana/Words/R047.lean",
+    "Narayana/Words/R048.lean",
+    "Narayana/Words/R049.lean",
+    "Narayana/Words/R050.lean",
+    "Narayana/Words/R051.lean",
+    "Narayana/Words/R052.lean",
+    "Narayana/Words/R053.lean",
+    "Narayana/Words/R054.lean",
+    "Narayana/Words/R055.lean",
+    "Narayana/Words/R056.lean",
+    "Narayana/Words/R057.lean",
+    "Narayana/Words/R058.lean",
+    "Narayana/Words/R059.lean",
+    "Narayana/Words/R060.lean",
+    "Narayana/Words/R061.lean",
+    "Narayana/Words/R062.lean",
+    "Narayana/Words/R063.lean",
+    "Narayana/Words/R064.lean",
+    "Narayana/Words/R065.lean",
+    "Narayana/Words/R066.lean",
+    "Narayana/Words/R067.lean",
+    "Narayana/Words/R068.lean",
+    "Narayana/Words/R069.lean",
+    "Narayana/Words/R070.lean",
+    "Narayana/Words/R071.lean",
+    "Narayana/Words/R072.lean",
+    "Narayana/Words/R073.lean",
+    "Narayana/Words/R074.lean",
+    "Narayana/Words/R075.lean",
+    "Narayana/Words/R076.lean",
+    "Narayana/Words/R077.lean",
+    "Narayana/Words/R078.lean",
+    "Narayana/Words/R079.lean",
+    "Narayana/Words/R080.lean",
+    "Narayana/Words/R081.lean",
+    "Narayana/Words/R082.lean",
+    "Narayana/Words/R083.lean",
+    "Narayana/Words/R084.lean",
+    "Narayana/Words/R085.lean",
+    "Narayana/Words/R086.lean",
+    "Narayana/Words/R087.lean",
+    "Narayana/Words/R088.lean",
+    "Narayana/Words/R089.lean",
+    "Narayana/Words/R090.lean",
+    "Narayana/Words/R091.lean",
+    "Narayana/Words/R092.lean",
+    "Narayana/Words/R093.lean",
+    "Narayana/Words/R094.lean",
+    "Narayana/Words/R095.lean",
+    "Narayana/Words/R096.lean",
+    "Narayana/Words/R097.lean",
+    "Narayana/Words/R098.lean",
+    "Narayana/Words/R099.lean",
+    "Narayana/Words/R100.lean",
+    "Narayana/Words/R101.lean",
+    "Narayana/Words/R102.lean",
+    "Narayana/Words/R103.lean",
+    "Narayana/Words/R104.lean",
+    "Narayana/Words/R105.lean",
+    "Narayana/Words/R106.lean",
+    "Narayana/Words/R107.lean"
+  ]
+}

@@ -1,0 +1,23 @@
+TRACE_USED Narayana.conjecture1
+TRACE_USED Narayana.strict_all
+TRACE_USED Narayana.strict_original
+TRACE_USED Narayana.peak_positions
+TRACE_USED Narayana.factorial_statement
+TRACE_USED Narayana.strict_expand
+TRACE_USED Narayana.P_pfaff
+TRACE_USED Narayana.G_hill
+TRACE_USED Narayana.G_strong
+TRACE_USED Narayana.core_three
+TRACE_USED Narayana.Word.checked
+TRACE_USED Narayana.Start.small_product
+TRACE_USED Narayana.Wing.Base.split
+TRACE_USED Narayana.Wing.Base.central
+TRACE_USED Narayana.positive_circle
+TRACE_UNUSED Narayana.QinRange
+TRACE_UNUSED Narayana.weak_reduction
+TRACE_UNUSED Narayana.strict_large
+TRACE_UNUSED Narayana.from_checked_and_Qin
+TRACE_UNUSED Narayana.strict_from_checked_and_Qin
+TRACE_UNUSED Narayana.earlier_check
+TRACE_UNUSED Narayana.Check.batch_from_strict
+TRACE_OK 7873 distinct project declarations, 7553 theorem names, 107 row proofs.

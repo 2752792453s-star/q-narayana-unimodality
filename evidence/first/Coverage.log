@@ -1,0 +1,11 @@
+Narayana.Coverage.new_total :
+  Narayana.Coverage.pairs 107 = 7687 ∧
+    Narayana.Coverage.triples 107 = 289500 ∧
+      Narayana.Coverage.steps 107 = 1206078026 ∧
+        Narayana.Coverage.steps 107 + Narayana.Coverage.triples 107 = 1206367526
+Narayana.Coverage.old_total :
+  Narayana.Coverage.triples 239 = 2360624 ∧
+    Narayana.Coverage.steps 239 = 58964669928 ∧
+      Narayana.Coverage.steps 239 + Narayana.Coverage.triples 239 = 58967030552
+'Narayana.Coverage.new_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.Coverage.old_total' depends on axioms: [propext, Classical.choice, Quot.sound]

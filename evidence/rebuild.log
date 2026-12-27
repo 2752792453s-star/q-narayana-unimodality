@@ -1,0 +1,577 @@
+Fresh build directory: <fresh-run>
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Sources: 234. Entry closure: 234. Row modules: 107.
+Building with up to 3 Lean processes.
+START Narayana/Word.lean
+START Narayana/Basic.lean
+START Narayana/Compute.lean
+OK 1/234 Narayana/Compute.lean (1.4s)
+START Narayana/ArrayProof.lean
+OK 2/234 Narayana/Word.lean (1.4s)
+START Narayana/WordChunks.lean
+OK 3/234 Narayana/WordChunks.lean (1.3s)
+START Narayana/Words/R107.lean
+OK 4/234 Narayana/ArrayProof.lean (3.2s)
+START Narayana/Words/R001.lean
+OK 5/234 Narayana/Words/R001.lean (9.1s)
+START Narayana/Words/R002.lean
+OK 6/234 Narayana/Basic.lean (14.4s)
+START Narayana/Batch.lean
+OK 7/234 Narayana/Batch.lean (1.1s)
+START Narayana/Diagonal.lean
+OK 8/234 Narayana/Words/R002.lean (8.7s)
+START Narayana/Words/R003.lean
+OK 9/234 Narayana/Diagonal.lean (12.8s)
+START Narayana/Pfaff.lean
+OK 10/234 Narayana/Words/R003.lean (8.4s)
+START Narayana/Words/R004.lean
+OK 11/234 Narayana/Words/R004.lean (7.4s)
+START Narayana/Words/R005.lean
+OK 12/234 Narayana/Pfaff.lean (11.6s)
+START Narayana/Shape.lean
+OK 13/234 Narayana/Words/R005.lean (7.9s)
+START Narayana/Words/R006.lean
+OK 14/234 Narayana/Shape.lean (13.2s)
+START Narayana/Contour.lean
+OK 15/234 Narayana/Words/R006.lean (8.7s)
+START Narayana/Words/R007.lean
+OK 16/234 Narayana/Words/R007.lean (8.9s)
+START Narayana/Words/R008.lean
+OK 17/234 Narayana/Contour.lean (15.8s)
+START Narayana/Exponential.lean
+OK 18/234 Narayana/Words/R008.lean (8.9s)
+START Narayana/Words/R009.lean
+OK 19/234 Narayana/Words/R009.lean (8.7s)
+START Narayana/Words/R010.lean
+OK 20/234 Narayana/Exponential.lean (18.6s)
+START Narayana/Extraction.lean
+OK 21/234 Narayana/Words/R010.lean (8.8s)
+START Narayana/Words/R011.lean
+OK 22/234 Narayana/Words/R011.lean (8.0s)
+START Narayana/Words/R012.lean
+OK 23/234 Narayana/Extraction.lean (15.1s)
+START Narayana/Normalize.lean
+OK 24/234 Narayana/Words/R012.lean (7.4s)
+START Narayana/Words/R013.lean
+OK 25/234 Narayana/Words/R013.lean (7.5s)
+START Narayana/Words/R014.lean
+OK 26/234 Narayana/Normalize.lean (14.4s)
+START Narayana/Hyperbolic.lean
+OK 27/234 Narayana/Words/R014.lean (7.5s)
+START Narayana/Words/R015.lean
+OK 28/234 Narayana/Words/R015.lean (7.4s)
+START Narayana/Words/R016.lean
+OK 29/234 Narayana/Hyperbolic.lean (13.9s)
+START Narayana/Product.lean
+OK 30/234 Narayana/Words/R016.lean (7.8s)
+START Narayana/Words/R017.lean
+OK 31/234 Narayana/Product.lean (13.1s)
+START Narayana/SmallArguments.lean
+OK 32/234 Narayana/Words/R017.lean (9.6s)
+START Narayana/Words/R018.lean
+OK 33/234 Narayana/Words/R018.lean (9.0s)
+START Narayana/Words/R019.lean
+OK 34/234 Narayana/Words/R019.lean (9.8s)
+START Narayana/Words/R020.lean
+OK 35/234 Narayana/SmallArguments.lean (22.1s)
+START Narayana/SineScale.lean
+OK 36/234 Narayana/Words/R020.lean (10.8s)
+START Narayana/Words/R021.lean
+OK 37/234 Narayana/SineScale.lean (18.3s)
+START Narayana/Symmetry.lean
+OK 38/234 Narayana/Words/R021.lean (10.2s)
+START Narayana/Words/R022.lean
+OK 39/234 Narayana/Words/R022.lean (9.9s)
+START Narayana/Words/R023.lean
+OK 40/234 Narayana/Symmetry.lean (11.7s)
+START Narayana/Grades.lean
+OK 41/234 Narayana/Words/R023.lean (8.9s)
+START Narayana/Words/R024.lean
+OK 42/234 Narayana/Grades.lean (11.0s)
+START Narayana/Operators.lean
+OK 43/234 Narayana/Words/R024.lean (9.2s)
+START Narayana/Words/R025.lean
+OK 44/234 Narayana/Operators.lean (11.7s)
+START Narayana/Vandermonde.lean
+OK 45/234 Narayana/Words/R025.lean (9.6s)
+START Narayana/Words/R026.lean
+OK 46/234 Narayana/Vandermonde.lean (12.1s)
+START Narayana/Splitting.lean
+OK 47/234 Narayana/Words/R026.lean (10.0s)
+START Narayana/Words/R027.lean
+OK 48/234 Narayana/Splitting.lean (12.8s)
+START Narayana/Existence.lean
+OK 49/234 Narayana/Words/R027.lean (12.8s)
+START Narayana/Words/R028.lean
+OK 50/234 Narayana/Existence.lean (11.7s)
+START Narayana/Pairing.lean
+OK 51/234 Narayana/Words/R028.lean (12.5s)
+START Narayana/Words/R029.lean
+OK 52/234 Narayana/Words/R029.lean (13.0s)
+START Narayana/Words/R030.lean
+OK 53/234 Narayana/Pairing.lean (16.6s)
+START Narayana/Oscillation.lean
+OK 54/234 Narayana/Words/R030.lean (13.8s)
+START Narayana/Words/R031.lean
+OK 55/234 Narayana/Oscillation.lean (17.8s)
+START Narayana/Ratio.lean
+OK 56/234 Narayana/Words/R031.lean (13.7s)
+START Narayana/Words/R032.lean
+OK 57/234 Narayana/Ratio.lean (22.1s)
+START Narayana/Barrier.lean
+OK 58/234 Narayana/Words/R032.lean (14.1s)
+START Narayana/Words/R033.lean
+OK 59/234 Narayana/Words/R033.lean (13.4s)
+START Narayana/Words/R034.lean
+OK 60/234 Narayana/Barrier.lean (18.9s)
+START Narayana/JoinConstants.lean
+OK 61/234 Narayana/Words/R034.lean (13.8s)
+START Narayana/Words/R035.lean
+OK 62/234 Narayana/Words/R035.lean (14.1s)
+START Narayana/Words/R036.lean
+OK 63/234 Narayana/JoinConstants.lean (23.2s)
+START Narayana/HeadFunction.lean
+OK 64/234 Narayana/Words/R036.lean (13.2s)
+START Narayana/Words/R037.lean
+OK 65/234 Narayana/Words/R037.lean (12.7s)
+START Narayana/Words/R038.lean
+OK 66/234 Narayana/HeadFunction.lean (27.2s)
+START Narayana/Head.lean
+OK 67/234 Narayana/Words/R038.lean (13.0s)
+START Narayana/Words/R039.lean
+OK 68/234 Narayana/Head.lean (22.6s)
+START Narayana/OscSum.lean
+OK 69/234 Narayana/Words/R039.lean (13.2s)
+START Narayana/Words/R040.lean
+OK 70/234 Narayana/Words/R040.lean (13.9s)
+START Narayana/Words/R041.lean
+OK 71/234 Narayana/OscSum.lean (15.8s)
+START Narayana/Second.lean
+OK 72/234 Narayana/Words/R041.lean (14.9s)
+START Narayana/Words/R042.lean
+OK 73/234 Narayana/Words/R042.lean (14.5s)
+START Narayana/Words/R043.lean
+OK 74/234 Narayana/Second.lean (33.6s)
+START Narayana/Steps.lean
+OK 75/234 Narayana/Steps.lean (10.9s)
+START Narayana/Partitions.lean
+OK 76/234 Narayana/Words/R043.lean (15.6s)
+START Narayana/Words/R044.lean
+OK 77/234 Narayana/Partitions.lean (10.1s)
+START Narayana/LowProof.lean
+OK 78/234 Narayana/Words/R044.lean (15.7s)
+START Narayana/Words/R045.lean
+OK 79/234 Narayana/LowProof.lean (10.6s)
+START Narayana/Padding.lean
+OK 80/234 Narayana/Padding.lean (10.9s)
+START Narayana/PadLow.lean
+OK 81/234 Narayana/Words/R045.lean (16.2s)
+START Narayana/Words/R046.lean
+OK 82/234 Narayana/PadLow.lean (10.7s)
+START Narayana/SmallBounds.lean
+OK 83/234 Narayana/Words/R046.lean (18.0s)
+START Narayana/Words/R047.lean
+OK 84/234 Narayana/SmallBounds.lean (12.0s)
+START Narayana/SmallCheck.lean
+OK 85/234 Narayana/SmallCheck.lean (10.4s)
+START Narayana/SmallProduct.lean
+OK 86/234 Narayana/Words/R047.lean (16.4s)
+START Narayana/Words/R048.lean
+OK 87/234 Narayana/SmallProduct.lean (12.4s)
+START Narayana/Third.lean
+OK 88/234 Narayana/Words/R048.lean (17.0s)
+START Narayana/Words/R049.lean
+OK 89/234 Narayana/Words/R049.lean (17.8s)
+START Narayana/Words/R050.lean
+OK 90/234 Narayana/Third.lean (31.3s)
+START Narayana/Variance.lean
+OK 91/234 Narayana/Words/R050.lean (18.5s)
+START Narayana/Words/R051.lean
+OK 92/234 Narayana/Variance.lean (18.5s)
+START Narayana/Slices.lean
+OK 93/234 Narayana/Words/R051.lean (21.0s)
+START Narayana/Words/R052.lean
+OK 94/234 Narayana/Slices.lean (18.8s)
+START Narayana/Mixture.lean
+OK 95/234 Narayana/Words/R107.lean (609.6s)
+START Narayana/Words/R106.lean
+OK 96/234 Narayana/Mixture.lean (14.7s)
+START Narayana/EulerLimit.lean
+OK 97/234 Narayana/Words/R052.lean (21.0s)
+START Narayana/Words/R053.lean
+OK 98/234 Narayana/EulerLimit.lean (13.4s)
+START Narayana/LogKernel.lean
+OK 99/234 Narayana/Words/R053.lean (19.0s)
+START Narayana/Words/R054.lean
+OK 100/234 Narayana/LogKernel.lean (15.2s)
+START Narayana/Tilt.lean
+OK 101/234 Narayana/Words/R054.lean (19.3s)
+START Narayana/Words/R055.lean
+OK 102/234 Narayana/Tilt.lean (19.7s)
+START Narayana/Shift.lean
+OK 103/234 Narayana/Words/R055.lean (20.0s)
+START Narayana/Words/R056.lean
+OK 104/234 Narayana/Shift.lean (14.5s)
+START Narayana/Radial.lean
+OK 105/234 Narayana/Radial.lean (16.0s)
+START Narayana/OuterRadius.lean
+OK 106/234 Narayana/Words/R056.lean (20.2s)
+START Narayana/Words/R057.lean
+OK 107/234 Narayana/OuterRadius.lean (18.4s)
+START Narayana/RationalPart.lean
+OK 108/234 Narayana/Words/R057.lean (20.4s)
+START Narayana/Words/R058.lean
+OK 109/234 Narayana/RationalPart.lean (19.9s)
+START Narayana/LogComponents.lean
+OK 110/234 Narayana/Words/R058.lean (21.2s)
+START Narayana/Words/R059.lean
+OK 111/234 Narayana/LogComponents.lean (16.3s)
+START Narayana/LocalBounds.lean
+OK 112/234 Narayana/Words/R059.lean (27.9s)
+START Narayana/Words/R060.lean
+OK 113/234 Narayana/LocalBounds.lean (21.0s)
+START Narayana/Pointwise.lean
+OK 114/234 Narayana/Words/R060.lean (27.9s)
+START Narayana/Words/R061.lean
+OK 115/234 Narayana/Pointwise.lean (29.8s)
+START Narayana/Edge.lean
+OK 116/234 Narayana/Edge.lean (16.3s)
+START Narayana/Moments.lean
+OK 117/234 Narayana/Words/R061.lean (23.2s)
+START Narayana/Words/R062.lean
+OK 118/234 Narayana/Moments.lean (15.7s)
+START Narayana/MainArc.lean
+OK 119/234 Narayana/Words/R062.lean (23.9s)
+START Narayana/Words/R063.lean
+OK 120/234 Narayana/MainArc.lean (15.7s)
+START Narayana/ShapeFactors.lean
+OK 121/234 Narayana/ShapeFactors.lean (18.8s)
+START Narayana/SincSquare.lean
+OK 122/234 Narayana/Words/R063.lean (31.5s)
+START Narayana/Words/R064.lean
+OK 123/234 Narayana/SincSquare.lean (21.3s)
+START Narayana/Height.lean
+OK 124/234 Narayana/Words/R064.lean (33.4s)
+START Narayana/Words/R065.lean
+OK 125/234 Narayana/Height.lean (17.6s)
+START Narayana/Attenuation.lean
+OK 126/234 Narayana/Attenuation.lean (15.9s)
+START Narayana/LiftAngle.lean
+OK 127/234 Narayana/LiftAngle.lean (16.3s)
+START Narayana/SatCircle.lean
+OK 128/234 Narayana/Words/R065.lean (37.2s)
+START Narayana/Words/R066.lean
+OK 129/234 Narayana/SatCircle.lean (15.1s)
+START Narayana/Phase.lean
+OK 130/234 Narayana/Phase.lean (15.8s)
+START Narayana/Amplitude.lean
+OK 131/234 Narayana/Words/R066.lean (38.9s)
+START Narayana/Words/R067.lean
+OK 132/234 Narayana/Amplitude.lean (18.8s)
+START Narayana/FirstBlock.lean
+OK 133/234 Narayana/FirstBlock.lean (12.9s)
+START Narayana/MediumCells.lean
+OK 134/234 Narayana/MediumCells.lean (17.7s)
+START Narayana/MediumGrid.lean
+OK 135/234 Narayana/Words/R067.lean (41.6s)
+START Narayana/Words/R068.lean
+OK 136/234 Narayana/Words/R068.lean (46.1s)
+START Narayana/Words/R069.lean
+OK 137/234 Narayana/Words/R069.lean (50.4s)
+START Narayana/Words/R070.lean
+OK 138/234 Narayana/Words/R106.lean (540.3s)
+START Narayana/Words/R105.lean
+OK 139/234 Narayana/Words/R070.lean (54.2s)
+START Narayana/Words/R104.lean
+OK 140/234 Narayana/MediumGrid.lean (178.0s)
+START Narayana/ScaleIntegral.lean
+OK 141/234 Narayana/ScaleIntegral.lean (16.1s)
+START Narayana/Peak.lean
+OK 142/234 Narayana/Peak.lean (16.1s)
+START Narayana/CoreArea.lean
+OK 143/234 Narayana/CoreArea.lean (17.3s)
+START Narayana/Shoulder.lean
+OK 144/234 Narayana/Shoulder.lean (13.5s)
+START Narayana/SmallSums.lean
+OK 145/234 Narayana/SmallSums.lean (14.8s)
+START Narayana/TailBudget.lean
+OK 146/234 Narayana/TailBudget.lean (18.3s)
+START Narayana/Bands.lean
+OK 147/234 Narayana/Bands.lean (13.0s)
+START Narayana/FourLegs.lean
+OK 148/234 Narayana/FourLegs.lean (15.8s)
+START Narayana/SmallLoss.lean
+OK 149/234 Narayana/SmallLoss.lean (27.2s)
+START Narayana/ArcIncrement.lean
+OK 150/234 Narayana/ArcIncrement.lean (20.1s)
+START Narayana/SmallBands.lean
+OK 151/234 Narayana/SmallBands.lean (38.5s)
+START Narayana/WallUpper.lean
+OK 152/234 Narayana/WallUpper.lean (17.3s)
+START Narayana/HighWall.lean
+OK 153/234 Narayana/HighWall.lean (18.9s)
+START Narayana/Numerator.lean
+OK 154/234 Narayana/Numerator.lean (21.8s)
+START Narayana/Weights.lean
+OK 155/234 Narayana/Weights.lean (9.6s)
+START Narayana/Gaussian.lean
+OK 156/234 Narayana/Gaussian.lean (10.7s)
+START Narayana/Digits.lean
+OK 157/234 Narayana/Digits.lean (10.3s)
+START Narayana/Monomials.lean
+OK 158/234 Narayana/Monomials.lean (14.5s)
+START Narayana/Derivations.lean
+OK 159/234 Narayana/Derivations.lean (16.1s)
+START Narayana/PartitionDigits.lean
+OK 160/234 Narayana/PartitionDigits.lean (9.5s)
+START Narayana/Reduction.lean
+OK 161/234 Narayana/Reduction.lean (9.9s)
+START Narayana/Checking.lean
+OK 162/234 Narayana/Checking.lean (9.8s)
+START Narayana/KernelCases.lean
+OK 163/234 Narayana/KernelCases.lean (13.4s)
+START Narayana/Semigroup.lean
+OK 164/234 Narayana/Semigroup.lean (13.6s)
+START Narayana/SmallBoxes.lean
+OK 165/234 Narayana/SmallBoxes.lean (10.1s)
+START Narayana/PakPanova.lean
+OK 166/234 Narayana/PakPanova.lean (8.5s)
+START Narayana/Corners.lean
+OK 167/234 Narayana/Corners.lean (10.5s)
+START Narayana/StrictTerms.lean
+OK 168/234 Narayana/StrictTerms.lean (8.8s)
+START Narayana/Strict.lean
+OK 169/234 Narayana/Words/R104.lean (454.9s)
+START Narayana/Words/R103.lean
+OK 170/234 Narayana/Words/R105.lean (485.2s)
+START Narayana/Words/R102.lean
+OK 171/234 Narayana/Strict.lean (9.5s)
+START Narayana/Reflect.lean
+OK 172/234 Narayana/Reflect.lean (8.8s)
+START Narayana/WeightsArc.lean
+OK 173/234 Narayana/WeightsArc.lean (13.3s)
+START Narayana/Denominator.lean
+OK 174/234 Narayana/Denominator.lean (9.9s)
+START Narayana/Harmonic.lean
+OK 175/234 Narayana/Harmonic.lean (12.1s)
+START Narayana/GeometricArc.lean
+OK 176/234 Narayana/GeometricArc.lean (15.7s)
+START Narayana/Remote.lean
+OK 177/234 Narayana/Remote.lean (11.6s)
+START Narayana/GridHead.lean
+OK 178/234 Narayana/GridHead.lean (12.6s)
+START Narayana/AngleBands.lean
+OK 179/234 Narayana/AngleBands.lean (40.8s)
+START Narayana/LatticeRect.lean
+OK 180/234 Narayana/LatticeRect.lean (15.6s)
+START Narayana/MiddleCircle.lean
+OK 181/234 Narayana/MiddleCircle.lean (17.6s)
+START Narayana/Shrink.lean
+OK 182/234 Narayana/Shrink.lean (17.2s)
+START Narayana/Tails.lean
+OK 183/234 Narayana/Tails.lean (15.4s)
+START Narayana/MiddleProof.lean
+OK 184/234 Narayana/MiddleProof.lean (8.7s)
+START Narayana/Join.lean
+OK 185/234 Narayana/Join.lean (10.8s)
+START Narayana/Transfer.lean
+OK 186/234 Narayana/Transfer.lean (10.7s)
+START Narayana/SmallEnd.lean
+OK 187/234 Narayana/SmallEnd.lean (18.0s)
+START Narayana/CloseLast.lean
+OK 188/234 Narayana/CloseLast.lean (10.7s)
+START Narayana/CloseCase.lean
+OK 189/234 Narayana/CloseCase.lean (9.3s)
+START Narayana/WideControl.lean
+OK 190/234 Narayana/WideControl.lean (17.0s)
+START Narayana/DeepCircle.lean
+OK 191/234 Narayana/DeepCircle.lean (17.7s)
+START Narayana/WordBound.lean
+OK 192/234 Narayana/WordBound.lean (7.8s)
+START Narayana/WordMask.lean
+OK 193/234 Narayana/WordMask.lean (8.7s)
+START Narayana/WordProof.lean
+OK 194/234 Narayana/Words/R102.lean (310.9s)
+START Narayana/Words/R101.lean
+OK 195/234 Narayana/WordProof.lean (8.7s)
+START Narayana/WordReduction.lean
+OK 196/234 Narayana/WordReduction.lean (7.6s)
+START Narayana/Direct.lean
+OK 197/234 Narayana/Words/R103.lean (330.3s)
+START Narayana/Words/R100.lean
+OK 198/234 Narayana/Direct.lean (8.6s)
+START Narayana/Result.lean
+OK 199/234 Narayana/Result.lean (8.5s)
+START Narayana/Plateau.lean
+OK 200/234 Narayana/Plateau.lean (9.2s)
+START Narayana/Statement.lean
+OK 201/234 Narayana/Statement.lean (9.0s)
+START Narayana/Words/R099.lean
+OK 202/234 Narayana/Words/R101.lean (302.9s)
+START Narayana/Words/R098.lean
+OK 203/234 Narayana/Words/R100.lean (285.2s)
+START Narayana/Words/R097.lean
+OK 204/234 Narayana/Words/R099.lean (270.4s)
+START Narayana/Words/R096.lean
+OK 205/234 Narayana/Words/R097.lean (235.6s)
+START Narayana/Words/R095.lean
+OK 206/234 Narayana/Words/R096.lean (223.3s)
+START Narayana/Words/R094.lean
+OK 207/234 Narayana/Words/R098.lean (249.8s)
+START Narayana/Words/R093.lean
+OK 208/234 Narayana/Words/R093.lean (172.6s)
+START Narayana/Words/R092.lean
+OK 209/234 Narayana/Words/R094.lean (184.8s)
+START Narayana/Words/R091.lean
+OK 210/234 Narayana/Words/R095.lean (201.2s)
+START Narayana/Words/R090.lean
+OK 211/234 Narayana/Words/R090.lean (151.6s)
+START Narayana/Words/R089.lean
+OK 212/234 Narayana/Words/R091.lean (165.9s)
+START Narayana/Words/R088.lean
+OK 213/234 Narayana/Words/R092.lean (177.8s)
+START Narayana/Words/R087.lean
+OK 214/234 Narayana/Words/R087.lean (154.8s)
+START Narayana/Words/R086.lean
+OK 215/234 Narayana/Words/R088.lean (163.8s)
+START Narayana/Words/R085.lean
+OK 216/234 Narayana/Words/R089.lean (175.6s)
+START Narayana/Words/R084.lean
+OK 217/234 Narayana/Words/R085.lean (148.7s)
+START Narayana/Words/R083.lean
+OK 218/234 Narayana/Words/R084.lean (139.0s)
+START Narayana/Words/R082.lean
+OK 219/234 Narayana/Words/R086.lean (157.7s)
+START Narayana/Words/R081.lean
+OK 220/234 Narayana/Words/R082.lean (121.8s)
+START Narayana/Words/R080.lean
+OK 221/234 Narayana/Words/R081.lean (114.0s)
+START Narayana/Words/R079.lean
+OK 222/234 Narayana/Words/R083.lean (129.2s)
+START Narayana/Words/R078.lean
+OK 223/234 Narayana/Words/R079.lean (75.3s)
+START Narayana/Words/R077.lean
+OK 224/234 Narayana/Words/R078.lean (69.7s)
+START Narayana/Words/R076.lean
+OK 225/234 Narayana/Words/R080.lean (82.2s)
+START Narayana/Words/R075.lean
+OK 226/234 Narayana/Words/R076.lean (67.0s)
+START Narayana/Words/R074.lean
+OK 227/234 Narayana/Words/R075.lean (62.6s)
+START Narayana/Words/R073.lean
+OK 228/234 Narayana/Words/R077.lean (72.5s)
+START Narayana/Words/R072.lean
+OK 229/234 Narayana/Words/R072.lean (42.2s)
+START Narayana/Words/R071.lean
+OK 230/234 Narayana/Words/R073.lean (45.9s)
+OK 231/234 Narayana/Words/R074.lean (49.2s)
+OK 232/234 Narayana/Words/R071.lean (31.5s)
+START Narayana/WordChecks.lean
+OK 233/234 Narayana/WordChecks.lean (0.8s)
+START Narayana.lean
+def Narayana.Conjecture1 : Prop :=
+∀ (n m k : ℕ), m ≤ n → k ≤ n - m → Narayana.Row n m k
+def Narayana.Row : ℕ → ℕ → ℕ → Prop :=
+fun n m k =>
+  ∃ p,
+    Narayana.Original n m k p ∧
+      (∀ (q : Narayana.Poly), Narayana.Original n m k q → q = p) ∧
+        (∀ (i : ℕ), 0 ≤ Polynomial.coeff p i) ∧
+          MonotoneOn (fun i => Polynomial.coeff p i) (Set.Iic (Polynomial.natDegree p / 2)) ∧
+            AntitoneOn (fun i => Polynomial.coeff p i) (Set.Ici (Polynomial.natDegree p / 2))
+def Narayana.Original : ℕ → ℕ → ℕ → Narayana.Poly → Prop :=
+fun n m k p => p * Narayana.G m (n - m) = Narayana.G m m * Narayana.G k (n - k) * Narayana.G (k + m) (n - (k + m))
+def Narayana.FactorialStatement : Prop :=
+∀ (m a b : ℕ),
+  ∃ p,
+    p * (Narayana.qFact m * Narayana.qFact a * Narayana.qFact b * Narayana.qFact (m + a) * Narayana.qFact (m + b)) =
+        Narayana.qFact (2 * m) * Narayana.qFact (a + b) * Narayana.qFact (m + a + b) ∧
+      (∀ (q : Polynomial ℤ), Narayana.Equation m a b q → q = p) ∧
+        p.natDegree = m * m + 2 * a * b ∧
+          (∀ (i j : ℕ), i + j = p.natDegree → p.coeff i = p.coeff j) ∧
+            (∀ i ≤ p.natDegree, 0 < p.coeff i) ∧
+              (∀ (i j : ℕ), i ≤ j → 2 * j ≤ p.natDegree → p.coeff i ≤ p.coeff j) ∧
+                ∀ (i j : ℕ), i ≤ j → p.natDegree ≤ 2 * i → p.coeff j ≤ p.coeff i
+def Narayana.StrictStatement : Prop :=
+∀ (n m k : ℕ) (p : Narayana.Poly),
+  m ≤ n →
+    k < n - m →
+      0 < m →
+        0 < k →
+          Narayana.Original n m k p →
+            ∀ (j : ℕ),
+              j + 1 ≤ Polynomial.natDegree p / 2 →
+                if n = 5 ∧ m = 3 ∧ k = 1 ∧ j = 4 then Polynomial.coeff p j = Polynomial.coeff p (j + 1)
+                else Polynomial.coeff p j < Polynomial.coeff p (j + 1)
+def Narayana.PeakStatement : Prop :=
+∀ (n m k : ℕ) (p : Narayana.Poly),
+  m ≤ n →
+    k < n - m →
+      0 < m →
+        0 < k →
+          Narayana.Original n m k p →
+            ∀ (i : ℕ),
+              (∀ (j : ℕ), Polynomial.coeff p j ≤ Polynomial.coeff p i) ↔
+                if n = 5 ∧ m = 3 ∧ k = 1 then 4 ≤ i ∧ i ≤ 7
+                else i = Polynomial.natDegree p / 2 ∨ i = (Polynomial.natDegree p + 1) / 2
+Narayana.conjecture1 : Narayana.Conjecture1
+Narayana.strict_all (m : ℕ) : 1 ≤ m → Narayana.StrictAt m
+Narayana.strict_original : Narayana.StrictStatement
+Narayana.degree_and_mirror {n m k : ℕ} {p : Narayana.Poly} (hm : m ≤ n) (hk : k ≤ n - m)
+  (h : Narayana.Original n m k p) :
+  Polynomial.natDegree p = m * m + 2 * k * (n - m - k) ∧
+    ∀ (i j : ℕ), i + j = Polynomial.natDegree p → Polynomial.coeff p i = Polynomial.coeff p j
+Narayana.odd_peak {n m k : ℕ} {p : Narayana.Poly} (hm : m ≤ n) (hk : k ≤ n - m) (h : Narayana.Original n m k p)
+  (ho : Polynomial.natDegree p % 2 = 1) :
+  Polynomial.coeff p (Polynomial.natDegree p / 2) = Polynomial.coeff p (Polynomial.natDegree p / 2 + 1)
+Narayana.four_sevens :
+  Narayana.Original 5 3 1 (Narayana.P 3 1 1) ∧
+    List.map (fun i => Polynomial.coeff (Narayana.P 3 1 1) i) (List.range 12) = [1, 2, 3, 5, 7, 7, 7, 7, 5, 3, 2, 1]
+Narayana.complete_reduction (hc : Narayana.Word.series 1 107 = true) : Narayana.Conjecture1 ∧ Narayana.StrictStatement
+Narayana.peak_positions : Narayana.PeakStatement
+Narayana.in_full (n m k : ℕ) (hm : m ≤ n) (hk : k ≤ n - m) :
+  have F := fun s => ∏ r ∈ Finset.range s, ∑ j ∈ Finset.range (r + 1), Polynomial.X ^ j;
+  have b := n - m - k;
+  have d := m * m + 2 * k * b;
+  have den := F m * F k * F b * F (m + k) * F (m + b);
+  have num := F (2 * m) * F (k + b) * F n;
+  den ≠ 0 ∧
+    ∃ p,
+      (∀ (q : Polynomial ℤ), q * den = num ↔ q = p) ∧
+        p.natDegree = d ∧
+          (∀ i ≤ d, 0 < p.coeff i ∧ p.coeff i = p.coeff (d - i)) ∧
+            (∀ (i j : ℕ), i ≤ j → j ≤ d / 2 → p.coeff i ≤ p.coeff j) ∧
+              (∀ (i j : ℕ), d / 2 ≤ i → i ≤ j → p.coeff j ≤ p.coeff i) ∧
+                (0 < m →
+                  0 < k →
+                    0 < b →
+                      (∀ (i : ℕ), i + 1 ≤ d / 2 → (p.coeff i = p.coeff (i + 1) ↔ n = 5 ∧ m = 3 ∧ k = 1 ∧ i = 4)) ∧
+                        ∀ (i : ℕ),
+                          (∀ (j : ℕ), p.coeff j ≤ p.coeff i) ↔
+                            if n = 5 ∧ m = 3 ∧ k = 1 then 4 ≤ i ∧ i ≤ 7 else i = d / 2 ∨ i = (d + 1) / 2)
+'Narayana.four_sevens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.middle108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.positive_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.Start.small_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.large_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.Word.checked' depends on axioms: [propext]
+'Narayana.complete_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.conjecture1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.factorial_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.strict_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.strict_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.peak_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.earlier_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Narayana.in_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK 234/234 Narayana.lean (32.3s)
+AUDIT Importing the new objects in a separate Lean process.
+AUDIT_ROOT Narayana.conjecture1 [propext, Classical.choice, Quot.sound]
+AUDIT_ROOT Narayana.strict_all [propext, Classical.choice, Quot.sound]
+AUDIT_ROOT Narayana.strict_original [propext, Classical.choice, Quot.sound]
+AUDIT_ROOT Narayana.factorial_statement [propext, Classical.choice, Quot.sound]
+AUDIT_ROOT Narayana.peak_positions [propext, Classical.choice, Quot.sound]
+AUDIT_ROOT Narayana.in_full [propext, Classical.choice, Quot.sound]
+AUDIT_ROOT Narayana.four_sevens [propext, Classical.choice, Quot.sound]
+AUDIT_ROOT Narayana.earlier_check [propext, Classical.choice, Quot.sound]
+AUDIT_OK 234 8033 [propext, Classical.choice, Quot.sound]
+SUCCESS: 234 modules, 8033 theorems. Record: <fresh-run>\success.json

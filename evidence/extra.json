@@ -1,0 +1,19 @@
+{
+  "Audit": "AUDIT_OK 234 8033 [propext, Classical.choice, Quot.sound]",
+  "Coverage": "'Narayana.Coverage.old_total' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "Reduction": "'Narayana.strict_from_checked_and_Qin' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "Trace": "TRACE_OK 7873 distinct project declarations, 7553 theorem names, 107 row proofs.",
+  "files": {
+    "Audit.lean": "d7fa3f08052010ee15019e78150dd7de26c50a147cab2018308dd21303c92a4e",
+    "Audit.log": "55c9857272b2e56751d362e6ebd8848a33a6450ee926302cbd80625ada2c6f35",
+    "Coverage.lean": "62bb315def274ac9f441e7b83a497ef1f73bc42f96155e33d4d51f4d512ba371",
+    "Coverage.log": "ed578adcfaa6a3fbfd62aeb6ae43a77184b2788ad3eec1cab639113722e0f755",
+    "Reduction.lean": "9e35e681241051973d85ae83ea863a87f78cddfad8a10136da0a2e242109672b",
+    "Reduction.log": "8464544543c87b3a6c9966e657ad26039a33e67d5eec4161f5904618ef95439d",
+    "Trace.lean": "822cf3b61d9713fefc692fa7c69ce0f17c29cac3164b5c68864b6d5b5767ce92",
+    "Trace.log": "6082e8f1cc3ceebe68312c0226f16d30b85aa08453087ca49f70d84a1834b99a"
+  },
+  "lean": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "seconds": 68.64,
+  "success_sha256": "b5820955239fcb677088cbd359cacc348de6b6befd34c8e6a8c7c6f8ec5bcdb9"
+}
