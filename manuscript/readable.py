@@ -15,6 +15,19 @@ def fenced(path,lang):
     assert '~~~' not in data
     return '~~~'+lang+'\n'+data+'\n~~~\n'
 
+def github_math(text):
+    """Protect TeX from Markdown parsing in the review copy, before appending source code."""
+    def equation(match):
+        display, inline = match.groups()
+        if display is not None:
+            return "```math\n" + display + "\n```"
+        # GitHub expects a word boundary even after some CJK punctuation.
+        gap = " " if match.start() and not text[match.start()-1].isspace() else ""
+        return gap + "$`" + inline + "`$"
+
+    return re.sub(r"^\$\$\n([\s\S]*?)\n\$\$$|\$([^$`\n]+)\$", equation, text, flags=re.M)
+
+
 def build():
     body=read(proof)
     assert body.count('## ' )>=27
@@ -31,6 +44,7 @@ def build():
 下面列出根文件原文。请先核对 `in_full` 从三个自然数出发所断言的命题。原题参数 `k` 对应正文的 $k_0$，内部参数是 $m,k,n-m-k$。Lean 用整系数多项式的交叉乘积等式表达商的存在唯一性。根文件依赖配套工程中的模块，单独复制一个文件不能重建这些证明。
 
 """
+    body=github_math(body)
     target=lean/'Narayana.lean'
     record=json.loads(read(lean/'evidence/success.json'))
     assert record['sources_sha256']['Narayana.lean']==sig(target.read_bytes())

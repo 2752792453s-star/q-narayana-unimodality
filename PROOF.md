@@ -33,7 +33,7 @@ The scripts in [reproduction](reproduction/) give additional numerical checks. T
 
 ## 4. Remaining degrees
 
-For $m\ge108$ and $1765\le j\le D/2$, extract $\Delta_j$ by integrating the centered generating function along a complex path. The real part of the starting point $u$ is chosen to cancel the first-order phase. The small-$u$ case requires care because the useful contribution can shrink as the degree approaches the middle.
+For $m\ge108$ and $1765\le j\le D/2$, extract $\Delta_j$ by integrating the centered generating function along a complex path. The real part of the starting point $u$ is chosen to cancel the first-order phase. Care is needed when $u$ is small because the useful contribution can shrink as the degree approaches the middle.
 
 | Range of $u$ | Method | Normalized lower bound | Article |
 | --- | --- | --- | --- |

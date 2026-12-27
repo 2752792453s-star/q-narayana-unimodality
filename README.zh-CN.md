@@ -1,6 +1,6 @@
 # 峰顶的四个 7
 
-[English](README.md) · [在线阅读](https://2752792453s-star.github.io/q-narayana-unimodality/#zh) · [28 页 PDF](docs/paper.pdf) · [单文件审读版](paper.zh.md) · [Lean 总定理](Narayana.lean#L35)
+[English](README.md) · [在线阅读](https://2752792453s-star.github.io/q-narayana-unimodality/#zh) · [28 页 PDF](docs/paper.pdf) · [单文件审读版](paper.zh.md) · [Lean 总定理](Narayana.lean#L35) · [离线阅读包](https://github.com/2752792453s-star/q-narayana-unimodality/releases/tag/v0.1.0)
 
 为什么一列系数到了最高处，恰好有四个 7 连在一起？下图是 $(n,m,k)=(5,3,1)$ 时的全部系数。把参数换遍所有内部情形，这是唯一一个峰顶宽度超过两项的例子。
 
@@ -12,7 +12,7 @@
 
 ## 准确的命题
 
-取非负整数 $n,m,k$，满足 $m\le n$ 且 $k\le n-m$。令 $a=k$、$b=n-m-k$、$D=m^2+2ab$。用 $F_s$ 记 $\prod_{r=1}^s(1+q+\cdots+q^{r-1})$，空积为 1。把原文[式 (87)](https://arxiv.org/pdf/2505.09821#page=18) 展开，得到
+取非负整数 $n,m,k$，满足 $m\le n$ 且 $k\le n-m$。令 $a=k,\ b=n-m-k,\ D=m^2+2ab$。用 $F_s$ 记 $\prod_{r=1}^s(1+q+\cdots+q^{r-1})$，空积为 1。把原文[式 (87)](https://arxiv.org/pdf/2505.09821#page=18) 展开，得到
 
 $$
 P_m(a,b)=\frac{F_{2m}F_{a+b}F_n}{F_mF_aF_bF_{m+a}F_{m+b}}.

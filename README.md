@@ -1,6 +1,6 @@
-# Unimodality of the $q$-$m$-Narayana polynomials
+# Unimodality of the *q*-*m*-Narayana polynomials
 
-[中文说明](README.zh-CN.md) · [Interactive article](https://2752792453s-star.github.io/q-narayana-unimodality/) · [PDF in Chinese](docs/paper.pdf) · [Lean theorem](Narayana.lean#L35) · [Reproduction](BUILD.md)
+[中文说明](README.zh-CN.md) · [Interactive article](https://2752792453s-star.github.io/q-narayana-unimodality/) · [PDF in Chinese](docs/paper.pdf) · [Lean theorem](Narayana.lean#L35) · [Reproduction](BUILD.md) · [Offline edition](https://github.com/2752792453s-star/q-narayana-unimodality/releases/tag/v0.1.0)
 
 **Why are there four sevens at the summit?** For $(n,m,k)=(5,3,1)$ the coefficients reach their maximum at four consecutive degrees. Among all interior parameters, this is the only case with a peak wider than two terms.
 
