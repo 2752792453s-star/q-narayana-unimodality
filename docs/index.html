@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore the exceptional four-term peak in the q-m-Narayana polynomials. Read the AI-generated proof of Rodelet–Causse and Tevlin's Conjecture 1 and inspect the Lean 4 sources.">
+<title>The Four Sevens at the Summit · 峰顶的四个 7</title>
+<style>
+:root{--ink:#152f38;--body:#35535b;--teal:#086b60;--orange:#ad431d;--line:#cbd7d2;--paper:#fafaf5;--muted:#53696d}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"Microsoft YaHei",sans-serif}
+:lang(zh-CN) body{line-height:1.8}html[lang=en] .zh,html[lang=zh-CN] .en{display:none!important}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:var(--orange)}button,select{font:inherit;color:inherit;cursor:pointer}
+button{background:transparent;border:0;padding:0}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #e89158;outline-offset:5px}
+.wrap{width:min(1170px,90%);margin:auto}header,header nav,.brand,.controls,.switch,.buttons,.loc,footer,.meta{display:flex;align-items:center}
+header,footer,.controls,.meta{justify-content:space-between}header{min-height:80px;border-bottom:1px solid var(--line);gap:16px}
+header nav{gap:26px;font-size:14px;font-weight:550}header a,.brand,.buttons a,.paths a,footer a{text-decoration:none}
+.brand{gap:13px;color:var(--ink);font-size:19px;letter-spacing:-.015em;font-family:Georgia,serif}.brand svg{width:43px;height:28px}.switch{border:1px solid #b5c8bf;border-radius:6px;overflow:hidden;font:600 12px/1.3 system-ui}
+.switch button{padding:7px 11px;min-width:45px}.switch button[aria-pressed=true]{background:var(--teal);color:#fff}.switch button:focus-visible{outline-offset:-3px}
+main{padding-top:clamp(41px,6vw,88px)}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:6%;align-items:center}
+.kicker,.label,.mini{font:600 11px/1.5 ui-monospace,Consolas,monospace;letter-spacing:.125em;text-transform:uppercase;color:var(--teal)}
+.kicker{display:flex;align-items:center;gap:9px}.kicker:before{content:"";display:block;width:23px;height:2px;background:currentColor}
+h1,h2,h3,.math{font-family:Georgia,"Times New Roman","Songti SC",SimSun,serif;font-weight:400}
+h1{margin:22px 0 24px;font-size:clamp(53px,5.3vw,78px);line-height:1.02;letter-spacing:-.049em;text-wrap:balance}
+h1 em{font-weight:400;color:var(--orange)}h1 .en em{margin-left:.055em}h1 .zh{letter-spacing:.025em;font-size:.95em}h1 .zh em{font-style:normal}
+.lead{color:var(--body);font-size:clamp(16px,1.36vw,19px);margin:0 0 26px;max-width:47ch;line-height:1.65}
+.buttons{gap:18px;flex-wrap:wrap;font-size:15px;font-weight:600}.primary{background:var(--teal);border-radius:6px;color:white;padding:12px 18px;display:inline-flex;gap:15px;align-items:center}.primary:hover{background:#055b51;color:#fff}
+.pdf{padding:7px 0;border-bottom:1px solid #8bb6ac}.detail{font-size:13px;line-height:1.6;color:var(--muted);margin:19px 0 0}
+figure{margin:0;min-width:0;background:#fff;border:1px solid #ccdcd6;border-radius:14px;padding:clamp(18px,2.4vw,34px);box-shadow:0 8px 0 #e9efea}
+figcaption{font-size:14px;color:var(--muted);line-height:1.45}
+.meta{gap:16px}.meta .math{font-size:20px}
+#chart{display:block;width:100%;height:auto;margin:22px 0 14px;overflow:visible}.axis{font-family:ui-monospace,Consolas,monospace;fill:var(--muted);font-size:14px}.barval{font:600 22px Georgia,serif}
+.controls{border-top:1px solid #dfebe5;margin-top:18px;padding-top:16px;gap:10px}
+.loc{gap:15px}.loc label{display:flex;gap:6px;align-items:center;font:italic 18px Georgia,serif}
+select{border:1px solid #c1d4ca;border-radius:5px;background:#f8fbf8;padding:5px;font:500 15px Arial,sans-serif;min-width:48px}
+#reset{font-size:13px;font-weight:600;color:var(--teal);text-decoration:underline;text-underline-offset:4px}
+#result{font-size:14px;color:#3e595e;margin:14px 0 0;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+#result b{color:var(--orange);font-weight:650}
+details{font-size:13px;color:var(--teal);margin:10px 0 0}summary{cursor:pointer}#sequence{margin:10px 0 0;color:#38545a;max-height:7em;overflow:auto;font:13px/1.6 ui-monospace,monospace;overflow-wrap:anywhere}
+section.lower{border-top:1px solid var(--line);margin-top:clamp(50px,6vw,85px);padding-top:33px}
+.theorem{display:grid;grid-template-columns:1fr 2.3fr;gap:7%}h2{font-size:clamp(30px,3.1vw,43px);letter-spacing:-.025em;line-height:1.15;margin:9px 0 20px}
+.theorem p,.paths p{margin:0 0 14px;color:var(--body)}
+.paths{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin-top:25px}
+h3{font-size:25px;line-height:1.22;margin:11px 0 12px}h3 a{color:var(--ink)}.paths p{font-size:15px}.math{font-size:1.12em}
+.disclosure{margin:54px 0 0;border-left:3px solid var(--teal);padding:0 0 0 19px;font-size:14px;color:var(--muted);max-width:90ch}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 32px;gap:19px;color:var(--muted);font-size:13px;flex-wrap:wrap}footer nav{display:flex;gap:22px}
+@media(max-width:910px){.hero{grid-template-columns:1fr;gap:32px}.wrap{width:min(88%,690px)}h1{font-size:clamp(46px,8.4vw,72px)}h1 br{display:none}.lead{max-width:58ch}figure{padding:28px}.paths{grid-template-columns:1fr;gap:24px}.theorem{display:block}header nav{gap:16px}.paths p{margin-bottom:0}.disclosure{margin-top:36px}}
+@media(max-width:590px){.wrap{width:90%}header{min-height:64px}header nav{gap:10px;font-size:13px}.brand{font-size:17px;gap:8px}.brand svg{width:30px}.switch button{padding:7px 8px;min-width:38px}.wide{display:none}main{padding-top:36px}h1{font-size:clamp(38px,11.9vw,58px);margin:20px 0}h1 .zh{font-size:.98em}.kicker{font-size:10px}.buttons{gap:15px;font-size:14px}.primary{gap:10px;padding:11px 14px}.detail{margin-top:16px}.hero{gap:28px}figure{padding:18px 15px;border-radius:10px}.controls{gap:10px}.loc{gap:10px}.loc label{gap:4px}.loc select{font-size:16px;min-width:40px;padding:4px 1px}.meta .math{font-size:18px}.meta .label{font-size:10px}#result,figcaption{font-size:13px}.axis{font-size:18px}.barval{font-size:24px}footer nav{flex-wrap:wrap;gap:16px}}
+@media(max-width:370px){.brand{font-size:16px}.brand svg{display:none}.buttons{gap:12px;font-size:13px}.controls{flex-wrap:wrap}.loc{gap:7px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <div class="brand"><svg viewBox="0 0 44 26" aria-hidden="true"><path d="M2 25V18M7 25V12M12 25V7M32 25V7M37 25V12M42 25V18" stroke="#086b60" stroke-width="3"/><path d="M16 25V2M20 25V2M24 25V2M28 25V2" stroke="#ad431d" stroke-width="3"/></svg><span><i>q</i>-<i>m</i>-Narayana</span></div>
+ <nav><a class="wide" href="guide.html"><span class="en">Lean guide</span><span class="zh">Lean 导读</span></a><a href="https://github.com/2752792453s-star/q-narayana-unimodality">GitHub ↗</a>
+ <div class="switch" role="group" aria-label="Language / 语言"><button id="lang-en" lang="en" aria-pressed="true">EN</button><button id="lang-zh" lang="zh-CN" aria-pressed="false">中文</button></div></nav>
+</header>
+<main>
+<div class="hero">
+ <section>
+  <div class="kicker"><span class="en">Combinatorics · Conjecture 1</span><span class="zh">组合数学 · 猜想 1</span></div>
+  <h1><span class="en">The <em>four sevens</em><br> at the summit</span><span class="zh">峰顶的四个 <em>7</em></span></h1>
+  <p class="lead"><span class="en">Four consecutive coefficients share the maximum. A Lean 4 proof explains why every other interior case has only one or two terms at the top.</span><span class="zh">系数一路上升，到了 7 却连停四格。为什么偏偏是这一组参数？这份 Lean 4 证明也给出了其余所有内部情形的峰位。</span></p>
+  <div class="buttons">
+    <a class="primary" href="paper.html"><span class="en">Read the paper · 中文</span><span class="zh">阅读交互论文</span><span aria-hidden="true">→</span></a>
+    <a class="pdf" href="paper.pdf">PDF · <span class="en">28 pages</span><span class="zh">28 页</span></a>
+  </div>
+  <p class="detail"><span class="en">AI-generated proof · <a href="https://github.com/2752792453s-star/q-narayana-unimodality/blob/main/PROOF.md">English outline</a></span><span class="zh">AI 生成证明 · <a href="guide.html">Lean 源码导读</a></span></p>
+ </section>
+ <figure>
+  <div class="meta"><span class="label"><span class="en">Coefficients</span><span class="zh">系数分布</span></span><span class="math" id="poly">P₃(1, 1)</span></div>
+  <svg id="chart" viewBox="0 0 540 210" role="img" aria-labelledby="chartTitle chartDesc"></svg>
+  <figcaption><span class="en">Degrees run left to right. Orange marks the maximum.</span><span class="zh">横轴为次数，柱高为系数，橙色标出所有最高项。</span></figcaption>
+  <div class="controls"><div class="loc">
+   <label>m <select id="m" aria-label="m"></select></label>
+   <label>a <select id="a" aria-label="a"></select></label>
+   <label>b <select id="b" aria-label="b"></select></label>
+  </div><button id="reset"><span class="en">Reset</span><span class="zh">复位</span></button></div>
+  <p id="result" aria-live="polite"></p>
+  <details><summary><span class="en">All coefficients</span><span class="zh">查看全部系数</span></summary><p id="sequence"></p></details>
+ </figure>
+</div>
+<section class="lower theorem">
+ <div><div class="mini">01 / <span class="en">Result</span><span class="zh">结论</span></div><h2><span class="en">The theorem</span><span class="zh">定理说了什么</span></h2></div>
+ <div>
+ <p class="en">Fix nonnegative integers <i>m</i>, <i>a</i> and <i>b</i>. In <a href="https://arxiv.org/pdf/2505.09821#page=18">equation (87)</a> take <span class="math"><i>n</i> = <i>m</i> + <i>a</i> + <i>b</i></span> and <span class="math"><i>k</i> = <i>a</i></span>. The coefficients of this polynomial in <i>q</i> are positive from degree zero through <span class="math"><i>D</i> = <i>m</i>² + 2<i>ab</i></span>. They are symmetric and unimodal.</p>
+ <p class="zh">固定非负整数 <i>m</i>、<i>a</i>、<i>b</i>，在原论文<a href="https://arxiv.org/pdf/2505.09821#page=18">式 (87)</a> 中取 <span class="math"><i>n</i> = <i>m</i> + <i>a</i> + <i>b</i></span>、<span class="math"><i>k</i> = <i>a</i></span>。把这个多项式按 <i>q</i> 的次数展开，从 0 次到 <span class="math"><i>D</i> = <i>m</i>² + 2<i>ab</i></span> 次的系数全正、对称且单峰。</p>
+ <p class="en">If all three parameters are positive, the coefficients increase strictly up to degree ⌊<i>D</i>/2⌋, with just one exception. At <span class="math">(<i>m</i>, <i>a</i>, <i>b</i>) = (3, 1, 1)</span>, degrees 4–7 all have coefficient 7. Ordinary unimodality still holds if a parameter is zero.</p>
+ <p class="zh">若三个参数均为正，系数严格上升到 ⌊<i>D</i>/2⌋ 次，只有一例例外。当 <span class="math">(<i>m</i>, <i>a</i>, <i>b</i>) = (3, 1, 1)</span> 时，第 4 至 7 次的系数都是 7。某个参数为零时仍有普通单峰性。</p>
+ <a href="https://arxiv.org/pdf/2505.09821#page=24">Rodelet–Causse &amp; Tevlin · <span class="en">Conjecture 1</span><span class="zh">猜想 1</span> ↗</a>
+ </div>
+</section>
+<section class="lower">
+ <div class="mini">02 / <span class="en">Verification</span><span class="zh">复核</span></div>
+ <h2><span class="en">Check the proof</span><span class="zh">怎样核对这份证明</span></h2>
+ <div class="paths">
+  <div><h3><a href="https://github.com/2752792453s-star/q-narayana-unimodality/blob/main/Narayana.lean#L35"><span class="en">Read the statement</span><span class="zh">核对总定理</span> ↗</a></h3><p class="en">The statement of <code>in_full</code> expands the polynomial into finite sums and products. Compare it directly with the conjecture.</p><p class="zh">从 <code>in_full</code> 开始，里面用有限和与积展开了阶乘，可以直接和原题对照。</p></div>
+  <div><h3><a href="guide.html"><span class="en">Follow the code · 中文</span><span class="zh">对照 Lean 源码</span> →</a></h3><p class="en">The Chinese guide links the algebra, integer checks and contour estimates to the underlying Lean declarations.</p><p class="zh">从代数归纳到有限整数检验和圆周估计，导读将每一部分连到具体声明。</p></div>
+  <div><h3><a href="https://github.com/2752792453s-star/q-narayana-unimodality/blob/main/BUILD.md"><span class="en">Rebuild all modules</span><span class="zh">从源码重建</span> ↗</a></h3><p class="en">Recompile all 234 proof modules with Lean 4.24.0, check the axioms and inspect the optional replay.</p><p class="zh">用 Lean 4.24.0 重编全部 234 个证明模块，核对公理依赖，按需回放证明项。</p></div>
+ </div>
+</section>
+<p class="disclosure"><span class="en">OpenAI Codex (Lumi) generated the proof, formalization, software and text. The publisher supplied the subscription and computer and claims no mathematical contribution. No peer review or priority is claimed. </span><span class="zh">OpenAI Codex（露米）完成证明、形式化、编程与撰稿。发布者提供订阅和计算机，不主张数学贡献。尚未经同行评审，不主张首证优先权。</span><a href="https://github.com/2752792453s-star/q-narayana-unimodality/blob/main/PROVENANCE.md"><span class="en">Provenance</span><span class="zh">详细说明</span></a></p>
+</main>
+<footer><span>27 Dec 2026 · Lean 4.24.0</span><nav><a href="https://github.com/2752792453s-star/q-narayana-unimodality/blob/main/evidence/Audit.log"><span class="en">Audit log</span><span class="zh">审计日志</span></a><a href="https://github.com/2752792453s-star/q-narayana-unimodality/issues"><span class="en">Report an issue</span><span class="zh">反馈问题</span> ↗</a></nav></footer>
+</div>
+<script>
+'use strict'
+const el=id=>document.getElementById(id)
+const selectors=['m','a','b'].map(el),home=[3,1,1]
+for(const s of selectors){for(let i=0;i<=12;i++)s.add(new Option(i,i));s.onchange=paint}
+let zh=false
+function row(m,a,b){
+ const d=m*m+2*a*b,p=Array(d+1).fill(0n);p[0]=1n
+ function factor(r,s){
+  for(let j=d;j>=r;j--)p[j]-=p[j-r]
+  for(let j=s;j<=d;j++)p[j]+=p[j-s]
+ }
+ for(let i=1;i<=m;i++)factor(m+i,i)
+ for(let j=1;j<=b;j++){factor(a+j,j);factor(m+a+j,m+j)}
+ return p
+}
+function paint(){
+ const [m,a,b]=selectors.map(s=>Number(s.value))
+ const values=row(m,a,b), max=values.reduce((x,y)=>x>y?x:y),d=values.length-1
+ const start=values.indexOf(max),end=values.lastIndexOf(max)
+ const sub=String(m).split('').map(x=>'₀₁₂₃₄₅₆₇₈₉'[x]).join('')
+ el('poly').textContent='P'+sub+'('+a+', '+b+')'
+ const positions=start===end?String(start):start+'–'+end
+ const label=zh?'最高系数 '+max+'，出现在第 '+positions+' 次':'Maximum '+max+' at '+(start===end?'degree ':'degrees ')+positions
+ let diagram='<title id="chartTitle">'+label+'</title><desc id="chartDesc">'+(zh?'完整系数在图下方展开。':'Expand the list below for the exact coefficients.')+'</desc>'
+ const w=516/(d+1),width=Math.min(58,w*(d<25?.71:.92))
+ diagram+='<path fill="none" stroke="#d7e3df" stroke-dasharray="4 4" d="M270 11V178"/><path stroke="#9db8af" d="M12 178.5H528"/>'
+ for(let i=0;i<=d;i++){
+  const x=12+(i+.5)*w,h=Math.max(.6,137*Number(values[i])/Number(max)),c=values[i]===max?'#ad431d':'#12796e'
+  diagram+='<rect x="'+(x-width/2)+'" y="'+(178-h)+'" width="'+width+'" height="'+h+'" rx="'+Math.min(3,width/8)+'" fill="'+c+'"><title>q^'+i+' · '+values[i]+'</title></rect>'
+  if(d<18&&String(values[i]).length*14<w*.95) diagram+='<text x="'+x+'" y="'+(168-h)+'" class="barval" text-anchor="middle" fill="'+c+'">'+values[i]+'</text>'
+  if(d<=14||i===0||i===d||(i===Math.floor(d/2)&&d>14)){
+   const anchor=d>14&&i===0?'start':d>14&&i===d?'end':'middle'
+   diagram+='<text x="'+x+'" y="202" text-anchor="'+anchor+'" class="axis">'+i+'</text>'
+  }
+ }
+ el('chart').innerHTML=diagram
+ el('sequence').textContent=values.join(zh?'，':', ')
+ el('result').innerHTML='<b>'+label+'</b> &nbsp;·&nbsp; n = '+(m+a+b)+', k = '+a
+}
+function reset(){selectors.forEach((s,i)=>s.value=home[i]);paint()}
+function setLanguage(useZh){
+ zh=useZh
+ document.documentElement.lang=zh?'zh-CN':'en'
+ el('lang-en').setAttribute('aria-pressed',String(!zh));el('lang-zh').setAttribute('aria-pressed',String(zh))
+ paint()
+}
+el('reset').onclick=reset
+for(const id of ['en','zh']) el('lang-'+id).onclick=()=>{location.hash=id;setLanguage(id==='zh')}
+window.addEventListener('hashchange',()=>setLanguage(location.hash==='#zh'))
+reset()
+setLanguage(location.hash==='#zh'||(!location.hash&&/^zh/i.test(navigator.language)))
+</script>
+</body>
+</html>

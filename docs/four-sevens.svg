@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 219" role="img" aria-labelledby="title desc">
+  <title id="title">The four sevens at the summit</title>
+  <desc id="desc">For m = 3 and a = b = 1, the twelve coefficients are 1, 2, 3, 5, 7, 7, 7, 7, 5, 3, 2, 1. Degrees 4–7 share the maximum.</desc>
+  <rect width="864" height="219" fill="#f3f7f5" rx="12"/>
+  <g stroke="#cbdad5"><path d="M32 177.5H832"/><path d="M432 14V178" stroke-dasharray="4 4"/></g>
+  <g text-anchor="middle" font-family="Georgia,'Times New Roman',serif">
+    <g fill="#136e66"><rect x="46" y="160" width="46" height="18" rx="4"/><text x="69" y="149" font-size="26" font-weight="bold">1</text></g>
+    <text x="69" y="202" font-size="18" fill="#496265">0</text>
+    <g fill="#136e66"><rect x="112" y="142" width="46" height="36" rx="4"/><text x="135" y="131" font-size="26" font-weight="bold">2</text></g>
+    <text x="135" y="202" font-size="18" fill="#496265">1</text>
+    <g fill="#136e66"><rect x="178" y="124" width="46" height="54" rx="4"/><text x="201" y="113" font-size="26" font-weight="bold">3</text></g>
+    <text x="201" y="202" font-size="18" fill="#496265">2</text>
+    <g fill="#136e66"><rect x="244" y="88" width="46" height="90" rx="4"/><text x="267" y="77" font-size="26" font-weight="bold">5</text></g>
+    <text x="267" y="202" font-size="18" fill="#496265">3</text>
+    <g fill="#b54c26"><rect x="310" y="52" width="46" height="126" rx="4"/><text x="333" y="41" font-size="26" font-weight="bold">7</text></g>
+    <text x="333" y="202" font-size="18" fill="#496265">4</text>
+    <g fill="#b54c26"><rect x="376" y="52" width="46" height="126" rx="4"/><text x="399" y="41" font-size="26" font-weight="bold">7</text></g>
+    <text x="399" y="202" font-size="18" fill="#496265">5</text>
+    <g fill="#b54c26"><rect x="442" y="52" width="46" height="126" rx="4"/><text x="465" y="41" font-size="26" font-weight="bold">7</text></g>
+    <text x="465" y="202" font-size="18" fill="#496265">6</text>
+    <g fill="#b54c26"><rect x="508" y="52" width="46" height="126" rx="4"/><text x="531" y="41" font-size="26" font-weight="bold">7</text></g>
+    <text x="531" y="202" font-size="18" fill="#496265">7</text>
+    <g fill="#136e66"><rect x="574" y="88" width="46" height="90" rx="4"/><text x="597" y="77" font-size="26" font-weight="bold">5</text></g>
+    <text x="597" y="202" font-size="18" fill="#496265">8</text>
+    <g fill="#136e66"><rect x="640" y="124" width="46" height="54" rx="4"/><text x="663" y="113" font-size="26" font-weight="bold">3</text></g>
+    <text x="663" y="202" font-size="18" fill="#496265">9</text>
+    <g fill="#136e66"><rect x="706" y="142" width="46" height="36" rx="4"/><text x="729" y="131" font-size="26" font-weight="bold">2</text></g>
+    <text x="729" y="202" font-size="18" fill="#496265">10</text>
+    <g fill="#136e66"><rect x="772" y="160" width="46" height="18" rx="4"/><text x="795" y="149" font-size="26" font-weight="bold">1</text></g>
+    <text x="795" y="202" font-size="18" fill="#496265">11</text>
+  </g>
+</svg>
