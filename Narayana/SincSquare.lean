@@ -1,5 +1,9 @@
-import Narayana.ShapeFactors
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Sinc
+module
+
+public import Narayana.ShapeFactors
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Sinc
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

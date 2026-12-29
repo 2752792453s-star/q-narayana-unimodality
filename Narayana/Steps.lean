@@ -1,5 +1,9 @@
-import Narayana.ArrayProof
-import Narayana.Existence
+module
+
+public import Narayana.ArrayProof
+public import Narayana.Existence
+
+@[expose] public section
 
 /-! Relate the executable arrays to coefficients in ℤ[X]. -/
 namespace Narayana
@@ -73,7 +77,7 @@ theorem Stores.restore {p : Poly} {D : ℕ} {s : Buffer}
   split
   · rename_i hi
     have t := e i (by omega)
-    rwa [read,dif_pos hi] at t
+    rwa [read,dite_eq_left hi] at t
   split
   · rename_i hi
     have t := delta_reflect h i (D+1-i) (by omega)
@@ -81,7 +85,7 @@ theorem Stores.restore {p : Poly} {D : ℕ} {s : Buffer}
     · rw [t,e _ hv]
     have hf : D+1-i=i := by omega
     rw [hf] at t ⊢
-    rw [read,dif_neg (by omega)]
+    rw [read,dite_eq_right (by omega)]
     omega
   · cases i with
     | zero => omega

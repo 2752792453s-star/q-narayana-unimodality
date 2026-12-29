@@ -1,4 +1,8 @@
-import Narayana.StrictTerms
+module
+
+public import Narayana.StrictTerms
+
+@[expose] public section
 
 /-!
 The stronger statement. The only allowed equality on the left (for
@@ -48,8 +52,8 @@ theorem strict_expand {m : ℕ} (hm : 1 ≤ m) (hsmall : SmallStrict m) (hc : St
   suffices aux : ∀ s a b, a+b=s → 1 ≤ a → 1 ≤ b → Sharp m a b from
     fun a b => aux _ a b rfl
   intro s
-  induction s using Nat.strong_induction_on with
-  | h s ih =>
+  induction s using Nat.strongRecOn with
+  | ind s ih =>
     have ord : ∀ a b, a+b=s → 1 ≤ b → b ≤ a → Sharp m a b := by
       intro a b he hb hba
       by_cases ha : a < m

@@ -1,4 +1,8 @@
-import Narayana.Contour
+module
+
+public import Narayana.Contour
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc
@@ -28,7 +32,7 @@ theorem wave_sum (N : ℝ) (k : ℕ) (p : Poly) {n : ℕ} (hn : p.natDegree < n)
     wave N k p w = ∑ i ∈ range n, (p.coeff i : ℂ) * tone N k i w := by
   rw [wave,ev_sum _ _ hn,Finset.mul_sum]
   refine Finset.sum_congr rfl fun i _ => ?_
-  rw [qAt,mul_left_comm,← Complex.exp_nat_mul,← Complex.exp_add,tone,rate]
+  rw [qAt,mul_left_comm,← Complex.exp_natCast_mul,← Complex.exp_add,tone,rate]
   push_cast
   congr 2
   ring
@@ -50,7 +54,7 @@ theorem ant_deriv {N : ℝ} (hN : 0 < N) (k i : ℕ) (w : ℂ) :
   · have hn := Complex.ofReal_ne_zero.mpr (rate_ne hN h)
     have hr := (((hasDerivAt_id' w).const_mul (rate N k i : ℂ)).cexp.div_const (rate N k i : ℂ))
     unfold ant
-    simpa only [if_neg h,tone,mul_one,mul_div_cancel_right₀ _ hn] using hr
+    simpa only [ite_eq_right h,tone,mul_one,mul_div_cancel_right₀ _ hn] using hr
 
 def primitive (N : ℝ) (k : ℕ) (p : Poly) (w : ℂ) :=
   ∑ i ∈ range (p.natDegree+k+1), (p.coeff i : ℂ) * ant N k i w
@@ -65,7 +69,7 @@ theorem ant_im {N : ℝ} (hN : 0 < N) (k i : ℕ) (s t : ℝ) (ht : t=0 ∨ t=π
     (ant N k i (pt s t)).im = if i=k then t else 0 := by
   by_cases h : i=k
   · simp [ant,h]
-  rw [ant,if_neg h,if_neg h,Complex.div_ofReal_im,tone,Complex.exp_im,
+  rw [ant,ite_eq_right h,ite_eq_right h,Complex.div_ofReal_im,tone,Complex.exp_im,
       Complex.im_ofReal_mul,pt_im]
   rcases ht with rfl|rfl
   · simp
@@ -79,9 +83,9 @@ theorem prim_endpoint {N : ℝ} (hN : 0 < N) (k : ℕ) (p : Poly) (s t : ℝ)
     (ht : t=0 ∨ t=π*N) : (primitive N k p (pt s t)).im = p.coeff k * t := by
   rw [primitive,Complex.im_sum]
   simp only [Complex.mul_im,Complex.intCast_im,Complex.intCast_re,zero_mul,add_zero,ant_im hN _ _ _ _ ht]
-  rw [sum_eq_single_of_mem k (mem_range.mpr (by omega)),if_pos rfl]
+  rw [sum_eq_single_of_mem k (mem_range.mpr (by omega)),ite_eq_left rfl]
   intro i _ hi
-  rw [if_neg hi,mul_zero]
+  rw [ite_eq_right hi,mul_zero]
 
 theorem extraction {N : ℝ} (hN : 0 < N) (k : ℕ) (p : Poly) (u : ℝ) :
     contour (wave N k p) N u = p.coeff k * (π*N) := by

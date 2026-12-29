@@ -1,4 +1,8 @@
-import Narayana.Word
+module
+
+public import Narayana.Word
+
+@[expose] public section
 
 namespace Narayana.Word
 

@@ -1,5 +1,9 @@
-import Narayana.SmallLoss
-import Narayana.Denominator
+module
+
+public import Narayana.SmallLoss
+public import Narayana.Denominator
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

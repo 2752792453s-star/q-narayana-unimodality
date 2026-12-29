@@ -1,4 +1,8 @@
-import Narayana.GridHead
+module
+
+public import Narayana.GridHead
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

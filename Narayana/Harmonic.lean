@@ -1,5 +1,9 @@
-import Narayana.HighWall
-import Narayana.Denominator
+module
+
+public import Narayana.HighWall
+public import Narayana.Denominator
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing
@@ -69,7 +73,7 @@ theorem spiral_geom (hM : 0 < M) (t : ℝ) :
 theorem remain_upper (hM : 0 < M) (he : (m:ℝ) = u*M) (t : ℝ) :
     remain M t m ≤ 2*Real.exp (-u)*M := by
   have hn : radius M ^ m = Real.exp (-u) := by
-    rw [radius,← Real.exp_nat_mul,he]
+    rw [radius,← Real.exp_natCast_mul,he]
     congr 1
     field_simp
   have hr := (rad_pos M).le
@@ -86,7 +90,7 @@ theorem remain_upper (hM : 0 < M) (he : (m:ℝ) = u*M) (t : ℝ) :
 
 theorem spiral_pow (M t : ℝ) (n : ℕ) :
     (spiral M t ^ n).re = radius M^n * cos (t*((n:ℝ)/M)) := by
-  rw [spiral,radius,← Complex.exp_nat_mul,← Real.exp_nat_mul,Complex.exp_re,
+  rw [spiral,radius,← Complex.exp_natCast_mul,← Real.exp_natCast_mul,Complex.exp_re,
     ← Complex.ofReal_natCast,Complex.re_ofReal_mul,Complex.im_ofReal_mul,pt_re,pt_im]
   rw [show (n:ℝ)*(t/M)=t*(n/M) by ring]
 
@@ -103,7 +107,7 @@ theorem remain_step (hM : 0 < M) (t : ℝ) (j : ℕ) :
   rw [Complex.sub_re,spiral_pow] at he
   refine le_trans ?_ (first_harmonic (grid_pos hM j) t)
   have hr : radius M ^ (j+1) = Real.exp (-grid M j) := by
-    rw [radius,← Real.exp_nat_mul,grid]; congr 1; ring
+    rw [radius,← Real.exp_natCast_mul,grid]; congr 1; ring
   rw [remain,remain,mul_sub,← hr,mul_one,grid]
   linarith [geom_step hp.ne' j]
 

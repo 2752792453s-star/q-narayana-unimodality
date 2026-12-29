@@ -1,6 +1,10 @@
+module
+
 import Narayana
 import Lean.Util.CollectAxioms
 import Lean.Elab.BuiltinEvalCommand
+
+public section
 
 example : Narayana.Word.series 1 1 = true := Narayana.Word.checked1
 example : Narayana.Word.series 2 1 = true := Narayana.Word.checked2

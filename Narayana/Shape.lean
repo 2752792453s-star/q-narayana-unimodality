@@ -1,4 +1,8 @@
-import Narayana.Basic
+module
+
+public import Narayana.Basic
+
+@[expose] public section
 
 /-!
 Symmetry and weak monotonicity are separate. In particular a polynomial
@@ -27,7 +31,7 @@ theorem delta_shift (p : Poly) (l i : ℕ) :
 
 theorem delta_sum {ι : Type} (s : Finset ι) (f : ι → Poly) (k : ℕ) :
     delta (∑ i ∈ s, f i) k = ∑ i ∈ s, delta (f i) k := by
-  rw [delta, Finset.mul_sum, finset_sum_coeff]
+  rw [delta, Finset.mul_sum, finsetSum_coeff]
   rfl
 
 structure Shape (p : Poly) (N : ℕ) : Prop where
@@ -65,7 +69,7 @@ theorem Shape.mul (hp : Shape p N) (hq : Shape q M) : Shape (p*q) (N+M) := by
 
 theorem Shape.shift (h : Shape p N) (l : ℕ) : Shape (X^l * p) (2*l+N) := by
   constructor
-  · intro i hi; rw [coeff_X_pow_mul', if_pos (by omega), h.bound _ (by omega)]
+  · intro i hi; rw [coeff_X_pow_mul', ite_eq_left (by omega), h.bound _ (by omega)]
   · intro i j hij
     rw [coeff_X_pow_mul', coeff_X_pow_mul']
     split_ifs
@@ -85,13 +89,13 @@ theorem shape_sum {ι : Type} {s : Finset ι} {f : ι → Poly}
     (h : ∀ t ∈ s, Shape (f t) N) : Shape (∑ t ∈ s, f t) N := by
   constructor
   · intro i hi
-    rw [finset_sum_coeff]
+    rw [finsetSum_coeff]
     exact Finset.sum_eq_zero fun t ht => (h t ht).bound i hi
   · intro i j e
-    rw [finset_sum_coeff, finset_sum_coeff]
+    rw [finsetSum_coeff, finsetSum_coeff]
     exact Finset.sum_congr rfl fun t ht => (h t ht).mirror _ _ e
   · intro i
-    rw [finset_sum_coeff]
+    rw [finsetSum_coeff]
     exact Finset.sum_nonneg fun t ht => (h t ht).nn _
 
 theorem hill_sum {ι : Type} {s : Finset ι} {f : ι → Poly}
@@ -138,7 +142,7 @@ theorem Hill.peak (h : Hill p N) :
     exact h.closer (by omega) (by omega)
 
 theorem coeff_qInt (n i : ℕ) : (qInt n).coeff i = if i < n then 1 else 0 := by
-  simp [qInt, finset_sum_coeff, coeff_X_pow, Finset.sum_ite_eq]
+  simp [qInt, coeff_X_pow, Finset.sum_ite_eq]
 
 theorem one_hill : Hill 1 0 := by
   constructor
@@ -168,7 +172,7 @@ theorem coeff_bar (N r k : ℕ) :
 theorem Shape.layers (h : Shape p N) :
     p = ∑ i ∈ range (N/2+1), C (delta p i) * bar N i := by
   ext k
-  rw [finset_sum_coeff]
+  rw [finsetSum_coeff]
   simp_rw [coeff_C_mul, coeff_bar, mul_ite, mul_one, mul_zero]
   by_cases hk : k ≤ N
   · let t := min k (N-k)
@@ -185,6 +189,6 @@ theorem Shape.layers (h : Shape p N) :
     exact h.mirror _ _ (by omega)
   rw [h.bound _ (by omega)]
   symm
-  exact Finset.sum_eq_zero fun i _ => if_neg (by omega)
+  exact Finset.sum_eq_zero fun i _ => ite_eq_right (by omega)
 
 end Narayana

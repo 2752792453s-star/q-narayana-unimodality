@@ -1,5 +1,9 @@
+module
+
 import Lean
 import Lean.Replay
+
+public section
 
 /-!
 Optional additional check for the compiled project.

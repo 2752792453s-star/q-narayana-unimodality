@@ -1,6 +1,10 @@
-import Narayana.WallUpper
-import Narayana.Second
-import Narayana.OscSum
+module
+
+public import Narayana.WallUpper
+public import Narayana.Second
+public import Narayana.OscSum
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc
@@ -133,12 +137,12 @@ theorem Sector.yLattice (hm : 0 < m) (hb : b ≤ m) (a : ℕ) :
   rw [show -2*((m:ℝ)/r) = -((m:ℝ)/r) + -((m:ℝ)/r) by ring]
   refine add_le_add (h₁.trans_eq ?_) ((h.cos_low hb t).trans_eq ?_)
   · refine sum_congr rfl fun j hj => ?_
-    rw [stepY_eq hm,if_pos (mem_range.mp hj),stepX,h.angle]
+    rw [stepY_eq hm,ite_eq_left (mem_range.mp hj),stepX,h.angle]
     push_cast
     congr 1
     ring
   · refine sum_congr rfl fun j hj => ?_
-    rw [stepY_eq hm,if_neg (not_lt.mpr (mem_Ico.mp hj).1),stepX,h.angle]
+    rw [stepY_eq hm,ite_eq_right (not_lt.mpr (mem_Ico.mp hj).1),stepX,h.angle]
     push_cast
     congr 1
     ring

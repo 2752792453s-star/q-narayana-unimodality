@@ -1,7 +1,11 @@
-import Narayana.Variance
-import Mathlib.NumberTheory.ZetaValues
-import Mathlib.Analysis.Real.Pi.Bounds
-import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+module
+
+public import Narayana.Variance
+public import Mathlib.NumberTheory.ZetaValues
+public import Mathlib.Analysis.Real.Pi.Bounds
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

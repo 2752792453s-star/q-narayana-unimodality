@@ -1,5 +1,9 @@
-import Narayana.Word
-import Narayana.Existence
+module
+
+public import Narayana.Word
+public import Narayana.Existence
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Word
@@ -14,7 +18,7 @@ private theorem fact_ne (n : ℕ) : fact n ≠ 0 := by
   | succ n ih => rw [fact]; exact mul_ne_zero (Nat.succ_ne_zero _) ih
 
 private theorem qInt_one (n : ℕ) : (qInt n).eval 1 = (n:ℤ) := by
-  simp [qInt, eval_finset_sum]
+  simp [qInt, eval_finsetSum]
 
 private theorem qFact_one (n : ℕ) : (qFact n).eval 1 = (fact n:ℤ) := by
   induction n with

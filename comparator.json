@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Narayana",
+  "theorem_names": [
+    "Narayana.in_full",
+    "Narayana.exceptional_coefficients"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

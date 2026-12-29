@@ -1,110 +1,114 @@
-import Narayana.Words.R001
-import Narayana.Words.R002
-import Narayana.Words.R003
-import Narayana.Words.R004
-import Narayana.Words.R005
-import Narayana.Words.R006
-import Narayana.Words.R007
-import Narayana.Words.R008
-import Narayana.Words.R009
-import Narayana.Words.R010
-import Narayana.Words.R011
-import Narayana.Words.R012
-import Narayana.Words.R013
-import Narayana.Words.R014
-import Narayana.Words.R015
-import Narayana.Words.R016
-import Narayana.Words.R017
-import Narayana.Words.R018
-import Narayana.Words.R019
-import Narayana.Words.R020
-import Narayana.Words.R021
-import Narayana.Words.R022
-import Narayana.Words.R023
-import Narayana.Words.R024
-import Narayana.Words.R025
-import Narayana.Words.R026
-import Narayana.Words.R027
-import Narayana.Words.R028
-import Narayana.Words.R029
-import Narayana.Words.R030
-import Narayana.Words.R031
-import Narayana.Words.R032
-import Narayana.Words.R033
-import Narayana.Words.R034
-import Narayana.Words.R035
-import Narayana.Words.R036
-import Narayana.Words.R037
-import Narayana.Words.R038
-import Narayana.Words.R039
-import Narayana.Words.R040
-import Narayana.Words.R041
-import Narayana.Words.R042
-import Narayana.Words.R043
-import Narayana.Words.R044
-import Narayana.Words.R045
-import Narayana.Words.R046
-import Narayana.Words.R047
-import Narayana.Words.R048
-import Narayana.Words.R049
-import Narayana.Words.R050
-import Narayana.Words.R051
-import Narayana.Words.R052
-import Narayana.Words.R053
-import Narayana.Words.R054
-import Narayana.Words.R055
-import Narayana.Words.R056
-import Narayana.Words.R057
-import Narayana.Words.R058
-import Narayana.Words.R059
-import Narayana.Words.R060
-import Narayana.Words.R061
-import Narayana.Words.R062
-import Narayana.Words.R063
-import Narayana.Words.R064
-import Narayana.Words.R065
-import Narayana.Words.R066
-import Narayana.Words.R067
-import Narayana.Words.R068
-import Narayana.Words.R069
-import Narayana.Words.R070
-import Narayana.Words.R071
-import Narayana.Words.R072
-import Narayana.Words.R073
-import Narayana.Words.R074
-import Narayana.Words.R075
-import Narayana.Words.R076
-import Narayana.Words.R077
-import Narayana.Words.R078
-import Narayana.Words.R079
-import Narayana.Words.R080
-import Narayana.Words.R081
-import Narayana.Words.R082
-import Narayana.Words.R083
-import Narayana.Words.R084
-import Narayana.Words.R085
-import Narayana.Words.R086
-import Narayana.Words.R087
-import Narayana.Words.R088
-import Narayana.Words.R089
-import Narayana.Words.R090
-import Narayana.Words.R091
-import Narayana.Words.R092
-import Narayana.Words.R093
-import Narayana.Words.R094
-import Narayana.Words.R095
-import Narayana.Words.R096
-import Narayana.Words.R097
-import Narayana.Words.R098
-import Narayana.Words.R099
-import Narayana.Words.R100
-import Narayana.Words.R101
-import Narayana.Words.R102
-import Narayana.Words.R103
-import Narayana.Words.R104
-import Narayana.Words.R105
-import Narayana.Words.R106
-import Narayana.Words.R107
+module
+
+public import Narayana.Words.R001
+public import Narayana.Words.R002
+public import Narayana.Words.R003
+public import Narayana.Words.R004
+public import Narayana.Words.R005
+public import Narayana.Words.R006
+public import Narayana.Words.R007
+public import Narayana.Words.R008
+public import Narayana.Words.R009
+public import Narayana.Words.R010
+public import Narayana.Words.R011
+public import Narayana.Words.R012
+public import Narayana.Words.R013
+public import Narayana.Words.R014
+public import Narayana.Words.R015
+public import Narayana.Words.R016
+public import Narayana.Words.R017
+public import Narayana.Words.R018
+public import Narayana.Words.R019
+public import Narayana.Words.R020
+public import Narayana.Words.R021
+public import Narayana.Words.R022
+public import Narayana.Words.R023
+public import Narayana.Words.R024
+public import Narayana.Words.R025
+public import Narayana.Words.R026
+public import Narayana.Words.R027
+public import Narayana.Words.R028
+public import Narayana.Words.R029
+public import Narayana.Words.R030
+public import Narayana.Words.R031
+public import Narayana.Words.R032
+public import Narayana.Words.R033
+public import Narayana.Words.R034
+public import Narayana.Words.R035
+public import Narayana.Words.R036
+public import Narayana.Words.R037
+public import Narayana.Words.R038
+public import Narayana.Words.R039
+public import Narayana.Words.R040
+public import Narayana.Words.R041
+public import Narayana.Words.R042
+public import Narayana.Words.R043
+public import Narayana.Words.R044
+public import Narayana.Words.R045
+public import Narayana.Words.R046
+public import Narayana.Words.R047
+public import Narayana.Words.R048
+public import Narayana.Words.R049
+public import Narayana.Words.R050
+public import Narayana.Words.R051
+public import Narayana.Words.R052
+public import Narayana.Words.R053
+public import Narayana.Words.R054
+public import Narayana.Words.R055
+public import Narayana.Words.R056
+public import Narayana.Words.R057
+public import Narayana.Words.R058
+public import Narayana.Words.R059
+public import Narayana.Words.R060
+public import Narayana.Words.R061
+public import Narayana.Words.R062
+public import Narayana.Words.R063
+public import Narayana.Words.R064
+public import Narayana.Words.R065
+public import Narayana.Words.R066
+public import Narayana.Words.R067
+public import Narayana.Words.R068
+public import Narayana.Words.R069
+public import Narayana.Words.R070
+public import Narayana.Words.R071
+public import Narayana.Words.R072
+public import Narayana.Words.R073
+public import Narayana.Words.R074
+public import Narayana.Words.R075
+public import Narayana.Words.R076
+public import Narayana.Words.R077
+public import Narayana.Words.R078
+public import Narayana.Words.R079
+public import Narayana.Words.R080
+public import Narayana.Words.R081
+public import Narayana.Words.R082
+public import Narayana.Words.R083
+public import Narayana.Words.R084
+public import Narayana.Words.R085
+public import Narayana.Words.R086
+public import Narayana.Words.R087
+public import Narayana.Words.R088
+public import Narayana.Words.R089
+public import Narayana.Words.R090
+public import Narayana.Words.R091
+public import Narayana.Words.R092
+public import Narayana.Words.R093
+public import Narayana.Words.R094
+public import Narayana.Words.R095
+public import Narayana.Words.R096
+public import Narayana.Words.R097
+public import Narayana.Words.R098
+public import Narayana.Words.R099
+public import Narayana.Words.R100
+public import Narayana.Words.R101
+public import Narayana.Words.R102
+public import Narayana.Words.R103
+public import Narayana.Words.R104
+public import Narayana.Words.R105
+public import Narayana.Words.R106
+public import Narayana.Words.R107
+
+@[expose] public section
 
 /-! Concatenate the consecutive certified rectangles. -/
 namespace Narayana.Word

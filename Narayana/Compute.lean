@@ -1,3 +1,7 @@
+module
+
+@[expose] public section
+
 /-!
 Executable checker, using only Lean's exact Int and Nat. No FFI. All
 structural recursions are bounded. Correctness is proved in ArrayProof

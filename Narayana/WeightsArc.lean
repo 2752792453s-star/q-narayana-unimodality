@@ -1,4 +1,8 @@
-import Narayana.OscSum
+module
+
+public import Narayana.OscSum
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

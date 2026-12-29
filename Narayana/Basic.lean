@@ -1,10 +1,14 @@
-import Mathlib.Algebra.Polynomial.Reverse
-import Mathlib.Algebra.Polynomial.BigOperators
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.GCongr
+module
+
+public import Mathlib.Algebra.Polynomial.Reverse
+public import Mathlib.Algebra.Polynomial.BigOperators
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.GCongr
+
+@[expose] public section
 
 /-!
 The coefficient ring is ℤ. We use the rectangle convention for Gaussian

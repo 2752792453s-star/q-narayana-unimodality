@@ -1,4 +1,8 @@
-import Narayana.Peak
+module
+
+public import Narayana.Peak
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

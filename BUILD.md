@@ -1,6 +1,43 @@
-# Reproduce the verification
+# Checking the Palomar branch
 
-[中文步骤](#中文复核步骤) · [Statement](Narayana.lean#L35) · [Recorded run](evidence/rebuild.log) · [Scope](PROVENANCE.md)
+The project pins Lean and Mathlib 4.37.1. From this branch with elan available, run
+
+```sh
+lake exe cache get
+lake build Challenge
+lake build Narayana
+```
+
+The Challenge contains two intentional placeholders. It has no local imports.
+The solution is the root module `Narayana`. The two target declarations are
+`Narayana.in_full` and `Narayana.exceptional_coefficients`. For a smaller trial,
+`lake build Narayana.Statement Narayana.Plateau Narayana.Reflect` checks the
+general reduction without evaluating the 107 rows. For the full proof, the
+rows are compiled in two chains, from 1 to 94 and from 107 down to 95. The
+private imports between rows enforce scheduling only. Each mathematical
+certificate is proved by kernel computation and the proved joining lemmas.
+
+For an independent comparison, use a **fresh checkout on Linux** with
+bubblewrap, the pinned toolchain and external Mathlib cache. Start with no
+pre-existing project build products. Run `lake comparator --config comparator.json`.
+[Palomar's full preflight](.github/workflows/palomar.yml) also checks the
+metadata and replays the export with independent kernels. The workflow requests
+only read access and does not register a result.
+
+本分支使用 Lean 4.37.1。上面的三条命令依次准备外部缓存、构建待比对命题和构建完整证明。
+在 Linux 上从干净的检出目录运行 Comparator。正式登记由提交人另行确认。
+
+## Historical release instructions
+
+The remainder of this file, the Python release scripts, `SHA256SUMS`,
+`checks/`, and the `evidence/` records refer to the
+[original 4.24.0 snapshot](https://github.com/2752792453s-star/q-narayana-unimodality/tree/v0.1.0).
+Use that tag for the original byte-level checks. The historical Lean scripts
+on this branch have module headers to meet the registry source policy.
+
+## Reproduce the 4.24.0 release
+
+[中文步骤](#中文复核步骤) · [Statement](https://github.com/2752792453s-star/q-narayana-unimodality/blob/v0.1.0/Narayana.lean#L35) · [Recorded run](evidence/rebuild.log) · [Scope](PROVENANCE.md)
 
 Run commands in the repository root. Use Python 3.10 or later, Git and the [Lean toolchain manager](https://lean-lang.org/install/). The Lean scripts and numerical checks need only the Python standard library. On Windows, `py -3` can replace `python`.
 

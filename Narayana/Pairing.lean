@@ -1,5 +1,9 @@
-import Narayana.Hyperbolic
-import Narayana.Existence
+module
+
+public import Narayana.Hyperbolic
+public import Narayana.Existence
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc
@@ -23,16 +27,16 @@ theorem first_step (hm : 0 < m) (hw : 0 < w.re) (hb : b < m) :
     block₁ m a (b+1) w = block₁ m a b w * qPair m (m+(b+1)) (a+(m+(b+1))) w := by
   let v := qPair m (m+(b+1)) (a+(m+(b+1))) w
   have eq : (∏ j ∈ range m, if b=j then v else 1) = v := by
-    rw [prod_ite_eq (b:=fun _ => v),if_pos (mem_range.mpr hb)]
+    rw [prod_ite_eq (b:=fun _ => v),ite_eq_left (mem_range.mpr hb)]
   unfold block₁
   change _ = _ * v
   rw [← eq, ← prod_mul_distrib]
   refine Finset.prod_congr rfl fun j _ => ?_
   by_cases e : b=j
   · subst j
-    rw [if_pos rfl,first,first,if_pos (by omega),if_neg (by omega),Nat.add_zero,Nat.add_comm _ a]
+    rw [ite_eq_left rfl,first,first,ite_eq_left (by omega),ite_eq_right (by omega),Nat.add_zero,Nat.add_comm _ a]
     exact (pair_chain (show 0 < ((m+(b+1) : ℕ):ℝ)/m by positivity) hw).symm
-  · rw [if_neg e,first,first,show (if j < b+1 then a else 0) = (if j < b then a else 0) by split_ifs <;> omega,mul_one]
+  · rw [ite_eq_right e,first,first,show (if j < b+1 then a else 0) = (if j < b then a else 0) by split_ifs <;> omega,mul_one]
 
 theorem G_prod (N : ℝ) (hN : 0 < N) (hw : 0 < w.re) (a b : ℕ) :
     center N (a*b) (G a b) w = ∏ j ∈ range b, qPair N (j+1) (a+(j+1)) w := by

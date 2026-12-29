@@ -1,6 +1,10 @@
-import Narayana.SmallSums
-import Narayana.Bands
-import Narayana.Attenuation
+module
+
+public import Narayana.SmallSums
+public import Narayana.Bands
+public import Narayana.Attenuation
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

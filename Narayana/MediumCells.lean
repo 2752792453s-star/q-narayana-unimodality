@@ -1,6 +1,10 @@
-import Narayana.FirstBlock
-import Narayana.Attenuation
-import Narayana.Exponential
+module
+
+public import Narayana.FirstBlock
+public import Narayana.Attenuation
+public import Narayana.Exponential
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

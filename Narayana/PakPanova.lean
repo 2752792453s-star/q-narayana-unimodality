@@ -1,5 +1,9 @@
-import Narayana.Semigroup
-import Narayana.SmallBoxes
+module
+
+public import Narayana.Semigroup
+public import Narayana.SmallBoxes
+
+@[expose] public section
 
 /-! Strict unimodality of Gaussian polynomials for both sides at least eight.
 Only the first step (coefficients at 0 and 1) is excluded. -/
@@ -31,8 +35,8 @@ theorem G_strong (a b : ℕ) (ha : 8 ≤ a) (hb : 8 ≤ b) :
   suffices aux : ∀ n a b, a+b=n → 8 ≤ a → 8 ≤ b → Strong (G a b) (a*b) from
     aux _ _ _ rfl ha hb
   intro n
-  induction n using Nat.strong_induction_on with
-  | h n ih =>
+  induction n using Nat.strongRecOn with
+  | ind n ih =>
     intro u v huv hu hv
     by_cases h : u < 16
     · by_cases t : v < 16

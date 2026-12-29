@@ -1,6 +1,10 @@
+module
+
 import Narayana.Basic
 import Narayana.Batch
 import Narayana.WordChunks
+
+public section
 
 /-!
 A separate count of the finite triangles. Each m has 1 ≤ a ≤ max 63 (m-1),

@@ -1,5 +1,9 @@
-import Narayana.Shift
-import Narayana.Oscillation
+module
+
+public import Narayana.Shift
+public import Narayana.Oscillation
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing
@@ -91,7 +95,7 @@ theorem Base.deriv (h : Base m a b) (hu : 0 < u) :
 theorem Base.sum_log (h : Base m a b) (hu : 0 < u) :
     Real.log ‖H m a b u‖ = axisSum m a b u := by
   rw [H,P_pairs h.mp (show 0 < (u:ℂ).re from hu) h.bm,norm_prod,
-    Real.log_prod _ _ (fun i hi => norm_ne_zero_iff.mpr
+    Real.log_prod (fun i hi => norm_ne_zero_iff.mpr
       (pair_ne (ends h.bp h.ba h.am hi).1
         ((ends h.bp h.ba h.am hi).1.trans_le (ends h.bp h.ba h.am hi).2.2.1)
         (show 0 < (u:ℂ).re from hu)))]
@@ -136,7 +140,7 @@ theorem Base.radial_eq (h : Base m a b) (hu : 0 < u) :
 theorem Base.radial_cont (h : Base m a b) : ContinuousOn (radial m a b) (Set.Ioi 0) := by
   unfold radial bracket
   apply ContinuousOn.neg
-  refine continuousOn_finset_sum _ fun i hi u hu => ?_
+  refine continuousOn_finsetSum _ fun i hi u hu => ?_
   apply ContinuousAt.continuousWithinAt
   have hx := Real.sinh_pos_iff.mpr (div_pos (h.xpos hu hi) (by norm_num : (0:ℝ) < 2))
   have hy := Real.sinh_pos_iff.mpr (div_pos (h.ypos hu hi) (by norm_num : (0:ℝ) < 2))

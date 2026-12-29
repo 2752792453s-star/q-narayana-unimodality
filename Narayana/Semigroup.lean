@@ -1,4 +1,8 @@
-import Narayana.Derivations
+module
+
+public import Narayana.Derivations
+
+@[expose] public section
 
 /-!
 A semigroup inequality for **positive** first differences. Key point:

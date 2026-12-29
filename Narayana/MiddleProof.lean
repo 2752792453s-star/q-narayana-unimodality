@@ -1,5 +1,9 @@
-import Narayana.Tails
-import Narayana.Strict
+module
+
+public import Narayana.Tails
+public import Narayana.Strict
+
+@[expose] public section
 
 /-! The analytic theorem of pages 4–9, with no assumptions about
 super Catalan unimodality and no finite computation. -/

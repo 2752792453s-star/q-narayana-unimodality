@@ -1,4 +1,8 @@
-import Narayana.Diagonal
+module
+
+public import Narayana.Diagonal
+
+@[expose] public section
 
 /-! The centered q-Pfaff–Saalschütz expansion, with a = m + c. -/
 noncomputable section
@@ -34,13 +38,13 @@ theorem seed_next {m c j : ℕ} {p r : Poly} (hj : j ≤ c)
     (hp : seed m c j p) (hr : seed m c (j+1) r) :
     lo m (j+1) * r = d (m+c-j) * d (c-j) * p := by
   unfold seed at hp hr
-  rw [if_pos hj] at hp
+  rw [ite_eq_left hj] at hp
   by_cases h : j+1 ≤ c
-  · rw [if_pos h] at hr
+  · rw [ite_eq_left h] at hr
     rw [show c-j=c-(j+1)+1 by omega] at hp ⊢
     rw [show m+c-j=m+(c-(j+1))+1 by omega]
     exact adjacent hp hr
-  rw [if_neg h] at hr
+  rw [ite_eq_right h] at hr
   rw [hr,show c-j=0 by omega]
   simp
 

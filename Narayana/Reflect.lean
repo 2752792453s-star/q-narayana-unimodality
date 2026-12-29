@@ -1,4 +1,8 @@
-import Narayana.Strict
+module
+
+public import Narayana.Strict
+
+@[expose] public section
 
 /-!
 Reverse direction for the original array checker. We transport coefficient

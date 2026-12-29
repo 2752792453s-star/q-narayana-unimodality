@@ -1,5 +1,9 @@
-import Narayana.Shoulder
-import Narayana.TailBudget
+module
+
+public import Narayana.Shoulder
+public import Narayana.TailBudget
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing
@@ -78,7 +82,7 @@ theorem Bands.piece (hij : i ≤ j) (hc : 0 ≤ C) (ha : 1+j^2 ≤ C^2)
     have h₂ : t ≤ q := ht.2.trans (min_le_left _ _)
     have h₃ := h.lo.trans h₁
     have h₄ := ht.2.trans hj
-    exact lower_at h.scale h.root h₃ hc ((add_le_add_left
+    exact lower_at h.scale h.root h₃ hc ((add_le_add_right
       (pow_le_pow_left₀ h₃ h₄ 2) _).trans ha) (he t h₁ h₂ (hi.trans ht.1) h₄)
   have h₂ : R * Real.exp (-d*R) ≤ r*s := by
     simpa using (decay 1 (c:=d) (by decide) hr h.index (by simpa using hd)).trans

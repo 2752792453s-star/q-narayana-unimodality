@@ -1,4 +1,8 @@
-import Narayana.Checking
+module
+
+public import Narayana.Checking
+
+@[expose] public section
 
 /-! These are genuine kernel computations, independent of the large native run.
 Strong induction lifts finitely many tests to infinitely many rows. -/

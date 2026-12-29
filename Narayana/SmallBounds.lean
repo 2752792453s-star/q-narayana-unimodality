@@ -1,5 +1,9 @@
-import Narayana.Partitions
-import Mathlib.Data.Int.ModEq
+module
+
+public import Narayana.Partitions
+public import Mathlib.Data.Int.ModEq
+
+@[expose] public section
 
 /-!
 Bounds and uniqueness for the short signed product. The factor-count
@@ -96,8 +100,8 @@ private theorem zero_of_eval {B : ℤ} {p : Poly} {n : ℕ} (hB : 0 < B)
     (he : B^n ∣ p.eval B) (hp : ∀ i, i < n → |p.coeff i| < B) :
     ∀ k, k < n → p.coeff k = 0 := by
   intro k
-  induction k using Nat.strong_induction_on with
-  | h k ih =>
+  induction k using Nat.strongRecOn with
+  | ind k ih =>
     intro hk
     have h₁ : B^(k+1) ∣ p.eval B := (pow_dvd_pow _ hk).trans he
     rw [eval_eq_sum_range' (n:=k+1+p.natDegree) (by omega), sum_range_add,

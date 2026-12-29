@@ -1,4 +1,8 @@
-import Narayana.JoinConstants
+module
+
+public import Narayana.JoinConstants
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

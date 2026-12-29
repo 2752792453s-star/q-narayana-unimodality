@@ -1,5 +1,9 @@
-import Narayana.Pointwise
-import Narayana.Exponential
+module
+
+public import Narayana.Pointwise
+public import Narayana.Exponential
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

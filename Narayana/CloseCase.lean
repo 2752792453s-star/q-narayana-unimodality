@@ -1,5 +1,9 @@
-import Narayana.SmallBands
-import Narayana.CloseLast
+module
+
+public import Narayana.SmallBands
+public import Narayana.CloseLast
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

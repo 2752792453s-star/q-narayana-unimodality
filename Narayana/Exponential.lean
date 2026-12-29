@@ -1,5 +1,9 @@
-import Narayana.Contour
-import Mathlib.Analysis.Complex.ExponentialBounds
+module
+
+public import Narayana.Contour
+public import Mathlib.Analysis.Complex.ExponentialBounds
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc
@@ -26,13 +30,13 @@ theorem exp_lo {x r : ℝ} (n : ℕ) (hn : 0 < n)
     (hx : |x/n| ≤ 1) (h0 : 0 ≤ taylor (x/n)-(x/n)^10/3000000)
     (h : r ≤ (taylor (x/n)-(x/n)^10/3000000)^n) : r ≤ Real.exp x := by
   have hr := pow_le_pow_left₀ h0 (taylor_ok hx).1 n
-  rw [← Real.exp_nat_mul,mul_div_cancel₀ _ (by positivity : (n:ℝ) ≠ 0)] at hr
+  rw [← Real.exp_natCast_mul,mul_div_cancel₀ _ (by positivity : (n:ℝ) ≠ 0)] at hr
   exact h.trans hr
 
 theorem exp_hi {x r : ℝ} (n : ℕ) (hn : 0 < n)
     (hx : |x/n| ≤ 1) (h : (taylor (x/n)+(x/n)^10/3000000)^n ≤ r) : Real.exp x ≤ r := by
   have hr := pow_le_pow_left₀ (Real.exp_pos _).le (taylor_ok hx).2 n
-  rw [← Real.exp_nat_mul,mul_div_cancel₀ _ (by positivity : (n:ℝ) ≠ 0)] at hr
+  rw [← Real.exp_natCast_mul,mul_div_cancel₀ _ (by positivity : (n:ℝ) ≠ 0)] at hr
   exact hr.trans h
 
 theorem central_const : 0.59 ≤ 0.99 * Real.exp (-0.51) := by

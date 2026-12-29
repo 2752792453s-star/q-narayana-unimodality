@@ -1,4 +1,8 @@
-import Narayana.Extraction
+module
+
+public import Narayana.Extraction
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

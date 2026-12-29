@@ -1,5 +1,9 @@
-import Narayana.PakPanova
-import Narayana.Reduction
+module
+
+public import Narayana.PakPanova
+public import Narayana.Reduction
+
+@[expose] public section
 
 /-!
 Strictness near the bottom of a long, narrow rectangle.

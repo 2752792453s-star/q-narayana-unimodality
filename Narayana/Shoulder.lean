@@ -1,4 +1,8 @@
-import Narayana.CoreArea
+module
+
+public import Narayana.CoreArea
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing
@@ -15,7 +19,7 @@ theorem shoulder_integral (β W l q : ℝ) :
     (∫ t in l..q, shoulder β W t) ≤ bulb β W l := by
   have hc : Continuous (shoulder β W) := by unfold shoulder bulb; fun_prop
   have hd (t : ℝ) : HasDerivAt (fun s => -bulb β W s) (shoulder β W t) t := by
-    convert (((((hasDerivAt_id' t).fun_pow 2).const_mul (-(β*W))).div_const 2).exp).neg using 1
+    convert! (((((hasDerivAt_id' t).fun_pow 2).const_mul (-(β*W))).div_const 2).exp).neg using 1
     norm_num [shoulder,bulb]
     ring
   rw [intervalIntegral.integral_eq_sub_of_hasDerivAt (f:=fun s => -bulb β W s)
@@ -57,7 +61,7 @@ theorem Control.after {G : ℝ} (h : Control m a b u W) (hm : 21 ≤ M)
     intro t hte
     have ht₀ : 0 ≤ t := (show 0 ≤ c/√W by positivity).trans hte.1
     have hn : ‖amp M t‖ ≤ A := le_of_sq_le_sq ((amp_sq (by linarith : 0 < M) t).trans
-      ((add_le_add_left (pow_le_pow_left₀ ht₀ hte.2 2) _).trans hv)) hA
+      ((add_le_add_right (pow_le_pow_left₀ ht₀ hte.2 2) _).trans hv)) hA
     have hl : ‖F t‖ ≤ A * bulb β W t := by
       rw [path_norm]
       exact mul_le_mul hn (Real.exp_le_exp.mpr (by linarith [he t ht₀ hte.2])) (Real.exp_pos _).le hA

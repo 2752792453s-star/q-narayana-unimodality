@@ -1,5 +1,9 @@
-import Narayana.Mixture
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.EulerSineProd
+module
+
+public import Narayana.Mixture
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.EulerSineProd
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

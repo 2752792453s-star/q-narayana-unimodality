@@ -1,5 +1,9 @@
-import Narayana.Corners
-import Narayana.Checking
+module
+
+public import Narayana.Corners
+public import Narayana.Checking
+
+@[expose] public section
 
 /-! Transfer strict first differences from the first or last summand. -/
 noncomputable section
@@ -56,7 +60,7 @@ theorem pf_pos {m c b i j : ℕ} (h : AllAt m) (hi : 2*i ≤ D m (m+c) b)
 theorem pf_first {m c b i : ℕ} (h : AllAt m) (hi : 2*i ≤ D m (m+c) b)
     (ht : 0 < delta (G (2*(m+c)) b * G m m) i) : 0 < delta (P m (m+c) b) i := by
   apply pf_pos h hi (Nat.zero_le b)
-  simp only [pfTerm,J,B,zero_mul,pow_zero,one_mul,Nat.zero_le,if_true,Nat.sub_zero]
+  simp only [pfTerm,J,B,zero_mul,pow_zero,one_mul,Nat.zero_le,ite_true,Nat.sub_zero]
   rw [P_swap m 0 c,P_edge]
   exact ht
 
@@ -64,7 +68,7 @@ theorem pf_last {m c b i : ℕ} (h : AllAt m) (hi : 2*i ≤ D m (m+c) b)
     (ha : 64 ≤ m+c) (hbc : b ≤ c) (hj : J m b ≤ i) (hsmall : Sharp m b (c-b)) :
     0 < delta (P m (m+c) b) i := by
   apply pf_pos h hi (le_refl b)
-  simp only [pfTerm,B,if_pos hbc,Nat.sub_self,G_right,one_mul,delta_shift,if_pos hj]
+  simp only [pfTerm,B,ite_eq_left hbc,Nat.sub_self,G_right,one_mul,delta_shift,ite_eq_left hj]
   have he := pf_center m 0 hbc
   simp only [mul_zero,Nat.add_zero,zero_add] at he
   exact (hsmall (i-J m b) (by omega)).2 (by unfold Exceptional; omega)

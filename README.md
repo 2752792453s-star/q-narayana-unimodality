@@ -1,6 +1,6 @@
 # Unimodality of the *q*-*m*-Narayana polynomials
 
-[中文说明](README.zh-CN.md) · [Interactive article](https://2752792453s-star.github.io/q-narayana-unimodality/) · [PDF in Chinese](docs/paper.pdf) · [Lean theorem](Narayana.lean#L35) · [Reproduction](BUILD.md) · [Offline edition](https://github.com/2752792453s-star/q-narayana-unimodality/releases/tag/v0.1.0)
+[中文说明](README.zh-CN.md) · [Interactive article](https://2752792453s-star.github.io/q-narayana-unimodality/) · [PDF in Chinese](docs/paper.pdf) · [Lean theorem](Narayana.lean#L39) · [Reproduction](BUILD.md) · [Offline edition](https://github.com/2752792453s-star/q-narayana-unimodality/releases/tag/v0.1.0)
 
 **Why are there four sevens at the summit?** For $(n,m,k)=(5,3,1)$ the coefficients reach their maximum at four consecutive degrees. Among all interior parameters, this is the only case with a peak wider than two terms.
 
@@ -27,33 +27,42 @@ $$
 
 When $m,a,b>0$, equality in the second relation occurs **exactly** at $(n,m,k,i)=(5,3,1,4)$. The maximum then occurs at degrees $4,5,6,7$ and has value $7$. In all other interior cases the maximum occurs exactly at the central degree or the two central degrees. Boundary parameters are covered by ordinary unimodality.
 
-The [full Lean statement](Narayana.lean#L35-L54) expands all project definitions. Its variable `k` is the original parameter, written $k_0$ in the article. The article uses products of $1-q^j$ in place of $F_s$ above. The powers of $1-q$ cancel.
+The [full Lean statement](Narayana.lean#L39-L58) expands all project definitions. Its variable `k` is the original parameter, written $k_0$ in the article. The article uses products of $1-q^j$ in place of $F_s$ above. The powers of $1-q$ cancel.
 
-## How to check it
+## Verify the Palomar branch
 
-With Git, Lean 4.24.0 (via elan) and Python 3.10 or later, run these commands from a fresh clone.
+This branch ports the [original development](https://github.com/2752792453s-star/q-narayana-unimodality/tree/v0.1.0)
+to Lean and Mathlib 4.37.1. The [English manuscript](https://hexagonmath.org/2612.08969v1)
+states the result in Theorem 1. [Challenge.lean](Challenge.lean) gives both targets
+using only Mathlib. [Narayana.lean](Narayana.lean) contains their proofs. The
+[comparison](comparator.json) checks the general theorem and the complete
+coefficient list for the exceptional parameters. The two deliberate holes in
+the Challenge are absent from the proof and its imports. See the
+[formalization record](formalization.yaml) for sources and the role of AI.
+
+From this branch with the pinned toolchain, run
 
 ```sh
-git clone https://github.com/2752792453s-star/q-narayana-unimodality.git
-cd q-narayana-unimodality
-python check_release.py
 lake exe cache get
-python verify.py --jobs 2
+lake build Challenge
+lake build Narayana
 ```
 
-`check_release.py` checks file integrity and the archived records. `verify.py` recompiles every project module from source in a fresh directory and audits the resulting declarations. A full build is computationally intensive. See [BUILD.md](BUILD.md) for memory, expected output, optional replay and smaller checks.
+A complete build is expensive. The finite checks form two dependency chains
+to limit concurrent large computations. See [BUILD.md](BUILD.md) for the
+separate Linux comparison and a smaller build target.
 
 | Question | Entry point |
 | --- | --- |
-| Does the formal statement correspond to the conjecture? | [Original parameters](Narayana/Statement.lean) · [Expanded theorem](Narayana.lean#L35) |
-| What forces the strict increase? | [Centered expansion](Narayana/Existence.lean#L125) · [Induction](Narayana/Strict.lean#L45) |
-| Where do the four sevens come from? | [Explicit coefficients](Narayana/KernelCases.lean#L31) · [Peak positions](Narayana/Plateau.lean) |
-| How are the infinitely many cases covered? | [Large parameters and final reduction](Narayana/Direct.lean#L19) · [Finite rows](Narayana/WordChecks.lean#L427) |
-| What did the kernel check? | [Axioms](evidence/Audit.log) · [Dependencies](evidence/Trace.log) · [Replay](evidence/ReplayProof.log) |
+| Does the formal statement correspond to the conjecture? | [Original parameters](Narayana/Statement.lean) · [Expanded theorem](Narayana.lean#L39) |
+| What forces the strict increase? | [Centered expansion](Narayana/Existence.lean#L129) · [Induction](Narayana/Strict.lean#L49) |
+| Where do the four sevens come from? | [Explicit coefficients](Narayana/KernelCases.lean#L35) · [Peak positions](Narayana/Plateau.lean) |
+| How are the infinitely many cases covered? | [Large parameters and final reduction](Narayana/Direct.lean#L23) · [Finite rows](Narayana/WordChecks.lean#L431) |
+| What was checked in the original release? | [Axioms](evidence/Audit.log) · [Dependencies](evidence/Trace.log) · [Replay](evidence/ReplayProof.log) |
 
-## Evidence and limits
+## Historical checks and scope
 
-Two builds produced byte-identical objects for all 234 local modules. A further replay used the same Lean 4.24.0 kernel and the existing external library cache. The audit reports 8,033 theorem entries, including seven identical repeats, and only `propext`, `Classical.choice` and `Quot.sound`. The trace from `Narayana.in_full` includes all 107 finite row proofs. It excludes the earlier conditional route through Qin's super Catalan unimodality result.
+The [4.24.0 release](https://github.com/2752792453s-star/q-narayana-unimodality/tree/v0.1.0) contains the original records. Two builds of that release produced byte-identical objects for all 234 local modules. A further replay used the same Lean 4.24.0 kernel and the existing external library cache. The audit reports 8,033 theorem entries, including seven identical repeats, and only `propext`, `Classical.choice` and `Quot.sound`. The trace from `Narayana.in_full` includes all 107 finite row proofs. It excludes the earlier conditional route through Qin's super Catalan unimodality result.
 
 The [proof outline](PROOF.md) explains the reduction and the switch at $m=108$. The [single-file Chinese review copy](paper.zh.md) includes the equations, all tables, the root theorem and the Python checks. The [interactive paper](https://2752792453s-star.github.io/q-narayana-unimodality/paper.html) and [Lean reading guide](https://2752792453s-star.github.io/q-narayana-unimodality/guide.html) also work offline after download. The manuscript and the Lean development use some different arguments. The kernel checks the formal proof.
 

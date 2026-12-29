@@ -1,4 +1,8 @@
-import Narayana.Shape
+module
+
+public import Narayana.Shape
+
+@[expose] public section
 
 /-! Interval multiplication, including the strict product test on page 11. -/
 noncomputable section
@@ -20,7 +24,7 @@ theorem bar_product (hi : 2*i ≤ N) (hj : 2*j ≤ M) (hk : 2*k ≤ N+M) :
     ring
   rw [e,delta_shift]
   by_cases h : i+j ≤ k
-  · rw [if_pos h, delta, ← mul_assoc, d_one_mul_qInt, d, sub_mul, one_mul,
+  · rw [ite_eq_left h, delta, ← mul_assoc, d_one_mul_qInt, d, sub_mul, one_mul,
         coeff_sub, coeff_qInt, coeff_X_pow_mul', coeff_qInt]
     unfold Rises
     split_ifs <;> omega

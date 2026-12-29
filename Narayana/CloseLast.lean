@@ -1,4 +1,8 @@
-import Narayana.SmallEnd
+module
+
+public import Narayana.SmallEnd
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

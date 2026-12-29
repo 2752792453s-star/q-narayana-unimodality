@@ -1,8 +1,12 @@
-import Narayana.Shape
-import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
-import Mathlib.Analysis.Complex.RealDeriv
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+module
+
+public import Narayana.Shape
+public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Analysis.Complex.RealDeriv
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc
@@ -35,7 +39,7 @@ theorem vert_eq {f g : ℂ → ℂ} (h : ∀ w, HasDerivAt g (f w) w) (hc : Cont
   apply intervalIntegral.integral_eq_sub_of_hasDerivAt (f:=fun t => (g (pt s t)).im)
   · intro x _
     have hd : HasDerivAt (pt s) Complex.I x := by
-      simpa only [Complex.ofReal_one,one_mul] using ((((hasDerivAt_id' x).ofReal_comp).mul_const Complex.I).const_add (s:ℂ))
+      simpa only [pt, Complex.ofReal_one,one_mul] using! ((((hasDerivAt_id' x).ofReal_comp).mul_const Complex.I).const_add (s:ℂ))
     simpa [Function.comp_def,Complex.mul_im] using hasIm ((h _).comp x hd)
   · exact (Complex.continuous_re.comp (hc.comp (pt_cont_v s))).intervalIntegrable _ _
 

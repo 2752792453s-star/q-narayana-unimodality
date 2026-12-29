@@ -1,4 +1,8 @@
-import Narayana.LogKernel
+module
+
+public import Narayana.LogKernel
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc
@@ -60,7 +64,7 @@ theorem tilt_sub {u s : ℝ} (hu : 0 ≤ u) (hs : u ≤ s) (hs' : s ≤ 1) :
     0 ≤ tilt M s - tilt M u ∧ tilt M s - tilt M u ≤ v*(s-u) := by
   unfold tilt
   rw [← h.sub (cSlope s) (cSlope u)]
-  have hc := (cSlope s).sub (cSlope u)
+  have hc := (cSlope s).fun_sub (cSlope u)
   have hlo := h.lower hc (fun z hz => (slope_sub hu hs hs' hz).1)
   have hhi := h.upper hc (fun z hz => (slope_sub hu hs hs' hz).2)
   constructor <;> linarith

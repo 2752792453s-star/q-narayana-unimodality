@@ -1,5 +1,9 @@
-import Narayana.Direct
-import Narayana.KernelCases
+module
+
+public import Narayana.Direct
+public import Narayana.KernelCases
+
+@[expose] public section
 
 /-! Statements in the original parameters. No division in a
 field of rational functions is used in the statement or the proof. -/

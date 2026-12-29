@@ -2,6 +2,16 @@
 
 This project studies [Conjecture 1, Section 6.4](https://arxiv.org/pdf/2505.09821#page=24) of Arthur Rodelet–Causse and Lenny Tevlin. They posed the conjecture. This repository contains an AI-generated proof, its Lean 4 formalization, and a stronger classification of the peak positions for interior parameters.
 
+## Palomar snapshot
+
+Xuekui Luo initiated the project, requested formalization and separate reviews,
+and takes responsibility for the release and maintenance of this repository.
+The project credit in [formalization.yaml](formalization.yaml) describes that
+role. Codex generated the mathematics, proofs, implementation and exposition
+and ported the formalization to Lean 4.37.1. The
+[English preprint](https://hexagonmath.org/2612.08969v1) describes the same
+division of work. The earlier build and replay details below refer to v0.1.0.
+
 ## Contributions
 
 - **Human support.** The account holder supplied the AI subscription and the computer, requested the investigation and verification, and authorized publication. The account holder claims no contribution to the mathematical argument, formalization, programming or writing.
@@ -20,7 +30,7 @@ Both builds and the additional replay used the same Lean version and existing ex
 
 # 这份证明是怎样完成的
 
-Arthur Rodelet–Causse 与 Lenny Tevlin 在原论文第 6.4 节提出猜想 1。本项目给出一份 AI 生成的证明及其 Lean 4 形式化，并对内部参数的峰位作了更强的分类。
+Arthur Rodelet–Causse 与 Lenny Tevlin 在原论文第 6.4 节提出猜想 1。Xuekui Luo 发起项目、要求形式化与独立复查并负责发布与维护。此分工与英文预印本一致。此分支由 Codex 迁移到 Lean 4.37.1，下文的构建记录属于原来的 v0.1.0。本项目给出一份 AI 生成的证明及其 Lean 4 形式化，并对内部参数的峰位作了更强的分类。
 
 - **人的贡献**　仓库持有人提供了 AI 订阅和计算机，提出探索与验证请求，并授权公开。持有人不主张自己参与了数学推导、形式化、编程或撰稿。
 - **AI 的工作**　OpenAI Codex 以露米（Lumi）的名字选题、推导和修订证明，编写 Lean 代码、复核程序、正文与说明，运行各项检查。其他 AI 代理分工复查了部分推导和实现。持有人还转达了 Gemini 对初稿的反馈。

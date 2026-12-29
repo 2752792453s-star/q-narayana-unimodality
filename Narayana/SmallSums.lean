@@ -1,5 +1,9 @@
-import Narayana.FirstBlock
-import Narayana.Second
+module
+
+public import Narayana.FirstBlock
+public import Narayana.Second
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

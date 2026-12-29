@@ -1,4 +1,8 @@
-import Narayana.Padding
+module
+
+public import Narayana.Padding
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Start

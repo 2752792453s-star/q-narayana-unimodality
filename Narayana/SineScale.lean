@@ -1,4 +1,8 @@
-import Narayana.SmallArguments
+module
+
+public import Narayana.SmallArguments
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

@@ -1,5 +1,9 @@
-import Narayana.MainArc
-import Narayana.TailBudget
+module
+
+public import Narayana.MainArc
+public import Narayana.TailBudget
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

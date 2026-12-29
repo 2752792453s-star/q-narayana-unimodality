@@ -1,6 +1,10 @@
-import Narayana.Symmetry
-import Mathlib.Data.Fintype.Powerset
-import Mathlib.Algebra.BigOperators.Intervals
+module
+
+public import Narayana.Symmetry
+public import Mathlib.Data.Fintype.Powerset
+public import Mathlib.Algebra.BigOperators.Intervals
+
+@[expose] public section
 
 /-! Gaussian coefficients as ranks of fixed-cardinality subsets, graded by sum. -/
 noncomputable section
@@ -65,7 +69,7 @@ theorem G_ranks (a b : ℕ) :
         ia,show a+(b+1)=a+1+b by omega]
 
 theorem G_count (a b t : ℕ) : (G a b).coeff t = (grade (a+b) a (t+tri a)).card := by
-  rw [← coeff_X_pow_mul (G a b) (tri a) t,G_ranks,finset_sum_coeff,grade,Finset.card_filter]
+  rw [← coeff_X_pow_mul (G a b) (tri a) t,G_ranks,finsetSum_coeff,grade,Finset.card_filter]
   push_cast
   refine Finset.sum_congr rfl fun s _ => ?_
   simp only [coeff_X_pow,eq_comm (a:=t+tri a)]

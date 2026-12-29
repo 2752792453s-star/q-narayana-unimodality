@@ -1,4 +1,8 @@
-import Narayana.SmallLoss
+module
+
+public import Narayana.SmallLoss
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing
@@ -25,7 +29,7 @@ theorem chord_drops (hx : 0 < x) (hl : 0 ≤ l) (hy : l+x ≤ y)
     rcases le_total (y*t/2) π with hh|hh
     · let w := ((y*t/2)^2-(x*t/2)^2)/6
       refine ⟨Real.exp (-w),(Real.exp_pos _).le,?_,?_⟩
-      · rw [Real.exp_neg,inv_pow,← Real.exp_nat_mul,← div_eq_mul_inv,
+      · rw [Real.exp_neg,inv_pow,← Real.exp_natCast_mul,← div_eq_mul_inv,
           div_le_iff₀ (Real.exp_pos _),one_mul]
         refine le_trans ?_ (Real.add_one_le_exp _)
         have he : l^2 ≤ y^2-x^2 := by
@@ -76,7 +80,7 @@ theorem pair_drop {a : ℝ} (hx : 0 < x) (hy : x ≤ y) (hz : 0 ≤ z)
     (sub_nonneg.mpr (show height t y ≤ height t x from
       mul_le_mul (f₂_dec hx hy) (chord_dec hx hy (hz.trans ht) hπ) (chord_nn _ _) (f₂_pos hx).le))
   rw [sat,← mul_div_assoc,← mul_div_assoc]
-  apply div_le_div₀ h₄ _ (by positivity) (add_le_add_left
+  apply div_le_div₀ h₄ _ (show 0 < 1 + height t x by linarith only [h₃]) (add_le_add_right
     (mul_le_of_le_one_left (chord_nn _ _) (f₂_le hx)) _)
   unfold height
   linarith
@@ -105,7 +109,7 @@ theorem Close.drop (h : Close m a b u M) (hl : 0 ≤ l) (hl' : l ≤ u) (hc : u 
   have h₁ : ((∑ j ∈ range m, (f₂ (xx m u (.inl j))-f₂ (yy m a b u (.inl j))))+
         (l^2*z^2/12)*108*(1-c^2/12))*edge z c ≤
       (1+l^2*z^2/12)*(2*∑ j ∈ range m, (ell t (xx m u (.inl j))-ell t (yy m a b u (.inl j)))) := by
-    refine le_trans (mul_le_mul_of_nonneg_right (add_le_add_left hk _) hp) ?_
+    refine le_trans (mul_le_mul_of_nonneg_right (add_le_add_right hk _) hp) ?_
     rw [← sum_add_distrib,sum_mul,mul_sum,mul_sum]
     refine sum_le_sum fun j hj => ?_
     have hi : Sum.inl j ∈ keys m b := by simpa [keys] using hj
@@ -113,14 +117,14 @@ theorem Close.drop (h : Close m a b u M) (hl : 0 ≤ l) (hl' : l ≤ u) (hc : u 
     have hx' := (hr.toBase.xle hu hi).trans hc
     have hy := hr.toBase.xy hu hi
     have hγ : l+xx m u (.inl j) ≤ yy m a b u (.inl j) := by
-      rw [hr.grid₁]; exact (add_le_add_right hl' _).trans (hr.gridY j)
+      rw [hr.grid₁]; exact (add_le_add_left hl' _).trans (hr.gridY j)
     have he := chord_drops hx hl hγ hz ht (hb _ hi) hL
     have hf : 1-c^2/12 ≤ f₂ (xx m u (.inl j)) := by
       have hx'' := defect_upper hx
       unfold defect at hx''
       linarith [pow_le_pow_left₀ hx.le hx' 2]
     refine le_trans ?_ (pair_drop hx hy hz ht (hb _ hi) hx' hv ha he)
-    exact mul_le_mul_of_nonneg_right (add_le_add_left (mul_le_mul_of_nonneg_left hf ha) _) hp
+    exact mul_le_mul_of_nonneg_right (add_le_add_right (mul_le_mul_of_nonneg_left hf ha) _) hp
   have h₂ : (∑ j ∈ range b, (f₂ (xx m u (.inr j))-f₂ (yy m a b u (.inr j))))*edge z c ≤
       (1+l^2*z^2/12)*(2*∑ j ∈ range b, (ell t (xx m u (.inr j))-ell t (yy m a b u (.inr j)))) := by
     refine le_trans ?_ (le_mul_of_one_le_left (mul_nonneg (by norm_num) (hr.second t))

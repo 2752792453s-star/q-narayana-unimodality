@@ -1,4 +1,8 @@
-import Narayana.AngleBands
+module
+
+public import Narayana.AngleBands
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

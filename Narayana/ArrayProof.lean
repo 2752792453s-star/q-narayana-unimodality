@@ -1,4 +1,8 @@
-import Narayana.Compute
+module
+
+public import Narayana.Compute
+
+@[expose] public section
 
 /-! Pure Lean correctness of the increasing-order division loop. -/
 namespace Narayana.Check
@@ -34,15 +38,15 @@ theorem cut_comm (x y : Nat) (u : Nat → Int) : cut x (cut y u) = cut y (cut x 
   funext i
   simp only [cut,lag,Nat.sub_sub,Nat.add_comm x y]
   by_cases hx : x ≤ i <;> by_cases hy : y ≤ i <;> by_cases hs : x+y ≤ i <;>
-    simp only [if_pos, *, show (y ≤ i-x) ↔ (x+y ≤ i ∨ (i<x ∧ y=0)) by omega,
+    simp only [ite_eq_left, *, show (y ≤ i-x) ↔ (x+y ≤ i ∨ (i<x ∧ y=0)) by omega,
       show (x ≤ i-y) ↔ (x+y ≤ i ∨ (i<y ∧ x=0)) by omega] <;> grind
 
 theorem push_read (s : Buffer) (z : Int) {i : Nat} (hi : i < s.size) :
     read (s.push z) i = read s i := by
-  rw [read, dif_pos (by simp;omega),Array.getElem_push_lt hi,read,dif_pos hi]
+  rw [read, dite_eq_left (by simp;omega),Array.getElem_push_lt hi,read,dite_eq_left hi]
 
 theorem push_at (s : Buffer) (z : Int) : read (s.push z) s.size = z := by
-  rw [read,dif_pos (by simp),Array.getElem_push_eq]
+  rw [read,dite_eq_left (by simp),Array.getElem_push_eq]
 
 theorem fill_size (u : Nat → Int) (x y n : Nat) (s : Buffer) :
     (fill u x y n s).size = s.size + n := by
@@ -83,7 +87,7 @@ theorem fill_correct (u : Nat → Int) (x n : Nat) (hy : 0 < y) (s : Buffer)
 
 theorem pass_correct (u : Nat → Int) (n x : Nat) (hy : 0 < y) :
     EqTo n (cut y (read (pass n x y u))) (cut x u) := by
-  simpa only [Array.mkEmpty_eq, Array.size_empty, Nat.zero_add] using
+  simpa only [pass, Array.mkEmpty_eq, Array.size_empty, Nat.zero_add] using
     fill_correct u x n hy (Array.mkEmpty n) (by simp [EqTo])
 
 theorem double_pass (u : Nat → Int) (n x z : Nat) {y w : Nat} (hy : 0 < y) (hw : 0 < w) :

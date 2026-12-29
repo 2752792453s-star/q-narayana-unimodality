@@ -1,5 +1,9 @@
-import Narayana.Remote
-import Narayana.Ratio
+module
+
+public import Narayana.Remote
+public import Narayana.Ratio
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing
@@ -24,7 +28,7 @@ theorem head_one (hx : 0 < x) (hc : x ≤ c) (hz : 0 < z) (ht : z ≤ t)
   rw [ratio,mul_div_cancel₀ _ hp.ne',show t*c*(x/c)=t*x by field_simp] at hb
   rw [ell,osc,le_div_iff₀ (by norm_num),Real.le_log_iff_exp_le (by positivity),
     ratio,one_mul,mul_comm g]
-  exact hg.trans (add_le_add_left (pow_le_pow_left₀ hr hb 2) _)
+  exact hg.trans (add_le_add_right (pow_le_pow_left₀ hr hb 2) _)
 
 theorem sh_two : sinh (2/2) ≤ 1.176 := by
   have h : Real.exp (2/2) ≤ 2.719 := by apply exp_hi 1 <;> norm_num [taylor]

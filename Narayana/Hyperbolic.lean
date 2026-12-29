@@ -1,5 +1,10 @@
-import Narayana.Normalize
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+module
+
+public import Narayana.Normalize
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc
@@ -60,7 +65,7 @@ def qPair (N : ℝ) (l r : ℕ) (w : ℂ) :=
 
 theorem ev_d (N : ℝ) (i : ℕ) (w : ℂ) :
     ev (qAt N w) (d i) = 1 - Complex.exp (-(i:ℂ)*w/N) := by
-  rw [d,map_sub,map_one,map_pow,ev_X,qAt,← Complex.exp_nat_mul]
+  rw [d,map_sub,map_one,map_pow,ev_X,qAt,← Complex.exp_natCast_mul]
   congr 2
   ring
 

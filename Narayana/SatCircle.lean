@@ -1,5 +1,9 @@
-import Narayana.LiftAngle
-import Narayana.OuterRadius
+module
+
+public import Narayana.LiftAngle
+public import Narayana.OuterRadius
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

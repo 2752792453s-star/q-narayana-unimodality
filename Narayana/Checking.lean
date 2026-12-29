@@ -1,6 +1,10 @@
-import Narayana.Reduction
-import Narayana.Steps
-import Narayana.Batch
+module
+
+public import Narayana.Reduction
+public import Narayana.Steps
+public import Narayana.Batch
+
+@[expose] public section
 
 /-! Semantic correctness of the finite certificate, independent of its
 evaluation. The only allowed extra plateau is checked for *equality*,

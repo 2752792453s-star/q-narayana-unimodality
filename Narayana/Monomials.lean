@@ -1,6 +1,10 @@
-import Narayana.Gaussian
-import Mathlib.RingTheory.MvPolynomial.Basic
-import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
+module
+
+public import Narayana.Gaussian
+public import Mathlib.RingTheory.MvPolynomial.Basic
+public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
+
+@[expose] public section
 
 /-!
 Rectangular partitions as monomials. This second realization will allow
@@ -62,7 +66,7 @@ theorem mem_mons {a b : ℕ} {e : Exp} : e ∈ mons a b ↔ e.degree=a ∧ Bdd b
       · rintro (⟨deg,bd⟩|⟨d,hd,rfl⟩)
         · exact ⟨deg,fun i hi => bd i (by omega)⟩
         · obtain ⟨deg,bd⟩ := ia.mp hd
-          exact ⟨by rw [degree_add,deg,deg_unit],bd.add (bdd_unit le_rfl)⟩
+          exact ⟨by rw [map_add,deg,deg_unit],bd.add (bdd_unit le_rfl)⟩
       · rintro ⟨deg,bd⟩
         by_cases hn : e (b+1)=0
         · left
@@ -74,7 +78,7 @@ theorem mem_mons {a b : ℕ} {e : Exp} : e ∈ mons a b ↔ e.degree=a ∧ Bdd b
           let d := e - unitE (b+1)
           have h : d + unitE (b+1) = e := sub_add_single_one_cancel hn
           refine ⟨d,ia.mpr ⟨?_,?_⟩,h⟩
-          · rw [← h,degree_add,deg_unit] at deg
+          · rw [← h,map_add,deg_unit] at deg
             omega
           · intro i hi
             have ht := congrArg (fun u : Exp => u i) h
@@ -112,7 +116,7 @@ theorem mem_box {a b k : ℕ} {e : Exp} :
   rw [box,mem_filter,mem_mons,and_assoc]
 
 theorem coeff_box (a b k : ℕ) : (G a b).coeff k = (box a b k).card := by
-  rw [mons_poly,finset_sum_coeff,box,Finset.card_filter]
+  rw [mons_poly,finsetSum_coeff,box,Finset.card_filter]
   push_cast
   refine Finset.sum_congr rfl fun e _ => ?_
   simp only [coeff_X_pow,eq_comm (a:=k)]
@@ -134,7 +138,7 @@ theorem mono_mem {a b k : ℕ} {e : Exp} (h : e ∈ box a b k) : mono e ∈ V a 
 
 @[simp] theorem mono_zero : mono 0 = 1 := by simp [mono]
 theorem mono_add (e d : Exp) : mono (e+d) = mono e * mono d := by
-  rw [mono,mono,mono,MvPolynomial.monomial_mul,one_mul]
+  rw [mono,mono,mono,MvPolynomial.monomial_mul_monomial,one_mul]
 
 theorem one_mem (b : ℕ) : (1 : R) ∈ V 0 b 0 := by
   rw [← mono_zero]
@@ -155,7 +159,7 @@ theorem V_mul {a b c k l : ℕ} {f g : R} (hf : f ∈ V a b k) (hg : g ∈ V c b
     obtain ⟨dd,bd,wd⟩ := mem_box.mp hd
     change mono e * mono d ∈ _
     rw [← mono_add]
-    exact mono_mem (mem_box.mpr ⟨by rw [degree_add,de,dd],be.add bd,by rw [map_add,we,wd]⟩)
+    exact mono_mem (mem_box.mpr ⟨by rw [map_add,de,dd],be.add bd,by rw [map_add,we,wd]⟩)
   · simp
   · simp
   · intro u v w _ _ _ hu hv; rw [add_mul]; exact Submodule.add_mem _ hu hv

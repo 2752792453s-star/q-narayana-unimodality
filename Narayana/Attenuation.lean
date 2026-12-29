@@ -1,4 +1,8 @@
-import Narayana.Height
+module
+
+public import Narayana.Height
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing
@@ -19,7 +23,7 @@ theorem sat_le {r s : ℝ} (hr : 0 ≤ r) (hrs : r ≤ s) : sat r ≤ sat s := b
 
 theorem damp_le (hx : 0 < x) (hz : 0 ≤ z) : damp z x ≤ sat (chord x z) := by
   have hn := chord_nn x z
-  exact div_le_div₀ hn (chord_low hx hz) (by positivity) (add_le_add_left (chord_le x z) _)
+  exact div_le_div₀ hn (chord_low hx hz) (by positivity) (add_le_add_right (chord_le x z) _)
 
 theorem loss_log {h k : ℝ} (hh : 0 ≤ h) (hk : 0 ≤ k) :
     (h-k)/(1+h) ≤ Real.log (1+h) - Real.log (1+k) := by
@@ -36,7 +40,7 @@ theorem ell_sat (hx : 0 < x) (t : ℝ) :
   rw [sat,← mul_div_assoc,← height]
   have hn := height_nn x t
   exact div_le_div_of_nonneg_left hn (by positivity)
-    (add_le_add_left (mul_le_of_le_one_left (chord_nn _ _) (f₂_le hx)) _)
+    (add_le_add_right (mul_le_of_le_one_left (chord_nn _ _) (f₂_le hx)) _)
 
 theorem pair_sat (hx : 0 < x) (hy : x ≤ y) (ht : 0 ≤ t) (hπ : x*t ≤ π) :
     (f₂ x-f₂ y)*sat (chord x t) ≤ 2*(ell t x-ell t y) := by
@@ -46,7 +50,7 @@ theorem pair_sat (hx : 0 < x) (hy : x ≤ y) (ht : 0 ≤ t) (hπ : x*t ≤ π) :
   have h₂ := mul_nonneg (sub_nonneg.mpr (f₂_dec hx hy)) (chord_nn x t)
   have h₃ := height_nn x t
   rw [sat,← mul_div_assoc]
-  apply div_le_div₀ _ _ (by positivity) (add_le_add_left
+  apply div_le_div₀ _ _ (show 0 < 1 + height t x by linarith only [h₃]) (add_le_add_right
     (mul_le_of_le_one_left (chord_nn _ _) (f₂_le hx)) _)
   all_goals unfold height; linarith
 

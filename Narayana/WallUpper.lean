@@ -1,4 +1,8 @@
-import Narayana.Barrier
+module
+
+public import Narayana.Barrier
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc
@@ -55,7 +59,7 @@ theorem wall_exp {x : ℝ} (hx : 1 ≤ x) :
     (le_trans Real.exp_neg_one_lt_d9.le (by norm_num : (0.3678794412:ℝ) ≤ 0.368))
   rw [wall_log (by linarith)]
   refine (arch_bound (Real.exp_pos _).le h₁).trans_eq ?_
-  rw [arch,← Real.exp_nat_mul,← Real.exp_nat_mul]
+  rw [arch,← Real.exp_natCast_mul,← Real.exp_natCast_mul]
   push_cast
   ring_nf
 

@@ -1,7 +1,12 @@
-import Narayana.Hyperbolic
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
-import Mathlib.Analysis.Real.Pi.Bounds
-import Mathlib.Analysis.Calculus.Deriv.MeanValue
+module
+
+public import Narayana.Hyperbolic
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
+public import Mathlib.Analysis.Real.Pi.Bounds
+public import Mathlib.Analysis.Calculus.Deriv.MeanValue
+public import Mathlib.Analysis.Calculus.Deriv.Pow
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

@@ -1,6 +1,10 @@
-import Narayana.Existence
-import Narayana.Product
-import Narayana.Gaussian
+module
+
+public import Narayana.Existence
+public import Narayana.Product
+public import Narayana.Gaussian
+
+@[expose] public section
 
 /-!
 Universal reduction. Weak unimodality is equivalent to the rectangular
@@ -56,8 +60,8 @@ theorem core_iff (m : ℕ) : AllAt m ↔ CoreAt m := by
   intro core
   suffices aux : ∀ s a b, a+b=s → Good m a b from fun a b => aux _ a b rfl
   intro s
-  induction s using Nat.strong_induction_on with
-  | h s ih =>
+  induction s using Nat.strongRecOn with
+  | ind s ih =>
     have ordered : ∀ a b, a+b=s → b ≤ a → Good m a b := by
       intro a b hab hba
       by_cases hz : b=0

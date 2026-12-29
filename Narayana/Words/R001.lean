@@ -1,6 +1,12 @@
-import Narayana.WordChunks
+module
 
+public import Narayana.WordChunks
+
+@[expose] public section
+
+-- Two import chains bound the number of large reductions running at once.
 /-! Kernel evaluation for m = 1, 1 ≤ b ≤ a ≤ 63. -/
+set_option Elab.async false
 set_option maxHeartbeats 0
 set_option maxRecDepth 200000
 

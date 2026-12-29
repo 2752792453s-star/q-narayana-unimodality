@@ -1,4 +1,8 @@
-import Narayana.Steps
+module
+
+public import Narayana.Steps
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Start
@@ -12,7 +16,7 @@ def trunc (n : ℕ) (f : ℕ → ℤ) : Poly :=
 theorem trunc_coeff (n : ℕ) (f : ℕ → ℤ) :
     EqTo n (trunc n f).coeff f := by
   intro j hj
-  simp [trunc,finset_sum_coeff,hj]
+  simp [trunc,hj]
 
 theorem cut_coeff (x : ℕ) (p : Poly) :
     cut x p.coeff = (d x * p).coeff := by

@@ -1,5 +1,9 @@
-import Narayana.Grades
-import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+module
+
+public import Narayana.Grades
+public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+
+@[expose] public section
 
 /-!
 An elementary raising/lowering pair on functions of finite subsets. Each
@@ -47,7 +51,7 @@ theorem hop_return {i j : ℕ} (ne : i ≠ j) (f : Vec) (s : State) :
   rw [hop_apply]
   split
   · rename_i h
-    rw [hop_apply, if_pos,erase_insert,insert_erase h.1]
+    rw [hop_apply, ite_eq_left,erase_insert,insert_erase h.1]
     · exact fun he => h.2 (mem_of_mem_erase he)
     · simp [ne]
   · rfl

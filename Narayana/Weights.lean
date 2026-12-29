@@ -1,4 +1,8 @@
-import Narayana.Operators
+module
+
+public import Narayana.Operators
+
+@[expose] public section
 
 /-! Evaluation of the commutator on each grade. -/
 noncomputable section

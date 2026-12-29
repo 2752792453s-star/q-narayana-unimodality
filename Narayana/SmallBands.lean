@@ -1,4 +1,8 @@
-import Narayana.ArcIncrement
+module
+
+public import Narayana.ArcIncrement
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing
@@ -35,7 +39,7 @@ theorem Close.band_piece (hf : Continuous (pathValue m a b u M))
     unfold bonus
     positivity
   have h₁ := add_pos_of_pos_of_nonneg hr hb
-  have h₂' : r+bonus l c i ≤ spread m a b u+bonus l c i := add_le_add_right hr' _
+  have h₂' : r+bonus l c i ≤ spread m a b u+bonus l c i := add_le_add_left hr' _
   have h₃ : totalY m a b u ≤ 1/ρ*(spread m a b u+bonus l c i) := by
     rw [one_div,inv_mul_eq_div,le_div_iff₀ hρ]
     linarith

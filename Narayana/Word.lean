@@ -1,3 +1,7 @@
+module
+
+@[expose] public section
+
 /-!
 An independent, kernel-only packed verifier. All arithmetic is on
 arbitrary-precision natural numbers. The proof of each test is in

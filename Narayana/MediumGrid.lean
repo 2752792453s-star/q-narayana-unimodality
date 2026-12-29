@@ -1,4 +1,8 @@
-import Narayana.MediumCells
+module
+
+public import Narayana.MediumCells
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

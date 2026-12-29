@@ -1,4 +1,8 @@
-import Narayana.Slices
+module
+
+public import Narayana.Slices
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc
@@ -56,15 +60,15 @@ include h
 
 theorem Mix.above (hf : ContinuousOn f window) {a b : ℝ} (hb : 0 ≤ b)
     (he : ∀ z ∈ window, f z ≤ a + b*z) : M f ≤ v/2*a + b*(v/24) := by
-  have hh := h.mono hf (continuousOn_const.add (continuousOn_const.mul continuousOn_id)) he
-  rw [h.add continuousOn_const (continuousOn_const.mul continuousOn_id),h.const,
+  have hh := h.mono hf (continuousOn_const.fun_add (continuousOn_const.fun_mul continuousOn_id)) he
+  rw [h.add continuousOn_const (continuousOn_const.fun_mul continuousOn_id),h.const,
     h.scale b id] at hh
   exact hh.trans (by gcongr; exact h.mom)
 
 theorem Mix.below (hf : ContinuousOn f window) {a b : ℝ} (hb : 0 ≤ b)
     (he : ∀ z ∈ window, a - b*z ≤ f z) : v/2*a - b*(v/24) ≤ M f := by
-  have hh := h.mono (continuousOn_const.sub (continuousOn_const.mul continuousOn_id)) hf he
-  rw [h.sub continuousOn_const (continuousOn_const.mul continuousOn_id),h.const,
+  have hh := h.mono (continuousOn_const.fun_sub (continuousOn_const.fun_mul continuousOn_id)) hf he
+  rw [h.sub continuousOn_const (continuousOn_const.fun_mul continuousOn_id),h.const,
     h.scale b id] at hh
   exact le_trans (by gcongr; exact h.mom) hh
 

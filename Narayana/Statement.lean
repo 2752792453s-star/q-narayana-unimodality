@@ -1,4 +1,8 @@
-import Narayana.Result
+module
+
+public import Narayana.Result
+
+@[expose] public section
 
 /-!
 # Cross-checks in the notation of the question

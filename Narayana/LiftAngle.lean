@@ -1,4 +1,8 @@
-import Narayana.Height
+module
+
+public import Narayana.Height
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing
@@ -36,7 +40,7 @@ theorem spot_deriv (x t : ℝ) :
     HasDerivAt (spot x) ((x:ℂ)/2 * Complex.I) t := by
   have hd := ((((hasDerivAt_id' t).const_mul x).div_const 2).ofReal_comp.mul_const
     Complex.I).const_add ((x/2:ℝ):ℂ)
-  convert hd using 1
+  convert! hd using 1
   push_cast
   ring
 
@@ -51,7 +55,7 @@ theorem lift_deriv (hx : 0 < x) (t : ℝ) :
   change HasDerivAt (fun v => Complex.exp (liftSh x v)) (Complex.exp (liftSh x t) * _) t at he
   simp only [lift_exp hx] at he
   have hh := he.unique hg
-  convert h₂ using 1
+  convert! h₂ using 1
   have hn : Complex.sinh (spot x t) ≠ 0 := by
     rw [spot_sh]
     exact sh_ne hx (by simp)
@@ -77,7 +81,7 @@ theorem angle_deriv (hx : 0 < x) (t : ℝ) :
     HasDerivAt (angle x) (cothTerm x - drift t x) t := by
   have hd := (Complex.imCLM.hasFDerivAt.comp_hasDerivAt t (lift_deriv hx t)).sub_const
     (liftSh x 0).im
-  convert hd using 1
+  convert! hd using 1
   change _ = ((_ * _)*Complex.I : ℂ).im
   rw [Complex.mul_I_im,← Complex.ofReal_ofNat,← Complex.ofReal_div,Complex.re_ofReal_mul,
     spot,coth_re,drift_eq hx,cothTerm]

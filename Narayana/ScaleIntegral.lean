@@ -1,5 +1,9 @@
-import Narayana.Amplitude
-import Narayana.Exponential
+module
+
+public import Narayana.Amplitude
+public import Narayana.Exponential
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

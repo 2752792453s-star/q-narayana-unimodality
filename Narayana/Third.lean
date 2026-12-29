@@ -1,4 +1,8 @@
-import Narayana.JoinConstants
+module
+
+public import Narayana.JoinConstants
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc
@@ -128,7 +132,7 @@ theorem third_boost {m a b : ℕ} (hm : 108 ≤ m) (ha : a < m) (hb : b ≤ a)
         rw [stepX,div_le_div_iff₀ hn (by norm_num),one_mul]
         exact_mod_cast (show (j+1)*3 ≤ m by omega)
       have hy : 1.6 ≤ stepY m a b j := by
-        rw [stepY_eq hm₀,if_pos (show j < b by omega)]
+        rw [stepY_eq hm₀,ite_eq_left (show j < b by omega)]
         linarith [h₁.1]
       exact le_trans (by norm_num) (pi_lift hs hs' h₁.1 hx hy)
     · rename_i hh

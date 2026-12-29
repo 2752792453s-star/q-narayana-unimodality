@@ -1,4 +1,8 @@
-import Narayana.Transfer
+module
+
+public import Narayana.Transfer
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

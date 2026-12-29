@@ -1,5 +1,9 @@
-import Narayana.Harmonic
-import Narayana.Bands
+module
+
+public import Narayana.Harmonic
+public import Narayana.Bands
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

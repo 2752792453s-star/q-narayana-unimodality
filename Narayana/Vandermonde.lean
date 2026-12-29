@@ -1,4 +1,8 @@
-import Narayana.Pfaff
+module
+
+public import Narayana.Pfaff
+
+@[expose] public section
 
 /-! The second expansion: the super Catalan factors enter via their
 defining equalities. This file does not assume that they are unimodal. -/

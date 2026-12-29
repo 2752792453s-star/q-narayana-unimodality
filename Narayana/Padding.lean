@@ -1,4 +1,8 @@
-import Narayana.LowProof
+module
+
+public import Narayana.LowProof
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Start
@@ -16,7 +20,7 @@ def between (s t : ℕ) := group s (t-s)
 
 theorem between_icc (s t : ℕ) :
     between s t = ∏ j ∈ Icc (s+1) t, d j := by
-  have h : Ico (s+1) (t+1) = Icc (s+1) t := by ext; simp; omega
+  have h : Ico (s+1) (t+1) = Icc (s+1) t := by ext; simp
   rw [← h,prod_Ico_eq_prod_range,Nat.succ_sub_succ_eq_sub]
   unfold between group
   exact prod_congr rfl fun j _ => by rw [show s+(j+1)=s+1+j by omega]
@@ -37,8 +41,8 @@ theorem cancel_group {s t : ℕ}
 
 theorem undo_factor (hj : 0 < j) (h : Pos n (d j * p)) : Pos n p := by
   intro k
-  induction k using Nat.strong_induction_on with
-  | h k ih =>
+  induction k using Nat.strongRecOn with
+  | ind k ih =>
     intro hk
     have he := h k hk
     rw [← cut_coeff,cut,lag] at he
@@ -68,7 +72,7 @@ theorem past_end (hs : n ≤ s+1) (t : ℕ) (p : Poly) :
   | succ l ih =>
     intro k hk
     rw [group,prod_range_succ,mul_comm _ (d _),mul_assoc,← cut_coeff,cut,lag,
-      if_neg (by omega),sub_zero]
+      ite_eq_right (by omega),sub_zero]
     exact ih k hk
 
 def spare (s i j L : ℕ) := between s i * between (i+j) L

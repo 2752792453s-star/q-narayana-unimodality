@@ -1,4 +1,8 @@
-import Narayana.Pairing
+module
+
+public import Narayana.Pairing
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc
@@ -96,7 +100,7 @@ theorem dpos : 0 < d := pos_of_mul_pos_right (by linarith [h.near] : 0 < 2*N*d)
   (mul_nonneg (by norm_num) h.Npos.le)
 
 theorem ab : 0 ≤ A*B ∧ A*B ≤ 1 :=
-  ⟨mul_nonneg h.a0 h.b0,mul_le_one₀ h.a1 h.b0 h.b1⟩
+  ⟨mul_nonneg h.a0 h.b0,(mul_le_of_le_one_left h.b0 h.a1).trans h.b1⟩
 
 theorem vlow : N/6 ≤ variance N A B := by
   unfold variance

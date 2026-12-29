@@ -1,5 +1,9 @@
-import Narayana.Vandermonde
-import Narayana.Symmetry
+module
+
+public import Narayana.Vandermonde
+public import Narayana.Symmetry
+
+@[expose] public section
 
 /-! A second Vandermonde identity. Summing the shifted Narayana polynomials
 gives the super Catalan polynomial. The two identities together allow a
@@ -15,11 +19,11 @@ theorem chooseQ_step (a j : ℕ) :
   unfold chooseQ
   by_cases hj : j < a
   · obtain ⟨t,ht⟩ := Nat.exists_eq_add_of_le (show j+1 ≤ a by omega)
-    rw [if_pos (by omega), if_pos (by omega), if_pos (by omega),
+    rw [ite_eq_left (by omega), ite_eq_left (by omega), ite_eq_left (by omega),
         show a+1-(j+1)=t+1 by omega,show a-(j+1)=t by omega,show a-j=t+1 by omega,G]
   by_cases he : j=a
   · subst j; simp
-  rw [if_neg (by omega),if_neg (by omega),if_neg (by omega),mul_zero,add_zero]
+  rw [ite_eq_right (by omega),ite_eq_right (by omega),ite_eq_right (by omega),mul_zero,add_zero]
 
 def splitTerm (A m k j : ℕ) : Poly :=
   X^(J m j) * chooseQ A j * G (k-j) (m+j)
@@ -35,7 +39,7 @@ theorem split_step (A m k j : ℕ) :
       rw [Nat.add_sub_cancel_left]; unfold J; ring
     rw [mul_add,add_mul,← mul_assoc,← pow_add,eq,pow_add]
     ring
-  have h : chooseQ A j = 0 := if_neg hj
+  have h : chooseQ A j = 0 := ite_eq_right hj
   rw [h]; ring
 
 theorem split_vandermonde (A m k : ℕ) :
@@ -71,7 +75,7 @@ theorem superSum_identity (m k : ℕ) (P : ℕ → Poly)
   rw [mem_range] at hj
   have e := (h j (by omega)).eq87
   rw [Nat.add_sub_of_le (by omega : j ≤ k)] at e
-  rw [mul_assoc,e,splitTerm,chooseQ,if_pos (by omega),show m+k-j=m+(k-j) by omega]
+  rw [mul_assoc,e,splitTerm,chooseQ,ite_eq_left (by omega),show m+k-j=m+(k-j) by omega]
   ring
 
 theorem superSum_spec (m k : ℕ) (P : ℕ → Poly)

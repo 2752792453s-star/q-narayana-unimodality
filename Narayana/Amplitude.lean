@@ -1,4 +1,8 @@
-import Narayana.Phase
+module
+
+public import Narayana.Phase
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing
@@ -14,9 +18,9 @@ theorem amp_sq (hM : 0 < M) (t : ℝ) :
     ‖amp M t‖^2 ≤ 1 + t^2 := by
   have hx : 0 < 1/M := by positivity
   have hh := height_nn (1/M) t
-  rw [amp,one_polar hx,Complex.norm_exp,pt_re,← Real.exp_nat_mul,Nat.cast_ofNat,
+  rw [amp,one_polar hx,Complex.norm_exp,pt_re,← Real.exp_natCast_mul,Nat.cast_ofNat,
     ell_eq hx,Real.exp_log (by positivity)]
-  exact add_le_add_left (height_bound hx t) _
+  exact add_le_add_right (height_bound hx t) _
 
 theorem norm_amp (hM : 0 < M) (ht : 0 ≤ t) : ‖amp M t‖ ≤ 1+t := by
   nlinarith [amp_sq hM t,norm_nonneg (amp M t)]

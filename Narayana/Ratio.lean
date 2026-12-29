@@ -1,6 +1,10 @@
-import Narayana.Oscillation
-import Narayana.SineScale
-import Narayana.Exponential
+module
+
+public import Narayana.Oscillation
+public import Narayana.SineScale
+public import Narayana.Exponential
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

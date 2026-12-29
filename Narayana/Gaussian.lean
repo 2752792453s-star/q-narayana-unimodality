@@ -1,4 +1,8 @@
-import Narayana.Weights
+module
+
+public import Narayana.Weights
+
+@[expose] public section
 
 /-! Proof of weak unimodality of Gaussian polynomials over all rectangles. -/
 noncomputable section

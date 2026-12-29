@@ -1,5 +1,9 @@
-import Narayana.Moments
-import Narayana.Edge
+module
+
+public import Narayana.Moments
+public import Narayana.Edge
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

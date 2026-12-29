@@ -1,6 +1,10 @@
+module
+
 import Narayana.Statement
 import Narayana.Plateau
 import Narayana.Reflect
+
+public section
 
 /-!
 A smaller inspection target. This checks all infinite parts and

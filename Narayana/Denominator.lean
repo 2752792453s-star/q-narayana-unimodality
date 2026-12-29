@@ -1,5 +1,9 @@
-import Narayana.WeightsArc
-import Narayana.Barrier
+module
+
+public import Narayana.WeightsArc
+public import Narayana.Barrier
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

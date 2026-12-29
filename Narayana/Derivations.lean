@@ -1,7 +1,11 @@
-import Narayana.Monomials
-import Mathlib.Algebra.MvPolynomial.PDeriv
-import Mathlib.Algebra.MvPolynomial.CommRing
-import Mathlib.Tactic.Module
+module
+
+public import Narayana.Monomials
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+public import Mathlib.Algebra.MvPolynomial.CommRing
+public import Mathlib.Tactic.Module
+
+@[expose] public section
 
 /-!
 The two derivations on the symmetric algebra of binary forms.
@@ -96,7 +100,7 @@ theorem acts_mono {e : Exp} (h : e ∈ box a b k) : Acts a b k (mono e) := by
     let d := e - unitE i
     have hd : d + unitE i = e := sub_add_single_one_cancel hi
     have deg' : d.degree = a := by
-      rw [← hd,degree_add,deg_unit] at deg
+      rw [← hd,map_add,deg_unit] at deg
       omega
     have bd' : Bdd b d := by
       intro j hj

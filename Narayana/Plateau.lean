@@ -1,4 +1,8 @@
-import Narayana.Result
+module
+
+public import Narayana.Result
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana
@@ -40,7 +44,7 @@ theorem peak_positions_of (h : Conjecture1) (hs : StrictStatement) : PeakStateme
         n = 5 ∧ m = 3 ∧ k = 1 ∧ r = 4 := by
       by_contra hn
       have hx := hi r hr
-      rw [if_neg hn] at hx
+      rw [ite_eq_right hn] at hx
       exact (not_lt.mpr (htop (r+1))) (hri ▸ hx)
     have hL := before i rfl
     have hR := before (p.natDegree-i) (hsym _ _ (by omega))
@@ -55,7 +59,7 @@ theorem peak_positions_of (h : Conjecture1) (hs : StrictStatement) : PeakStateme
   · rename_i e
     have dd := he e
     have hx := hi 4 (by omega)
-    rw [if_pos ⟨e.1,e.2.1,e.2.2,rfl⟩] at hx
+    rw [ite_eq_left ⟨e.1,e.2.1,e.2.2,rfl⟩] at hx
     rw [show p.natDegree/2 = 5 by omega]
     have hx₆ := hsym 5 6 (by omega)
     have hx₇ := (hx.symm.trans (hsym 4 7 (by omega)))

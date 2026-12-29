@@ -1,4 +1,8 @@
-import Narayana.SmallBounds
+module
+
+public import Narayana.SmallBounds
+
+@[expose] public section
 
 /-!
 Check the short product at an integer base. All congruences here hold for
@@ -35,11 +39,11 @@ theorem unpack_checked {n z : ℕ} (hc : every (good z) n = true) :
     exact Int.natCast_nonneg _
   · rw [unpack_coeff hi]
     have ht := (each i hi).2
-    rw [if_neg h] at ht
+    rw [ite_eq_right h] at ht
     exact Int.natCast_pos.mpr (of_decide_eq_true ht)
   · rw [unpack_coeff h]
     have ht := (each 1 h).2
-    rw [if_pos rfl] at ht
+    rw [ite_eq_left rfl] at ht
     exact Int.ofNat_eq_zero.mpr (of_decide_eq_true ht)
 
 private theorem prefix_sum (z n : ℕ) :
@@ -51,7 +55,6 @@ private theorem prefix_sum (z n : ℕ) :
       rw [takeDigit,Nat.shiftRight_eq_div_pow,pow_mul,baseNum]
     rw [sum_range_succ,hd,pow_succ,← Nat.div_div_eq_div_mul,add_assoc]
     have hm := congrArg (fun x => x * baseNum^n) (Nat.mod_add_div (z/baseNum^n) baseNum)
-    dsimp only at hm
     rw [add_mul,mul_assoc, mul_comm baseNum ((z / baseNum ^ n / baseNum) * baseNum ^ n),
       mul_assoc] at hm
     rw [hm,ih]
@@ -60,11 +63,10 @@ private theorem unpack_eval (z n : ℕ) :
     Int.ModEq ((baseNum:ℤ)^n) ((unpack n z).eval (baseNum:ℤ)) (z:ℤ) := by
   have h : ((∑ i ∈ range n, takeDigit z i * baseNum^i : ℕ) : ℤ) =
       (unpack n z).eval (baseNum:ℤ) := by
-    rw [unpack,trunc,eval_finset_sum]
+    rw [unpack,trunc,eval_finsetSum]
     push_cast
     simp only [eval_mul,eval_C,eval_pow,eval_X]
   have hp := congrArg (fun x : ℕ => (x:ℤ)) (prefix_sum z n)
-  dsimp only at hp
   rw [Int.natCast_add,h,Int.natCast_mul,Int.natCast_pow] at hp
   rw [Int.modEq_iff_dvd,← eq_sub_iff_add_eq' |>.mpr hp]
   exact dvd_mul_left _ _
@@ -91,7 +93,9 @@ theorem sweep_mod (n a z t : ℕ) :
     Int.ModEq ((baseNum:ℤ)^n) (sweep (baseNum^n) a z t : ℤ)
       ((z:ℤ) * (chain a t).eval (baseNum:ℤ)) := by
   induction t with
-  | zero => simp [sweep,chain]
+  | zero =>
+    rw [chain,prod_range_zero,eval_one,mul_one]
+    exact Int.ModEq.refl _
   | succ t ih =>
     rw [sweep, chain_succ,eval_mul,d,eval_sub,eval_one,eval_pow,eval_X,← mul_assoc]
     have hs := step_mod (L:=baseNum^n) (r:=sweep (baseNum^n) a z t)

@@ -1,6 +1,10 @@
-import Narayana.Word
-import Narayana.PartitionDigits
-import Mathlib.Algebra.Ring.GeomSum
+module
+
+public import Narayana.Word
+public import Narayana.PartitionDigits
+public import Mathlib.Algebra.Ring.GeomSum
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Word
@@ -74,10 +78,10 @@ theorem increasing_ok {w n z : ℕ} {p : Poly} (hw : 2 ≤ w)
   let q := d 1 * p + C ((H:ℤ)-1) * qInt n
   have coeff (j : ℕ) (hj : j < n) : q.coeff j = delta p j + ((H:ℤ)-1) := by
     unfold q
-    rw [coeff_add, coeff_C_mul, coeff_qInt, if_pos hj, mul_one]
+    rw [coeff_add, coeff_C_mul, coeff_qInt, ite_eq_left hj, mul_one]
     rfl
   have r : (qInt n).eval (B:ℤ) = (rep:ℤ) := by
-    simp [qInt, rep, eval_finset_sum]
+    simp [qInt, rep, eval_finsetSum]
   have eval : q.eval (B:ℤ) =
       (z:ℤ) + ((rep:ℤ)*H - rep) - (z:ℤ)*B := by
     have hz' : (z:ℤ) = p.eval (B:ℤ) := by simpa only [B, Nat.cast_pow, Nat.cast_ofNat] using hz

@@ -1,6 +1,10 @@
-import Narayana.Digits
-import Narayana.ArrayProof
-import Narayana.Product
+module
+
+public import Narayana.Digits
+public import Narayana.ArrayProof
+public import Narayana.Product
+
+@[expose] public section
 
 /-! Kernel-only verification of the 8 × 8 grid of starting rectangles. -/
 namespace Narayana

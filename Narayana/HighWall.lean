@@ -1,5 +1,9 @@
-import Narayana.FirstBlock
-import Narayana.WallUpper
+module
+
+public import Narayana.FirstBlock
+public import Narayana.WallUpper
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing
@@ -36,7 +40,7 @@ theorem wall_max (t : ℝ) (hx : 0.86 ≤ x) (hy : x ≤ y) :
   refine (osc_wall hp t).trans ?_
   rw [wall_log hp]
   refine (log_envelope (Real.exp_pos _).le hz).trans ?_
-  rw [← Real.exp_nat_mul]
+  rw [← Real.exp_natCast_mul]
   push_cast
   exact add_le_add (mul_le_mul_of_nonneg_left hh (by norm_num))
     (mul_le_mul_of_nonneg_left (Real.exp_le_exp.mpr (by linarith)) (by norm_num))
@@ -83,7 +87,7 @@ theorem num_allow (hm : 0 < m) (a b : ℕ) (hx : 0.86 ≤ x) (hu : x ≤ u) (t :
   have hh := wall_max (t/u) (by nlinarith : 0.86 ≤ x*(1+stepX m j)) hv
   have hu' : 0 < u := by linarith
   rw [ell,osc,ratio,one_mul,← mul_assoc,div_mul_cancel₀ _ hu'.ne'] at hh
-  convert hh using 1
+  convert! hh using 1
   ring_nf
 
 end Narayana.Wing

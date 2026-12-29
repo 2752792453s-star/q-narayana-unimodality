@@ -1,7 +1,11 @@
-import Narayana.OuterRadius
-import Narayana.MiddleProof
-import Narayana.PadLow
-import Narayana.SmallProduct
+module
+
+public import Narayana.OuterRadius
+public import Narayana.MiddleProof
+public import Narayana.PadLow
+public import Narayana.SmallProduct
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

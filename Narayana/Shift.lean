@@ -1,4 +1,8 @@
-import Narayana.Tilt
+module
+
+public import Narayana.Tilt
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc
@@ -40,9 +44,9 @@ theorem axis_bound (h : Mix M v) (hu : 0 ≤ u) (hs : 0 ≤ s) :
     M (axisLog s) - M (axisLog u) - (s-u)*tilt M u ≤ v/2*(s-u)^2 := by
   have ha := cAxis s
   have hb := cAxis u
-  have hc := continuousOn_const (c:=s-u) (s:=window) |>.mul (cSlope u)
-  rw [tilt,← h.sub ha hb,← h.scale,← h.sub (ha.sub hb) hc]
-  exact h.upper ((ha.sub hb).sub hc) (fun _ hz => axis_pointwise hu hs hz)
+  have hc := continuousOn_const (c:=s-u) (s:=window) |>.fun_mul (cSlope u)
+  rw [tilt,← h.sub ha hb,← h.scale,← h.sub (ha.fun_sub hb) hc]
+  exact h.upper ((ha.fun_sub hb).fun_sub hc) (fun _ hz => axis_pointwise hu hs hz)
 
 theorem shift_bound (h : Mix M v) (hm : Models H M) (hu : 0 < u) (hs : 0 < s)
     (he : tilt M u = d) :

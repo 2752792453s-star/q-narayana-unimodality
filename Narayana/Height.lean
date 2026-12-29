@@ -1,4 +1,8 @@
-import Narayana.SincSquare
+module
+
+public import Narayana.SincSquare
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing
@@ -74,7 +78,7 @@ theorem drift_close (hx : 0 < x) (ht : 0 ≤ t) :
       unfold drift
       exact div_le_div₀ (mul_nonneg ((f₂_pos hx).le.trans (f₂_f₃ hx)) hp)
         (mul_le_mul_of_nonneg_right (f₂_f₃ hx) hp) (by positivity)
-        (add_le_add_left (height_bound hx t) _)
+        (add_le_add_right (height_bound hx t) _)
     apply (sub_le_sub_left h₁ _).trans
     rw [← sub_div,div_le_iff₀ (by positivity)]
     linarith [height_low hx ht]

@@ -1,5 +1,9 @@
-import Narayana.Exponential
-import Narayana.Pointwise
+module
+
+public import Narayana.Exponential
+public import Narayana.Pointwise
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc
@@ -20,7 +24,7 @@ theorem decay (n : ℕ) {a b c : ℝ} (hn : 0 < n) (hb : 0 < b) (h : b ≤ a)
     rw [mul_add,mul_one,← sub_le_iff_le_add,← mul_div_assoc,le_div_iff₀ hn']
     linarith [mul_le_mul_of_nonneg_right hc (sub_nonneg.mpr h)]
   have h₂ := pow_le_pow_left₀ (hb.le.trans h) h₁ n
-  rw [mul_pow,← Real.exp_nat_mul,mul_div_cancel₀ _ hn'.ne'] at h₂
+  rw [mul_pow,← Real.exp_natCast_mul,mul_div_cancel₀ _ hn'.ne'] at h₂
   refine (mul_le_mul_of_nonneg_right h₂ (Real.exp_pos _).le).trans_eq ?_
   rw [mul_assoc,← Real.exp_add,show c*(a-b)+ -c*a = -c*b by ring]
 

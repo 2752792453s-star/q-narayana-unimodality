@@ -1,5 +1,9 @@
-import Narayana.Shrink
-import Narayana.HighWall
+module
+
+public import Narayana.Shrink
+public import Narayana.HighWall
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

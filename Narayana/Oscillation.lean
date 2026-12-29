@@ -1,4 +1,8 @@
-import Narayana.Pairing
+module
+
+public import Narayana.Pairing
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

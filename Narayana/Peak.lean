@@ -1,4 +1,8 @@
-import Narayana.ScaleIntegral
+module
+
+public import Narayana.ScaleIntegral
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing
@@ -52,7 +56,7 @@ theorem peak_deriv (w γ x : ℝ) :
   have h₆ := h₅.fun_add (term (γ^6/720) 13)
   have h₇ := h₆.fun_sub (term (γ^7/5040) 15)
   have h₈ := h₇.fun_sub (term (1/(18*w)) 7)
-  convert h₈.fun_sub (term (1.01/(3*w)) 5) using 1
+  convert! h₈.fun_sub (term (1.01/(3*w)) 5) using 1
   norm_num [peak,lower7,weight]
   ring
 

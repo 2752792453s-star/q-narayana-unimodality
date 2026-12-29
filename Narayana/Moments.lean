@@ -1,5 +1,9 @@
-import Narayana.Pointwise
-import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
+module
+
+public import Narayana.Pointwise
+public import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc
@@ -45,8 +49,8 @@ theorem gauss_deriv (v t : ℝ) (n : ℕ) :
 
 theorem moment_step (v : ℝ) (n : ℕ) :
     0.63*v*moment v (n+2) ≤ ((n:ℝ)+1)*moment v n := by
-  have h₁ := continuous_const (y:=((n:ℝ)+1)) |>.mul (cGauss v n)
-  have h₂ := continuous_const (y:=0.63*v) |>.mul (cGauss v (n+2))
+  have h₁ := continuous_const (y:=((n:ℝ)+1)) |>.fun_mul (cGauss v n)
+  have h₂ := continuous_const (y:=0.63*v) |>.fun_mul (cGauss v (n+2))
   have he := intervalIntegral.integral_eq_sub_of_hasDerivAt
     (a:=(0:ℝ)) (b:=1) (f:=gauss v (n+1)) (f':=fun t =>
       ((n:ℝ)+1)*gauss v n t - 0.63*v*gauss v (n+2) t)

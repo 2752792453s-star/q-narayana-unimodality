@@ -1,4 +1,9 @@
-import Narayana.Compute
+module
+
+public import Narayana.Compute
+
+@[expose] public section
+
 namespace Narayana.Check
 
 /-- At m we need a < m for the weak theorem, plus m ≤ a ≤ 63

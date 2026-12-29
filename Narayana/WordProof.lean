@@ -1,6 +1,10 @@
-import Narayana.WordBound
-import Narayana.WordMask
-import Narayana.Checking
+module
+
+public import Narayana.WordBound
+public import Narayana.WordMask
+public import Narayana.Checking
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Word
@@ -72,7 +76,7 @@ theorem one_regular {m a b : ℕ} (hne : ¬ (m=3 ∧ a=1)) (h : one m a = true)
     (hb : 1 ≤ b) (hba : b ≤ a) : Sharp m a b := by
   have hn : ¬ (m == 3 && a == 1) = true := by
     simpa only [Bool.and_eq_true, beq_iff_eq] using hne
-  rw [one, if_neg hn] at h
+  rw [one, ite_eq_right hn] at h
   have hw : 2 ≤ width m a := by unfold width; omega
   exact row_ok (by omega) hne (rectangle_eval hw m a) h b hb (by omega)
 

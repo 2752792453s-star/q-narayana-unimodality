@@ -1,4 +1,8 @@
-import Narayana.GeometricArc
+module
+
+public import Narayana.GeometricArc
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

@@ -1,5 +1,9 @@
-import Narayana.LatticeRect
-import Narayana.WideControl
+module
+
+public import Narayana.LatticeRect
+public import Narayana.WideControl
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

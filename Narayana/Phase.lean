@@ -1,4 +1,8 @@
-import Narayana.SatCircle
+module
+
+public import Narayana.SatCircle
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing
@@ -26,7 +30,7 @@ theorem Base.phase_deriv (h : Base m a b) (hu : 0 < u) (t : ℝ) :
   have hd : HasDerivAt (fun s => ∑ i ∈ keys m b, f i s) (∑ i ∈ keys m b, g i) t :=
     HasDerivAt.fun_sum fun i hi => (angle_deriv (h.xpos hu hi) t).fun_sub
       (angle_deriv (h.ypos hu hi) t)
-  convert hd.neg.fun_sub ((hasDerivAt_id' t).const_mul (radial m a b u)) using 1
+  convert! hd.neg.fun_sub ((hasDerivAt_id' t).const_mul (radial m a b u)) using 1
   simp only [bracket,radial,g,sum_sub_distrib]
   ring
 

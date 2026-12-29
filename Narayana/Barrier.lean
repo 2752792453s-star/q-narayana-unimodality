@@ -1,4 +1,8 @@
-import Narayana.Ratio
+module
+
+public import Narayana.Ratio
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

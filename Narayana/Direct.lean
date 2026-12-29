@@ -1,9 +1,13 @@
-import Narayana.Join
-import Narayana.MiddleCircle
-import Narayana.MediumGrid
-import Narayana.DeepCircle
-import Narayana.CloseCase
-import Narayana.WordReduction
+module
+
+public import Narayana.Join
+public import Narayana.MiddleCircle
+public import Narayana.MediumGrid
+public import Narayana.DeepCircle
+public import Narayana.CloseCase
+public import Narayana.WordReduction
+
+@[expose] public section
 
 /-!
 Unconditional analysis of the whole left half. This route bypasses

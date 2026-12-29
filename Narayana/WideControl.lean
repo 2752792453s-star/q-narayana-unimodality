@@ -1,6 +1,10 @@
-import Narayana.FirstBlock
-import Narayana.OuterRadius
-import Narayana.Exponential
+module
+
+public import Narayana.FirstBlock
+public import Narayana.OuterRadius
+public import Narayana.Exponential
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing
@@ -51,7 +55,7 @@ private theorem wide_third (hx : 4 ≤ x) :
   have h₀ : x ≤ 6 * Real.exp ((x-6)/6) := by
     linarith [Real.add_one_le_exp ((x-6)/6)]
   have h₁ := pow_le_pow_left₀ hp h₀ 3
-  rw [mul_pow, ← Real.exp_nat_mul] at h₁
+  rw [mul_pow, ← Real.exp_natCast_mul] at h₁
   have h₂ : Real.exp (-5) ≤ 0.007 := by
     apply exp_hi 5 <;> norm_num [taylor]
   calc
@@ -72,7 +76,7 @@ private theorem wide_second (hx : 6.5 ≤ x) :
   have h₀ : x ≤ 6.5 * Real.exp (0.16*(x-6.5)) := by
     linarith [Real.add_one_le_exp (0.16*(x-6.5))]
   have h₁ := pow_le_pow_left₀ hp h₀ 2
-  rw [mul_pow, ← Real.exp_nat_mul] at h₁
+  rw [mul_pow, ← Real.exp_natCast_mul] at h₁
   have h₂ : Real.exp (-6.5) ≤ 0.00153 := by
     apply exp_hi 7 <;> norm_num [taylor]
   calc

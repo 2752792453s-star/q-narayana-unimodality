@@ -1,6 +1,12 @@
-import Narayana.WordChunks
+module
+
+public import Narayana.WordChunks
+import Narayana.Words.R081
+
+@[expose] public section
 
 /-! Kernel evaluation for m = 82, 1 ≤ b ≤ a ≤ 81. -/
+set_option Elab.async false
 set_option maxHeartbeats 0
 set_option maxRecDepth 200000
 

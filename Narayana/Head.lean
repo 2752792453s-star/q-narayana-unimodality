@@ -1,4 +1,8 @@
-import Narayana.HeadFunction
+module
+
+public import Narayana.HeadFunction
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc
@@ -127,7 +131,7 @@ theorem Sector.head_one {j : ℕ} (hj : j < k) :
   apply div_le_div_of_nonneg_right _ (by norm_num : (0:ℝ) ≤ 2)
   apply Real.log_le_log (by positivity)
   rw [← mul_pow]
-  exact add_le_add_left (pow_le_pow_left₀ (by positivity) (h.head_ratio hj) 2) _
+  exact add_le_add_right (pow_le_pow_left₀ (by positivity) (h.head_ratio hj) 2) _
 
 theorem Sector.head_sum :
     (k:ℝ)*headL r + 0.16*((m:ℝ)/r) - 0.32 ≤ ∑ j ∈ range k, osc 1 t (stepX m j) := by

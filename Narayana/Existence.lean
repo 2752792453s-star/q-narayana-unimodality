@@ -1,4 +1,8 @@
-import Narayana.Splitting
+module
+
+public import Narayana.Splitting
+
+@[expose] public section
 
 /-!
 Unconditional polynomiality. Start from the edges, and alternate the
@@ -24,7 +28,7 @@ theorem Nonneg.shift {p : Poly} (hp : Nonneg p) (r : ℕ) : Nonneg (X^r * p) := 
 theorem nonneg_sum {s : Finset ℕ} {f : ℕ → Poly} (h : ∀ j ∈ s, Nonneg (f j)) :
     Nonneg (∑ j ∈ s, f j) := by
   intro i
-  rw [finset_sum_coeff]
+  rw [finsetSum_coeff]
   exact Finset.sum_nonneg fun j hj => h j hj i
 
 theorem G_nonneg (a b : ℕ) : Nonneg (G a b) := (G_shape a b).nn
@@ -70,8 +74,8 @@ theorem makeT (m k : ℕ) (h : ∀ j, 2*j ≤ k → HasT m j) : HasT m (m+k) := 
 theorem super_exists (a b : ℕ) : HasT a b := by
   suffices h : ∀ s u v, u+v=s → HasT u v from h _ a b rfl
   intro s
-  induction s using Nat.strong_induction_on with
-  | h s ih =>
+  induction s using Nat.strongRecOn with
+  | ind s ih =>
     have aux : ∀ m n, m+n=s → m ≤ n → HasT m n := by
       intro m n es hm
       by_cases hz : n = 0

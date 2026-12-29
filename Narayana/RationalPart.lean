@@ -1,4 +1,8 @@
-import Narayana.Shift
+module
+
+public import Narayana.Shift
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

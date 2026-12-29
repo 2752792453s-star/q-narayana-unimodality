@@ -1,7 +1,11 @@
-import Narayana.WordChunks
-import Narayana.WordProof
-import Narayana.KernelCases
-import Narayana.Strict
+module
+
+public import Narayana.WordChunks
+public import Narayana.WordProof
+public import Narayana.KernelCases
+public import Narayana.Strict
+
+@[expose] public section
 
 namespace Narayana.Word
 

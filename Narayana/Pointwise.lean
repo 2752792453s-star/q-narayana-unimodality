@@ -1,5 +1,9 @@
-import Narayana.LocalBounds
-import Narayana.SmallArguments
+module
+
+public import Narayana.LocalBounds
+public import Narayana.SmallArguments
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

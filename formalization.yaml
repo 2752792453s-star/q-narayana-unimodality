@@ -1,0 +1,135 @@
+version: "v0.4"
+project:
+  name: "Unimodality and peak positions of the q-Narayana numbers of type m"
+  description: >-
+    For each triple of nonnegative integers n, m, k with m ≤ n and k ≤ n − m,
+    the q-analogue of the m-Narayana number has positive, symmetric and unimodal
+    coefficients on its support. This proves Conjecture 1 of Rodelet–Causse
+    and Tevlin. Write b = n − m − k and D = m² + 2kb. For positive m, k and b,
+    the coefficients increase strictly up to degree floor(D/2) with one
+    exception. At (n,m,k) = (5,3,1) the coefficients are
+    1, 2, 3, 5, 7, 7, 7, 7, 5, 3, 2, 1. In every other interior case the
+    maxima occur precisely at floor(D/2) and ceil(D/2). The two indices
+    coincide for even D. The proof combines a centered expansion, exact
+    finite calculations in the kernel, and estimates for coefficient integrals.
+  authors: ["Xuekui Luo"]
+  responsible_maintainers: ["Xuekui Luo"]
+  license: "CC-BY-4.0"
+
+sources:
+  - title: "Unimodality and peak positions of the q-Narayana numbers of type m"
+    contributors:
+      - name: "Xuekui Luo"
+        role: "submitting contributor and project organizer"
+    id: "https://hexagonmath.org/2612.08969v1"
+    type: paper
+    location: "Theorem 1, the example on page 1, and Section 13"
+    relationship: formalizes
+    note: >-
+      The manuscript and this proof arose in the same project. The original
+      Lean development preceded the English preprint. This branch ports that
+      development and separates two stand-alone statements for comparison.
+    license: "CC-BY-4.0"
+  - title: "q-Super Catalan Numbers: Combinatorial identities, Generating Functions, and Narayana Refinements"
+    authors: ["Arthur Rodelet–Causse", "Lenny Tevlin"]
+    id: "https://arxiv.org/abs/2505.09821v1"
+    type: paper
+    location: "Equation (87) and Section 6.4, Conjecture 1, page 24"
+    relationship: other
+    note: >-
+      This paper poses the conjecture and defines the polynomial. The proof
+      addresses unimodality in q for a fixed triple and strengthens it by
+      classifying interior peaks. It makes no claim about Conjectures 2 or 3.
+  - title: "A generalization of the q-Saalschütz sum and the Burge transform"
+    authors: ["Anne Schilling", "S. Ole Warnaar"]
+    id: "https://arxiv.org/abs/math/9909044"
+    type: paper
+    location: "Equation (1.3)"
+    relationship: background
+    note: "The required polynomial identities are proved in Lean."
+  - title: "Strict unimodality of q-binomial coefficients"
+    authors: ["Igor Pak", "Greta Panova"]
+    id: "https://arxiv.org/abs/1306.5085v2"
+    type: paper
+    location: "Theorem 1"
+    relationship: background
+    note: "The project proves the strict steps needed for large rectangles."
+
+related_formalizations:
+  - id: "https://github.com/2752792453s-star/q-narayana-unimodality/tree/2c9d488d79294778a35dd4677800beb94ce04ad9"
+    relationship: builds-on
+    note: >-
+      Earlier release of this same development with Lean and Mathlib 4.24.0.
+      This port contains the underlying proofs and finite computations in full.
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05A30", "05A20"]
+
+status:
+  scope: >-
+    Narayana.in_full proves existence, uniqueness, degree, positivity on
+    the support, reflection symmetry, both monotonicity directions,
+    all left-half equalities for interior parameters and the full set
+    of maximizing indices for those parameters. The second declaration
+    identifies all twelve coefficients in the exceptional case.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "Narayana.in_full"
+      file: "Narayana.lean"
+      comparator_config: "comparator.json"
+      sorry_count: 0
+      literature_dependencies: []
+    - declaration: "Narayana.exceptional_coefficients"
+      file: "Narayana.lean"
+      comparator_config: "comparator.json"
+      sorry_count: 0
+      literature_dependencies: []
+
+automation:
+  methods:
+    - method: agent
+      models: ["OpenAI Codex (Lumi)"]
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        Codex selected the conjecture, developed and revised the proof,
+        wrote the Lean code, numerical checks, exposition and the Palomar
+        port, and ran the checks. Additional Codex agents reviewed parts
+        of the earlier proof, statement and verification code. Exact model
+        revisions for the earlier work were not recorded.
+      prompting_notes: >-
+        The project organizer requested a mathematical investigation,
+        separate critical reviews, formal verification and public release.
+    - method: other
+      models: ["Google Gemini"]
+      tool_setup: "The organizer relayed Gemini's comments on an earlier informal draft."
+  notes: >-
+    Xuekui Luo initiated and organized the project, provided the subscription
+    and computer, requested independent checks, and is responsible for its
+    release and maintenance. The human project credit records those roles.
+    No human mathematical authorship, Lean programming or personal
+    verification of the mathematical proof is claimed.
+
+fidelity:
+  divergences: >-
+    F(s) is the product of the geometric sums of lengths 1 through s.
+    Expanding the Gaussian binomials in (87) gives the displayed quotient
+    in the Challenge. Its denominator is proved nonzero, and a polynomial
+    is characterized by the cross-multiplied identity. The powers of 1−q
+    in the manuscript cancel since the sums of the factorial indices
+    coincide. The Lean parameter k is the paper's k₀. Strictness and peak
+    classification require m, k, b positive. Unimodality covers all allowed
+    parameters. Several intermediate proofs differ from the exposition,
+    as discussed in Section 13. Neither Qin's theorem nor external numerical
+    output is assumed. The statements have no project-defined hypotheses.
+    The two holes in the stand-alone Challenge mark the targets only.
+
+review:
+  status: "agent-reviewed"
+  reviewers: ["OpenAI Codex agents", "Google Gemini (earlier informal draft)"]
+  notes: >-
+    Earlier source and machine verification records appear in the linked
+    release. Those checks used Lean's own kernel. No human peer review,
+    independent mathematical endorsement or claim of priority is asserted.

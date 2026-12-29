@@ -1,4 +1,8 @@
-import Narayana.RationalPart
+module
+
+public import Narayana.RationalPart
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

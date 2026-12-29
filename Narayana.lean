@@ -1,7 +1,11 @@
-import Narayana.Statement
-import Narayana.Plateau
-import Narayana.WordChecks
-import Narayana.Reflect
+module
+
+public import Narayana.Statement
+public import Narayana.Plateau
+public import Narayana.WordChecks
+public import Narayana.Reflect
+
+@[expose] public section
 
 /-!
 # Unimodality of q-m-Narayana polynomials
@@ -96,40 +100,30 @@ theorem in_full (n m k : ℕ) (hm : m ≤ n) (hk : k ≤ n - m) :
   · have h := peak_positions n m k p hm hk'' hm' hk' hO
     rwa [hd] at h
 
+open Finset Polynomial in
+/-- Complete coefficient list in the exceptional case n = 5, m = 3, k = 1.
+The identity is the same cross-multiplied quotient as in the general theorem. -/
+theorem exceptional_coefficients :
+    let F : ℕ → ℤ[X] := fun s => ∏ r ∈ range s, ∑ j ∈ range (r + 1), X ^ j
+    ∃ p : ℤ[X],
+      p * (F 3 * F 1 * F 1 * F 4 * F 4) = F 6 * F 2 * F 5 ∧
+      (List.range 12).map (fun i => p.coeff i) =
+        [1, 2, 3, 5, 7, 7, 7, 7, 5, 3, 2, 1] := by
+  intro F
+  have F_eq : F = qFact := by
+    funext t
+    induction t with
+    | zero => simp [F, qFact]
+    | succ t ih =>
+      change F t = _ at ih
+      change (∏ r ∈ range (t+1), qInt (r+1)) = _
+      rw [prod_range_succ, qFact, ← ih]
+      rfl
+  rw [F_eq]
+  exact ⟨P 3 1 1, (original_equation 3 1 1 _).mp four_sevens.1, four_sevens.2⟩
+
 /-- A reverse check on the earlier finite algorithm. Its output follows
 from the result. The final proof above does not use this evaluation. -/
 theorem earlier_check : Check.batch 1 239 = true := Check.batch_from_strict strict_all
 
 end Narayana
-
-#print Narayana.Conjecture1
-#print Narayana.Row
-#print Narayana.Original
-#print Narayana.FactorialStatement
-#print Narayana.StrictStatement
-#print Narayana.PeakStatement
-
-#check Narayana.conjecture1
-#check Narayana.strict_all
-#check Narayana.strict_original
-#check Narayana.degree_and_mirror
-#check Narayana.odd_peak
-#check Narayana.four_sevens
-#check Narayana.complete_reduction
-#check Narayana.peak_positions
-#check Narayana.in_full
-
-#print axioms Narayana.four_sevens
-#print axioms Narayana.middle108
-#print axioms Narayana.positive_circle
-#print axioms Narayana.Start.small_product
-#print axioms Narayana.large_row
-#print axioms Narayana.Word.checked
-#print axioms Narayana.complete_reduction
-#print axioms Narayana.conjecture1
-#print axioms Narayana.factorial_statement
-#print axioms Narayana.strict_all
-#print axioms Narayana.strict_original
-#print axioms Narayana.peak_positions
-#print axioms Narayana.earlier_check
-#print axioms Narayana.in_full

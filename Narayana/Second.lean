@@ -1,4 +1,8 @@
-import Narayana.JoinConstants
+module
+
+public import Narayana.JoinConstants
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc
@@ -33,7 +37,7 @@ theorem dec_ratio {s t x y : ℝ} (hs : 0 < s) (ht : 1.3 ≤ t) (ht' : t ≤ π)
     unfold A B at *
     linarith
   have h₁ := pow_le_pow_left₀ hn (ratio_upper hs hx hxy (Real.exp_pos _).le he) 2
-  rw [mul_pow, ← Real.exp_nat_mul] at h₁
+  rw [mul_pow, ← Real.exp_natCast_mul] at h₁
   apply h₁.trans
   apply mul_le_mul_of_nonneg_right _ (sq_nonneg _)
   apply Real.exp_le_exp.mpr
@@ -122,7 +126,7 @@ theorem dec_thin {s t x y : ℝ} (hs : 0 < s) (ht : 1.6 ≤ t) (ht' : t ≤ π)
     unfold A B at *
     linarith
   have h₁ := pow_le_pow_left₀ hn (ratio_upper hs hx hxy (Real.exp_pos _).le he) 2
-  rw [mul_pow, ← Real.exp_nat_mul] at h₁
+  rw [mul_pow, ← Real.exp_natCast_mul] at h₁
   apply h₁.trans
   apply mul_le_mul_of_nonneg_right _ (sq_nonneg _)
   apply Real.exp_le_exp.mpr

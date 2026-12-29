@@ -1,6 +1,10 @@
-import Narayana.Partitions
-import Narayana.Digits
-import Mathlib.Data.Int.ModEq
+module
+
+public import Narayana.Partitions
+public import Narayana.Digits
+public import Mathlib.Data.Int.ModEq
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Start
@@ -21,7 +25,7 @@ theorem digit_of_residue {n B z k : ℕ} {p : Poly} (hB : 0 < B) (hk : k < n)
       omega
     · exact hB
   have he (i : ℕ) (hi : i ≤ k) : (f i : ℤ) = p.coeff i := by
-    rw [show f i = _ from if_pos hi, Int.toNat_of_nonneg (hp i hi).1]
+    rw [show f i = _ from ite_eq_left hi, Int.toNat_of_nonneg (hp i hi).1]
   let w := ∑ i ∈ range (k+1), f i * B^i
   have hw : Int.ModEq ((B:ℤ)^(k+1)) (w:ℤ) (p.eval (B:ℤ)) := by
     have hprefix : (w:ℤ) = ∑ i ∈ range (k+1), p.coeff i * (B:ℤ)^i := by

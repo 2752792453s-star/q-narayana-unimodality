@@ -1,5 +1,9 @@
-import Narayana.SmallCheck
-import Lean.Elab.Term
+module
+
+public import Narayana.SmallCheck
+public import Lean.Elab.Term
+
+@[expose] public section
 
 /-!
 The elaborator proposes a natural-number literal only. Kernel reduction
@@ -9,7 +13,7 @@ namespace Narayana.Start
 open Finset Polynomial Check
 
 namespace Short
-private def guess (n : ℕ) : ℕ := Id.run do
+private meta def guess (n : ℕ) : ℕ := Id.run do
   let L := 1 <<< (320*n)
   let mask := L-1
   let mut z := 1
@@ -27,6 +31,7 @@ private def guess (n : ℕ) : ℕ := Id.run do
 section
 local elab "shortWitness" : term => return Lean.mkRawNatLit (guess 1765)
 
+set_option Elab.async false
 set_option maxHeartbeats 0
 set_option maxRecDepth 120000
 

@@ -1,6 +1,10 @@
-import Narayana.Gaussian
-import Narayana.Diagonal
-import Mathlib.Tactic.LinearCombination
+module
+
+public import Narayana.Gaussian
+public import Narayana.Diagonal
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 /-!
 Exact base-B coefficient extraction in the kernel. The algorithm uses

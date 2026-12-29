@@ -1,5 +1,9 @@
-import Narayana.EulerLimit
-import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
+module
+
+public import Narayana.EulerLimit
+public import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

@@ -1,5 +1,9 @@
-import Narayana.Ratio
-import Mathlib.Analysis.Convex.SpecificFunctions.Basic
+module
+
+public import Narayana.Ratio
+public import Mathlib.Analysis.Convex.SpecificFunctions.Basic
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

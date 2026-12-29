@@ -1,4 +1,8 @@
-import Narayana.Basic
+module
+
+public import Narayana.Basic
+
+@[expose] public section
 
 /-!
 A diagonal telescoping lemma.  Both positive expansions are verified

@@ -1,7 +1,11 @@
-import Narayana.FourLegs
-import Narayana.Numerator
-import Narayana.Denominator
-import Narayana.Third
+module
+
+public import Narayana.FourLegs
+public import Narayana.Numerator
+public import Narayana.Denominator
+public import Narayana.Third
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

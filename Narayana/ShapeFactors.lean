@@ -1,5 +1,9 @@
-import Narayana.Radial
-import Narayana.SineScale
+module
+
+public import Narayana.Radial
+public import Narayana.SineScale
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

@@ -1,5 +1,9 @@
+module
+
 import Narayana
 import Lean.Util.FoldConsts
+
+public section
 
 /-!
 Inspect the actual proof-term dependencies of the plain mathematical

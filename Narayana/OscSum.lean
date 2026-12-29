@@ -1,4 +1,8 @@
-import Narayana.Head
+module
+
+public import Narayana.Head
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc

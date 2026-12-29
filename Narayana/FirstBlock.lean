@@ -1,4 +1,8 @@
-import Narayana.Phase
+module
+
+public import Narayana.Phase
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

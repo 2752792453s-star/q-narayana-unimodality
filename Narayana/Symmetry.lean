@@ -1,4 +1,8 @@
-import Narayana.Shape
+module
+
+public import Narayana.Shape
+
+@[expose] public section
 
 /-! Symmetry of the original polynomial follows from (87) by cancellation,
 not from the second expansion, whose centers differ. -/
@@ -18,7 +22,7 @@ theorem G_const (a b : ℕ) : (G a b).coeff 0 = 1 := by
   | succ b ih =>
     cases a with
     | zero => simp
-    | succ a => rw [G, coeff_add, ih, coeff_X_pow_mul', if_neg (by omega), add_zero]
+    | succ a => rw [G, coeff_add, ih, coeff_X_pow_mul', ite_eq_right (by omega), add_zero]
 
 theorem Shape.exact_degree (h : Shape p N) (h0 : p.coeff 0 ≠ 0) : p.natDegree = N := by
   apply le_antisymm (natDegree_le_iff_coeff_eq_zero.mpr h.bound)
@@ -57,7 +61,7 @@ theorem G_shape (a b : ℕ) : Shape (G a b) (a*b) := by
       have e₂ : (a+1)*(b+1)=(a+1)*b+(a+1) := by ring
       constructor
       · intro i hi
-        rw [G,coeff_add, coeff_X_pow_mul',h₂.bound i (by omega), if_pos (by omega),
+        rw [G,coeff_add, coeff_X_pow_mul',h₂.bound i (by omega), ite_eq_left (by omega),
           h₁.bound _ (by omega), add_zero]
       · intro i j hij
         conv_lhs => rw [G,coeff_add,coeff_X_pow_mul']

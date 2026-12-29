@@ -1,5 +1,9 @@
-import Narayana.AngleBands
-import Narayana.Attenuation
+module
+
+public import Narayana.AngleBands
+public import Narayana.Attenuation
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Wing

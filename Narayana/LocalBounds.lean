@@ -1,4 +1,8 @@
-import Narayana.LogComponents
+module
+
+public import Narayana.LogComponents
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Arc
@@ -20,7 +24,7 @@ theorem drift (he : tilt M u = d) :
     m.sub h.good.cr (cAxis u)
   have ey : imagY M u t = M (ψi (pt u t)) - t*d := by
     rw [imagY,show yi u t = (fun z => ψi (pt u t) z - t*slope u z) by rfl,
-      m.sub h.good.ci (continuousOn_const.mul (cSlope u)),m.scale t (slope u),← he,tilt]
+      m.sub h.good.ci (continuousOn_const.fun_mul (cSlope u)),m.scale t (slope u),← he,tilt]
   rw [ex,ey,log_axis m,localLog]
   unfold pt
   push_cast

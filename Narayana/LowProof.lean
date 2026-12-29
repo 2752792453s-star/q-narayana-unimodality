@@ -1,4 +1,8 @@
-import Narayana.Partitions
+module
+
+public import Narayana.Partitions
+
+@[expose] public section
 
 noncomputable section
 namespace Narayana.Start
